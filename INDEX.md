@@ -5,7 +5,7 @@ submit a new patch, please add a row to the appropriate section
 **in the same PR** — keeps this file honest without a separate
 "who updates the index" step.
 
-Last reviewed: 2026-05-15
+Last reviewed: 2026-11-29
 
 > If you spot an entry that's drifted (file renamed, removed,
 > description outdated), open a quick PR — index hygiene is welcome.
@@ -19,6 +19,8 @@ Last reviewed: 2026-05-15
 | Patch | Target IPO | Language | Encoding | Description |
 |---|---|---|---|---|
 | [RADIO.en.example](patches/inpa/sgdat/RADIO.en.example.patch.yaml) | `RADIO.IPO` | English | cp1252 | Example template; 4 menu labels (Hauptmenü, Ident, Fehler, Steuern → English) |
+| [MS430.en.emdzej](patches/inpa/sgdat/MS430.en.emdzej.patch.yaml) | `MS430.IPO` | English | cp1252 | MS43 DME (E46 M54): 507 UI strings + 141 key labels / LINE names |
+| [MS430.pl.emdzej](patches/inpa/sgdat/MS430.pl.emdzej.patch.yaml) | `MS430.IPO` | Polish (no diacritics) | cp1252 | MS43 DME (E46 M54): 528 UI strings + 166 key labels / LINE names |
 
 ### `patches/inpa/cfgdat/` — INPA config-driven IPOs
 

@@ -64,7 +64,21 @@ patches:
     value: <new value>
     notes: |
       Optional. Where this constant is used in the IPO.
+headers:                                   # optional: key labels and LINE names
+  - kind: <menu_item | line>
+    parent: <menu or screen name>          # e.g. m_main, s_status
+    slot: <integer>                        # menu_item: the item slot; line: its index in the screen
+    value: <new label>
+    notes: |
+      Optional.
 ```
+
+Menu item labels (the function keys) and screen LINE names aren't
+constants: they live in the IPO's block headers, and the constant
+pool's copy of an ITEM label is never read. Patch them under
+`headers:`. `inpax patch init --ui-only --headers` lists both the
+strings that only reach on-screen text (with each string's usage in
+its notes) and the labels; start from that.
 
 Required fields: `inpax_patch_version`, `original` (with all three
 sub-fields), `patches`. Everything else is recommended but optional.
