@@ -1,0 +1,58 @@
+e46|E46 test and ident start script (functional jobs)
+DDE22|Bosch DDE 2.2 diesel ECU (M51 engines; E46 menu entry)
+DDE30|Bosch DDE 3.0 diesel ECU (E46 M47 engines)
+DDE40|Bosch DDE 4.0 diesel ECU (E46 M57 engines)
+D50M47|Bosch DDE 5.0 diesel ECU (E46 M47TU engines)
+D50M57|Bosch DDE 5.0 diesel ECU (E46 M57TU engines)
+BMS46|Siemens BMS46 DME (E46 M43 engines)
+ME9_4N|Bosch ME9.2 DME (E46 N42 / N45 engines)
+ME9NG4TU|Bosch ME9.2 / MEV9 DME (E46 N46 engines)
+MS420|Siemens MS42 DME (E46 M52TU engines)
+MS430|Siemens MS43 DME (E46 M54 engines)
+MS450|Siemens MS45.0 DME (E46 M56 engines)
+MSS54M3|Siemens MSS54 DME (E46 M3 S54 engine)
+EKP_DS2|E46 fuel pump control module (EKP)
+GSDS2|E46 automatic transmission control (GS 8.xx / GS 20)
+GS30|E46 sequential gearbox control (SSG)
+SMG2|E46 M3 sequential M gearbox control (SMG II)
+ASCDSC46|ASC / DSC brake control module (E46)
+DSCMK60|Teves DSC MK60 brake control module (E46)
+ABSASC5|Bosch DSC 5.7 brake control module (E46)
+LWS5|E46 steering angle sensor (LWS5)
+RDC|E46 tyre pressure control (RDC)
+DWS|E46 deflation warning system (DWS)
+AIRBAG|E46 airbag control module (MRS)
+CVM_II|E46 convertible soft-top module (CVM II)
+EWS|EWS 3 immobiliser (E46)
+KLIMA_5B|E46 automatic climate control (IHKA)
+IHKA46|E46 automatic climate control (IHKA, later version)
+KOMBI|E46 instrument cluster (KOMBI)
+LSZ|E46 light switch centre (LSZ)
+ALC_DS2|E46 adaptive light control (ALC)
+MFL|E46 multifunction steering wheel (MFL)
+PDC|E46 park distance control (PDC)
+AIC|E46 rain sensor (AIC)
+RLS_DS2|E46 rain and light sensor (RLS)
+SZM|E46 centre console switch centre (SZM)
+SHD46|E46 sunroof module (SHD)
+SM46|E46 driver's seat memory module
+B_SM46|E46 passenger's seat memory module
+SPMFT|E46 driver's mirror memory module
+SPMBT|E46 passenger's mirror memory module
+GR2|E46 cruise control (GR2)
+UEB2|E46 convertible roll-over sensor
+XENON_L|E46 xenon headlight control, left
+XENON_R|E46 xenon headlight control, right
+ZKE5|E46 central body electronics (ZKE5 / general module)
+ZUHEIZER|E46 diesel auxiliary heater
+BMBT46TN|E46 on-board monitor, top navigation version (BMBT)
+BMBT46RN|E46 on-board monitor, radio navigation version (BMBT)
+BMBT_MIR|E46 control panel (MIR)
+BM_WIDE|E46 wide-screen on-board monitor
+CDC|E46 CD changer
+NAVI|E46 navigation computer
+NAV_JAP|E46 navigation computer, Japan version
+RADIO|E46 radio
+SES|E46 speech input system (SES)
+TELEFON|E46 telephone module
+VIDEOMOD|E46 video module

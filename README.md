@@ -26,6 +26,13 @@ This repo is not for new IPO scripts, not for forks of BMW source
 code, and not for anything that requires recompiling from `.IPS`. For
 those, see [inpax](https://github.com/emdzej/inpax) directly.
 
+## Translations
+
+All 58 E46 scripts (the ones the E46 menu reaches) have English and
+Polish patches. The pipeline behind them, with its shared translation
+memory and rules, is in [tools/translate](tools/translate/README.md):
+use it to fix a term or add another car.
+
 ## A short tour of the BMW IPO world
 
 **IPO** stands for the compiled bytecode format that BMW's diagnostic

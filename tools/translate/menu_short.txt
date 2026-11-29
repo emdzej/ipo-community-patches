@@ -1,0 +1,5 @@
+# Shorter text for function-key labels (kind menu_item) only, tab-separated: German, English, Polish.
+Prüfstempel	Test stamp	Stempel
+Schalter	Switches	Przelacz.
+Laufunruhe	Rough r.	Nierown.
+LL-S | EKP	Idle | pump	BJ | pompa
