@@ -1,0 +1,3861 @@
+inpax_patch_version: 1
+original:
+  name: ZKE5.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 2d4d9ba0c96a49e422bdc9e6c4873bc48341021694743def488976f6944422b9
+target_encoding: cp1252
+description: |-
+  Polish translation of ZKE5.IPO, the INPA script for the E46 central body electronics (ZKE5 / general module): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:32.281Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 152
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 214
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 224
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 227
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 240
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 254
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 257
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 271
+    type: string
+    value: Odczyt pamieci shadow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 274
+    type: string
+    value: Odczyt pamieci shadow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 287
+    type: string
+    value: Odczyt pamieci shadow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 313
+    type: string
+    value: Drukuj pamiec shadow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 8
+      Original: 'Shadowspeicher drucken'
+  - index: 316
+    type: string
+    value: Odczyt pamieci shadow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 8
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 329
+    type: string
+    value: Drukuj pamiec shadow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 8
+      Original: 'Shadowspeicher drucken'
+  - index: 343
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 346
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 359
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 371
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 405
+    type: string
+    value: Odczyt statusu / wejscia
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_eingang
+      Original: 'Status lesen / Eingänge'
+  - index: 439
+    type: string
+    value: Odczyt statusu / wyjscia
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_ausgang
+      Original: 'Status lesen / Ausgänge'
+  - index: 473
+    type: string
+    value: Odczyt statusu / magistrala LIN
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_lin_allg
+      Original: 'Status lesen / LIN-Bus'
+  - index: 506
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 540
+    type: string
+    value: Sterowanie / wejscia
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_eingang
+      Original: 'Steuern / Eingänge'
+  - index: 574
+    type: string
+    value: Sterowanie / wyjscia
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_ausgang
+      Original: 'Steuern / Ausgänge'
+  - index: 638
+    type: string
+    value: WYSTEROWANA WARTOSC CYFROWA
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_steuern state 0
+      Original: 'ANGESTEUERTER DIGITALWERT'
+  - index: 639
+    type: string
+    value: "Sygnal : "
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_steuern state 0
+      Original: 'Signal : '
+  - index: 651
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_spiegel state 0
+      Original: 'Steuern'
+  - index: 657
+    type: string
+    value: WYSTEROWANA WARTOSC
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_spiegel state 0
+      Original: 'ANGESTEUERTER WERT'
+  - index: 658
+    type: string
+    value: "Sygnal : "
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_spiegel state 0
+      Original: 'Signal : '
+  - index: 659
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_spiegel state 0
+      Original: 'Ansteuerung'
+  - index: 660
+    type: string
+    value: przerwij
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_spiegel state 0
+      Original: 'abbrechen'
+  - index: 663
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 679
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 696
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 706
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 730
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 735
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 740
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 745
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 750
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 755
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 760
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 765
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 770
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 775
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 780
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 785
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 790
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 795
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 809
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 823
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 837
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 851
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 865
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 879
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 893
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 908
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 922
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 938
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 955
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 972
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 989
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 1006
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 1023
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1040
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1057
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1067
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1091
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung'
+  - index: 1107
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Codierung'
+  - index: 1124
+    type: string
+    value: Blok 0
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Block 0'
+  - index: 1140
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1152
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1157
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1162
+    type: string
+    value: < F3 >  Odczyt pamieci shadow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Shadowspeicher lesen'
+  - index: 1167
+    type: string
+    value: < F5 >  Odczyt pamieci cyklicznej (ZV)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F5 >  Ringspeicher lesen (ZV)'
+  - index: 1172
+    type: string
+    value: < F8 >  Drukuj pamiec shadow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F8 >  Shadowspeicher drucken'
+  - index: 1177
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1182
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1187
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1192
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1197
+    type: string
+    value: Pamiec cykliczna ZV
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv
+      Original: 'ZV-Ringspeicher'
+  - index: 1208
+    type: string
+    value: "Bledny JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in screen s_fehler_zv
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1209
+    type: string
+    value: Nr
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv
+      Original: 'Nr.'
+  - index: 1214
+    type: string
+    value: Polecenie ZV
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv
+      Original: 'ZV-Befehl'
+  - index: 2191
+    type: string
+    value: Wskaznik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv line 15
+      Original: 'Zeiger'
+  - index: 2208
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv line 15
+      Original: 'Daten'
+  - index: 2224
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 2236
+    type: string
+    value: < F1 >  Wartosci analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Analogwerte'
+  - index: 2241
+    type: string
+    value: < F2 >  Wejscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Eingänge'
+  - index: 2246
+    type: string
+    value: < F3 >  Wyjscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Ausgänge'
+  - index: 2251
+    type: string
+    value: < F4 >  Odczyt K-Bus (wejscia/wyjscia)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  K-Bus (Ein-/Ausgänge) lesen'
+  - index: 2256
+    type: string
+    value: < F5 >  Zdalne zamykanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Funkschließanlage'
+  - index: 2261
+    type: string
+    value: < F6 >  Zdalne zamykanie (wewnetrzne)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F6 >  Funkschließanlage (intern)'
+  - index: 2266
+    type: string
+    value: < F7 >  Magistrala LIN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F7 >  LIN-Bus'
+  - index: 2271
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2276
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2281
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Zurück'
+  - index: 2286
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2291
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2296
+    type: string
+    value: Odczyt statusu / wartosci analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog
+      Original: 'Status lesen / Analogwerte'
+  - index: 2314
+    type: string
+    value: "Napiecie zacisk 30E [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Spannung Klemme 30E [Volt] : '
+  - index: 2330
+    type: string
+    value: "Napiecie zacisk 30PULL [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 1
+      Original: 'Spannung Klemme 30PULL [Volt] : '
+  - index: 2346
+    type: string
+    value: "Prad podnosnika szyby strona kierowcy [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 2
+      Original: 'Strom Fensterheber Fahrerseite [Ampere] : '
+  - index: 2362
+    type: string
+    value: "Prad podnosnika szyby strona pasazera [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 3
+      Original: 'Strom Fensterheber Beifahrerseite [Ampere] : '
+  - index: 2378
+    type: string
+    value: "Prad podnosnika szyby strona kierowcy tyl [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 4
+      Original: 'Strom Fensterheber Fahrerseite hinten [Ampere] : '
+  - index: 2394
+    type: string
+    value: "Prad podnosnika szyby strona pasazera tyl [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 5
+      Original: 'Strom Fensterheber Beifahrerseite hinten [Ampere] : '
+  - index: 2410
+    type: string
+    value: "Prad rozruchowy podnosnika szyby strona kierowcy [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 6
+      Original: 'Anlaufstrom Fensterheber Fahrerseite [Ampere] : '
+  - index: 2426
+    type: string
+    value: "Prad rozruchowy podnosnika szyby strona pasazera tyl [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 7
+      Original: 'Anlaufstrom Fensterheber Beifahrerseite hinten [Ampere] : '
+  - index: 2442
+    type: string
+    value: "Prad rozruchowy podnosnika szyby strona kierowcy tyl [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 8
+      Original: 'Anlaufstrom Fensterheber Fahrerseite hinten [Ampere] : '
+  - index: 2458
+    type: string
+    value: "Prad rozruchowy podnosnika szyby strona pasazera tyl [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 9
+      Original: 'Anlaufstrom Fensterheber Beifahrerseite hinten [Ampere] : '
+  - index: 2474
+    type: string
+    value: "Prad calkowity IC17 (ULQ2003) [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 10
+      Original: 'Summenstrom IC17 (ULQ2003) [Ampere] : '
+  - index: 2490
+    type: string
+    value: "Napiecie potencjometru wycieraczek [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 11
+      Original: 'Spannung Potentiometer Wischer [Volt] : '
+  - index: 2506
+    type: string
+    value: "Stopien potencjometru wycieraczek [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 12
+      Original: 'Stufe Potentiometer Wischer [1] : '
+  - index: 2522
+    type: string
+    value: "Predkosc / K-Bus [km/h] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 13
+      Original: 'Geschwindigkeit / K-Bus [km/h] : '
+  - index: 2538
+    type: string
+    value: "Klasa predkosci wycieranie/spryskiwanie [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 14
+      Original: 'Geschwindigkeitsklasse Wischen/Waschen [1] : '
+  - index: 2554
+    type: string
+    value: "Stosunek napiec zabezp. przed przytrzasnieciem drzwi kierowcy [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 15
+      Original: 'Spannungsverhältnis Einklemmschutz Fahrertür [1] : '
+  - index: 2570
+    type: string
+    value: "Stosunek napiec zabezp. przed przytrzasnieciem drzwi pasazera [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 16
+      Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür [1] : '
+  - index: 2586
+    type: string
+    value: "Stosunek napiec zabezp. przed przytrzasnieciem drzwi kierowcy tyl [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 17
+      Original: 'Spannungsverhältnis Einklemmschutz Fahrertür hinten [1] : '
+  - index: 2602
+    type: string
+    value: "Stosunek napiec zabezp. przed przytrzasnieciem drzwi pasazera tyl [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 18
+      Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür hinten [1] : '
+  - index: 2618
+    type: string
+    value: "Napiecie zacisku 30 dla zabezp. przed przytrzasnieciem [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 19
+      Original: 'Spannung Klemme 30 für Einklemmschutz [Volt] : '
+  - index: 2634
+    type: string
+    value: "Napiecie odlaczania odbiornikow 1 [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 20
+      Original: 'Spannung Verbraucherabschaltung 1 [Volt] : '
+  - index: 2646
+    type: string
+    value: Odczyt statusu / wejscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang
+      Original: 'Status lesen / Eingänge'
+  - index: 2658
+    type: string
+    value: < F1 >  Podnosniki szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 2663
+    type: string
+    value: < F2 >  Zamek centralny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 2668
+    type: string
+    value: < F3 >  Styki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F3 >  Kontakt'
+  - index: 2673
+    type: string
+    value: < F4 >  Wycieranie i spryskiwanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F4 >  Wischen und Waschen'
+  - index: 2678
+    type: string
+    value: < F5 >  Alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F5 >  Diebstahlwarnanlage'
+  - index: 2683
+    type: string
+    value: < F6 >  Diagnoza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F6 >  Diagnose'
+  - index: 2688
+    type: string
+    value: < F7 >  Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F7 >  Sonst'
+  - index: 2693
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2698
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2703
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F10>  Zurück'
+  - index: 2708
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2713
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2718
+    type: string
+    value: Wejscia / podnosniki szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh
+      Original: 'Eingänge / Fensterheber'
+  - index: 2734
+    type: string
+    value: Przelacznik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Schalter'
+  - index: 2739
+    type: string
+    value: otworz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'auf'
+  - index: 2744
+    type: string
+    value: zamknij
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'zu'
+  - index: 2749
+    type: string
+    value: Podnosnik szyby kierowca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Fahrer'
+  - index: 2766
+    type: string
+    value: Podnosnik szyby pasazer
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Beifahrer'
+  - index: 2783
+    type: string
+    value: Podnosnik szyby kierowca tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Fahrer hinten'
+  - index: 2800
+    type: string
+    value: Podnosnik szyby pasazer tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Beifahrer hinten'
+  - index: 2817
+    type: string
+    value: Podnosnik szyby kierowca tyl 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Fahrer hinten 2'
+  - index: 2834
+    type: string
+    value: Podnosnik szyby pasazer tyl 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Beifahrer hinten 2'
+  - index: 2853
+    type: string
+    value: Blokada dzieci tylnych podnosnikow szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 1
+      Original: 'Kindersicherung Fensterheber hinten'
+  - index: 2864
+    type: string
+    value: Wejscia / zamek centralny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv
+      Original: 'Eingänge / Zentralverriegelung'
+  - index: 2880
+    type: string
+    value: Zamykanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Verriegeln'
+  - index: 2885
+    type: string
+    value: Otwieranie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Entriegeln'
+  - index: 2890
+    type: string
+    value: Drzwi kierowcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Fahrertür'
+  - index: 2907
+    type: string
+    value: Drzwi pasazera
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Beifahrertür'
+  - index: 2924
+    type: string
+    value: Klapa bagaznika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Heckklappe'
+  - index: 2943
+    type: string
+    value: Pilot zamka centralnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 1
+      Original: 'Funkfernbedienung Zentralverriegelung'
+  - index: 2956
+    type: string
+    value: Przycisk Centerlock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Centerlock'
+  - index: 2967
+    type: string
+    value: Przycisk otwierania klapy bagaznika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Entriegeln Heckklappe'
+  - index: 2978
+    type: string
+    value: Przycisk otwierania klapy bagaznika wewn.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Entriegeln Heckklappe innen'
+  - index: 2989
+    type: string
+    value: Przycisk otwierania tylnej szyby
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Entriegeln Heckscheibe'
+  - index: 3002
+    type: string
+    value: "Kabriolet: pozycja hotelowa schowka"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 3
+      Original: 'Cabrio: Hotelstellung Handschuhfach'
+  - index: 3013
+    type: string
+    value: "Kabriolet: przycisk otwierania pokrywy dachu"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 3
+      Original: 'Cabrio: Taster Verdeckdeckel Öffnen'
+  - index: 3018
+    type: string
+    value: (tylko dach mech.)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 3
+      Original: '(nur mech. Verdeck)'
+  - index: 3029
+    type: string
+    value: Wejscia / styki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt
+      Original: 'Eingänge / Kontakt'
+  - index: 3045
+    type: string
+    value: Styk drzwi kierowcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 0
+      Original: 'Türkontakt Fahrertür'
+  - index: 3058
+    type: string
+    value: Styk drzwi pasazera
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 1
+      Original: 'Türkontakt Beifahrertür'
+  - index: 3071
+    type: string
+    value: Styk drzwi kierowcy tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 2
+      Original: 'Türkontakt Fahrertür hinten'
+  - index: 3084
+    type: string
+    value: Styk drzwi pasazera tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 3
+      Original: 'Türkontakt Beifahrertür hinten'
+  - index: 3097
+    type: string
+    value: Styk klapy bagaznika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 4
+      Original: 'Kontakt Heckklappe'
+  - index: 3110
+    type: string
+    value: Styk tylnej szyby
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 5
+      Original: 'Kontakt Heckscheibe'
+  - index: 3123
+    type: string
+    value: Styk maski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 6
+      Original: 'Kontakt Motorhaube'
+  - index: 3136
+    type: string
+    value: Styk schowka
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 7
+      Original: 'Kontakt Handschuhfach'
+  - index: 3149
+    type: string
+    value: "Kabriolet:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Cabrio:'
+  - index: 3154
+    type: string
+    value: Zamek pokrywy dachu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Schloss Verdeckdeckel'
+  - index: 3159
+    type: string
+    value: Strona kierowcy otwarta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Fahrerseite offen'
+  - index: 3164
+    type: string
+    value: (tylko dach mech.)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: '(nur mech. Verdeck)'
+  - index: 3175
+    type: string
+    value: Strona pasazera otwarta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Beifahrerseite offen'
+  - index: 3180
+    type: string
+    value: (tylko dach mech.)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: '(nur mech. Verdeck)'
+  - index: 3191
+    type: string
+    value: "Kabriolet:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Cabrio:'
+  - index: 3196
+    type: string
+    value: Domykanie otwarte
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Zuziehhilfe offen'
+  - index: 3207
+    type: string
+    value: Wejscia / wycieranie i spryskiwanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa
+      Original: 'Eingänge / Wischen und Waschen'
+  - index: 3223
+    type: string
+    value: Przelacznik wycieraczek bieg 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 0
+      Original: 'Schalter Wischerstufe 1'
+  - index: 3236
+    type: string
+    value: Przelacznik wycieraczek bieg 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 1
+      Original: 'Schalter Wischerstufe 2'
+  - index: 3249
+    type: string
+    value: Styk polozenia spoczynkowego wycieraczek
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 2
+      Original: 'Rückstellkontakt Wischer'
+  - index: 3262
+    type: string
+    value: Przelacznik spryskiwacza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 3
+      Original: 'Schalter Waschen'
+  - index: 3273
+    type: string
+    value: Wejscia / alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa
+      Original: 'Eingänge / Diebstahlwarnanlage'
+  - index: 3289
+    type: string
+    value: Ochrona wnetrza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa line 0
+      Original: 'Innenraumschutz'
+  - index: 3302
+    type: string
+    value: Ochrona wnetrza 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa line 1
+      Original: 'Innenraumschutz 2'
+  - index: 3315
+    type: string
+    value: Czujnik przechylu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa line 2
+      Original: 'Neigungsgeber'
+  - index: 3326
+    type: string
+    value: Wejscia / diagnoza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag
+      Original: 'Eingänge / Diagnose'
+  - index: 3342
+    type: string
+    value: Diagnoza otwierania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 0
+      Original: 'Diagnose Entriegeln'
+  - index: 3353
+    type: string
+    value: Klapa bagaznika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 0
+      Original: 'Heckklappe'
+  - index: 3366
+    type: string
+    value: Diagnoza zamykania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 1
+      Original: 'Diagnose Verriegeln'
+  - index: 3377
+    type: string
+    value: Drzwi kierowcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 1
+      Original: 'Fahrertür'
+  - index: 3390
+    type: string
+    value: Diagnoza zabezpieczenia centralnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 2
+      Original: 'Diagnose Zentralsichern'
+  - index: 3403
+    type: string
+    value: Diagnoza pompy spryskiwacza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 3
+      Original: 'Diagnose Waschpumpe'
+  - index: 3416
+    type: string
+    value: Diagnoza odlaczania odbiornikow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 4
+      Original: 'Diagnose Verbraucherabschaltung'
+  - index: 3429
+    type: string
+    value: Diagnoza oswietlenia wnetrza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 5
+      Original: 'Diagnose Innenlicht'
+  - index: 3442
+    type: string
+    value: Diagnoza statusu alarmu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 6
+      Original: 'Diagnose Status Diebstahlwarnanlage'
+  - index: 3453
+    type: string
+    value: Wejscia / inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst
+      Original: 'Eingänge / Sonst'
+  - index: 3469
+    type: string
+    value: Wlacznik oswietlenia wnetrza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 0
+      Original: 'Schalter Innenlicht'
+  - index: 3482
+    type: string
+    value: Czujnik zderzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 1
+      Original: 'Crash-Sensor'
+  - index: 3495
+    type: string
+    value: Zacisk R sprzetowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Klemme R Hardware'
+  - index: 3506
+    type: string
+    value: Zasilanie oswietlenia wnetrza, pompy spryskiwacza, ...
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Versorgung Innenlicht, Waschpumpe, ...'
+  - index: 3517
+    type: string
+    value: Zasilanie zamka centralnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Versorgung Zentralverriegelung'
+  - index: 3528
+    type: string
+    value: Zasilanie przednich podnosnikow szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Versorgung Fensterheber vorne'
+  - index: 3541
+    type: string
+    value: Diagnoza grzania dysz spryskiwacza lewa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 3
+      Original: 'Diagnose Spritzdüsenheizung links'
+  - index: 3554
+    type: string
+    value: Diagnoza grzania dysz spryskiwacza prawa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 4
+      Original: 'Diagnose Spritzdüsenheizung rechts'
+  - index: 3565
+    type: string
+    value: Odczyt statusu / wyjscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang
+      Original: 'Status lesen / Ausgänge'
+  - index: 3577
+    type: string
+    value: < F1 >  Podnosniki szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 3582
+    type: string
+    value: < F2 >  Zamek centralny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 3587
+    type: string
+    value: < F3 >  Wycieranie i spryskiwanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F3 >  Wischen und Waschen'
+  - index: 3592
+    type: string
+    value: < F4 >  Alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F4 >  Diebstahlwarnanlage'
+  - index: 3597
+    type: string
+    value: < F5 >  Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F5 >  Sonst'
+  - index: 3602
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 3607
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 3612
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F10>  Zurück'
+  - index: 3617
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 3622
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 3627
+    type: string
+    value: Wyjscia / podnosniki szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh
+      Original: 'Ausgänge / Fensterheber'
+  - index: 3643
+    type: string
+    value: otworz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'auf'
+  - index: 3648
+    type: string
+    value: zamknij
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'zu'
+  - index: 3653
+    type: string
+    value: Silnik strona kierowcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Fahrerseite'
+  - index: 3670
+    type: string
+    value: Silnik strona pasazera
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Beifahrerseite'
+  - index: 3687
+    type: string
+    value: Silnik strona kierowcy tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Fahrerseite hinten'
+  - index: 3704
+    type: string
+    value: Silnik strona pasazera tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Beifahrerseite hinten'
+  - index: 3723
+    type: string
+    value: Zabezp. przed przytrzasnieciem
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 1
+      Original: 'Einklemmschutz'
+  - index: 3734
+    type: string
+    value: Wyjscia / zamek centralny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv
+      Original: 'Ausgänge / Zentralverriegelung'
+  - index: 3750
+    type: string
+    value: Silnik zamykania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 0
+      Original: 'Motor Verriegeln'
+  - index: 3763
+    type: string
+    value: Silnik zamykania drzwi kierowcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 1
+      Original: 'Motor Verriegeln Fahrertür'
+  - index: 3776
+    type: string
+    value: Silnik zabezpieczenia centralnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 2
+      Original: 'Motor Zentralsichern'
+  - index: 3789
+    type: string
+    value: Silnik otwierania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 3
+      Original: 'Motor Entriegeln'
+  - index: 3802
+    type: string
+    value: Silnik otwierania klapy bagaznika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 4
+      Original: 'Motor Entriegeln Heckklappe'
+  - index: 3815
+    type: string
+    value: Przekaznik otwierania tylnej szyby
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 5
+      Original: 'Relais Entriegeln Heckscheibe'
+  - index: 3826
+    type: string
+    value: Wyjscia / wycieranie i spryskiwanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa
+      Original: 'Ausgänge / Wischen und Waschen'
+  - index: 3842
+    type: string
+    value: Przekaznik wycieraczek bieg 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 0
+      Original: 'Relais Wischerstufe 1'
+  - index: 3855
+    type: string
+    value: Przekaznik wycieraczek bieg 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 1
+      Original: 'Relais Wischerstufe 2'
+  - index: 3868
+    type: string
+    value: Pompa spryskiwacza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 2
+      Original: 'Waschpumpe'
+  - index: 3881
+    type: string
+    value: Przekaznik spryskiwaczy reflektorow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 3
+      Original: 'Relais Scheinwerferreinigung'
+  - index: 3892
+    type: string
+    value: Wyjscia / alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa
+      Original: 'Ausgänge / Diebstahlwarnanlage'
+  - index: 3908
+    type: string
+    value: Syrena alarmowa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa line 0
+      Original: 'Sirene Alarmhorn'
+  - index: 3921
+    type: string
+    value: Dioda LED alarmu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa line 1
+      Original: 'LED Diebstahlwarnanlage'
+  - index: 3934
+    type: string
+    value: Status alarmu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa line 2
+      Original: 'Status Diebstahlwarnanlage'
+  - index: 3945
+    type: string
+    value: Wyjscia / inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst
+      Original: 'Ausgänge / Sonst'
+  - index: 3961
+    type: string
+    value: Oswietlenie wnetrza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 0
+      Original: 'Innenlicht'
+  - index: 3974
+    type: string
+    value: Odlaczanie odbiornikow WL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 1
+      Original: 'Verbraucherabschaltung EIN'
+  - index: 3987
+    type: string
+    value: Odlaczanie odbiornikow 2 WL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 2
+      Original: 'Verbraucherabschaltung 2 EIN'
+  - index: 4000
+    type: string
+    value: Wlacz pull-up
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 3
+      Original: 'Enable Pull Up'
+  - index: 4013
+    type: string
+    value: Wlacz sygnaly analogowe grupa 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 4
+      Original: 'Enable Analogsignale Gruppe 1'
+  - index: 4026
+    type: string
+    value: Grzanie dysz spryskiwacza lewa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 5
+      Original: 'Spritzdüsenheizung links'
+  - index: 4039
+    type: string
+    value: Grzanie dysz spryskiwacza prawa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 6
+      Original: 'Spritzdüsenheizung rechts'
+  - index: 4050
+    type: string
+    value: Odczyt K-Bus (wejscia/wyjscia)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus
+      Original: 'K-Bus (Ein-/Ausgänge) lesen'
+  - index: 4066
+    type: string
+    value: "CVM: szyby otworz"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Fenster auf'
+  - index: 4077
+    type: string
+    value: "CVM: szyby zamknij"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Fenster zu'
+  - index: 4088
+    type: string
+    value: "CVM: dach otworz"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Verdeck auf'
+  - index: 4099
+    type: string
+    value: "CVM: dach zamknij"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Verdeck zu'
+  - index: 4112
+    type: string
+    value: Zacisk R
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 1
+      Original: 'Klemme R'
+  - index: 4123
+    type: string
+    value: Zacisk 15
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 1
+      Original: 'Klemme 15'
+  - index: 4134
+    type: string
+    value: Zacisk 58
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 1
+      Original: 'Klemme 58'
+  - index: 4147
+    type: string
+    value: EWS zwolniony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 2
+      Original: 'EWS freigeschaltet'
+  - index: 4158
+    type: string
+    value: wlozony wazny klucz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 2
+      Original: 'gültiger Schlüssel steckt'
+  - index: 4171
+    type: string
+    value: Przebicie opony aktywne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 3
+      Original: 'Reifenstechen aktiv'
+  - index: 4184
+    type: string
+    value: System w trybie crash
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 4
+      Original: 'System im Crash-Mode'
+  - index: 4197
+    type: string
+    value: System w trybie diagnozy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 5
+      Original: 'System im Diagnosemode'
+  - index: 4210
+    type: string
+    value: Zamek centralny zamkniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 6
+      Original: 'Zentralverriegelung ist verriegelt'
+  - index: 4223
+    type: string
+    value: Zamek centralny zabezpieczony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 7
+      Original: 'Zentralverriegelung ist gesichert'
+  - index: 4236
+    type: string
+    value: Zamek centralny odbezpieczony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 8
+      Original: 'Zentralverriegelung ist entsichert'
+  - index: 4249
+    type: string
+    value: Zamek centralny selektywnie otwarty
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 9
+      Original: 'Zentralverriegelung ist selektiv entriegelt'
+  - index: 4262
+    type: string
+    value: Swiatla awaryjne po zderzeniu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 10
+      Original: 'Crash Warnblinken'
+  - index: 4275
+    type: string
+    value: Alarm optyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 11
+      Original: 'Optischer Alarm'
+  - index: 4288
+    type: string
+    value: Slaba bateria pilota
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'FB-Sender Batterie schwach'
+  - index: 4299
+    type: string
+    value: Numer pilota dostepny (personalizacja)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'FB-Nummer liegt vor (Personalisierung)'
+  - index: 4310
+    type: string
+    value: Nadajnik / ostatnio nacisniety ER
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Sender / zuletzt ER gedrückt'
+  - index: 4337
+    type: string
+    value: Przycisk zamykania nacisniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Taste Verriegeln gedrückt'
+  - index: 4348
+    type: string
+    value: Przycisk otwierania nacisniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Taste Entriegeln gedrückt'
+  - index: 4359
+    type: string
+    value: Przycisk klapy bagaznika nacisniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Taste Heckklappe gedrückt'
+  - index: 4372
+    type: string
+    value: Status pokrywa dachu odblokowana
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 13
+      Original: 'Status Verdeckklappe entriegelt'
+  - index: 4383
+    type: string
+    value: Wejscia zdalnego zamykania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk
+      Original: 'Eingänge Funkschließanlage'
+  - index: 4399
+    type: string
+    value: Nadajnik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 0
+      Original: 'Sender'
+  - index: 4428
+    type: string
+    value: Odebrano sygnal radiowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 1
+      Original: 'Funksignal empfangen'
+  - index: 4441
+    type: string
+    value: Odebrano sygnaly kluczyka radiowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 2
+      Original: 'Funkschlüsselsignale empfangen'
+  - index: 4454
+    type: string
+    value: Pilot przycisk 1 nacisniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 3
+      Original: 'Fernbedienung Taste 1 betätigt'
+  - index: 4465
+    type: string
+    value: Pilot przycisk 2 nacisniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 3
+      Original: 'Fernbedienung Taste 2 betätigt'
+  - index: 4476
+    type: string
+    value: Pilot przycisk 3 nacisniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 3
+      Original: 'Fernbedienung Taste 3 betätigt'
+  - index: 4489
+    type: string
+    value: Mozliwa inicjalizacja kluczyka radiowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 4
+      Original: 'Initialisierung Funkschlüssel möglich'
+  - index: 4502
+    type: string
+    value: Klucz nadajnik 1 slaba bateria
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 1 Batterie schwach'
+  - index: 4513
+    type: string
+    value: Klucz nadajnik 2 slaba bateria
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 2 Batterie schwach'
+  - index: 4524
+    type: string
+    value: Klucz nadajnik 3 slaba bateria
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 3 Batterie schwach'
+  - index: 4535
+    type: string
+    value: Klucz nadajnik 4 slaba bateria
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 4 Batterie schwach'
+  - index: 4548
+    type: string
+    value: Polecenie FS IB
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 6
+      Original: 'FS IB-Befehl'
+  - index: 4561
+    type: string
+    value: Przycisk otwierania klapy bagaznika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 7
+      Original: 'Taste Entriegeln Heckklappe'
+  - index: 4572
+    type: string
+    value: Zamek centralny otwieranie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 7
+      Original: 'Zentralverriegelung Entriegeln'
+  - index: 4583
+    type: string
+    value: Zamek centralny zamykanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 7
+      Original: 'Zentralverriegelung Verriegeln'
+  - index: 4594
+    type: string
+    value: Zdalne zamykanie (dane z pamieci wewnetrznej)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern
+      Original: 'Funkschließanlage (Daten aus dem internen Speicher)'
+  - index: 4611
+    type: string
+    value: "Bledny JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in screen s_status_funk_intern
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 4615
+    type: string
+    value: "Liczba zainicjalizowanych kluczy :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 0
+      Original: 'Anzahl der initialisierten Schlüssel :'
+  - index: 4628
+    type: string
+    value: brak danych
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 0
+      Original: 'keine Daten'
+  - index: 4635
+    type: string
+    value: aktualny klucz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 1
+      Original: 'aktueller Schlüssel'
+  - index: 4640
+    type: string
+    value: "Numer :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 1
+      Original: 'Nummer :'
+  - index: 4652
+    type: string
+    value: "Kod :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 1
+      Original: 'Code :'
+  - index: 4666
+    type: string
+    value: wszystkie klucze
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'alle Schlüssel'
+  - index: 4671
+    type: string
+    value: "Numer :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4681
+    type: string
+    value: "Kod :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Code :'
+  - index: 4693
+    type: string
+    value: "Numer :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4703
+    type: string
+    value: "Kod :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Code :'
+  - index: 4715
+    type: string
+    value: "Numer :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4725
+    type: string
+    value: "Kod :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Code :'
+  - index: 4737
+    type: string
+    value: "Numer :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4747
+    type: string
+    value: "Kod :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Code :'
+  - index: 4759
+    type: string
+    value: Wybor statusu magistrali LIN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg
+      Original: 'Status LIN-Bus Auswahl'
+  - index: 4771
+    type: string
+    value: < F1 >  Odczyt statusu magistrali LIN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F1 >  LIN-Bus Status lesen'
+  - index: 4776
+    type: string
+    value: < F2 >  Status magistrali LIN, tylko E83
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F2 >  LIN-Bus Status, nur E83'
+  - index: 4781
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4786
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F10>  Zurück'
+  - index: 4791
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 4796
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4801
+    type: string
+    value: Odczyt statusu magistrali LIN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin
+      Original: 'LIN-Bus Status lesen'
+  - index: 4817
+    type: string
+    value: Przelacznik lusterek FAT/BFT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Umschalter Außenspiegel FAT/BFT'
+  - index: 4838
+    type: string
+    value: Przycisk skladania lusterek
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Taster Außenspiegel Beiklappen'
+  - index: 4859
+    type: string
+    value: Lusterko FAT/BFT poziomo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Außenspiegel FAT/BFT Horizontal'
+  - index: 4880
+    type: string
+    value: Lusterko FAT/BFT pionowo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Außenspiegel FAT/BFT Vertikal'
+  - index: 4901
+    type: string
+    value: Informacja sterowania lusterkiem
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Ansteuerinformation Außenspiegel'
+  - index: 4922
+    type: string
+    value: Kierunek regulacji lusterka
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Außenspiegel Verstellrichtung'
+  - index: 4947
+    type: string
+    value: Skladanie lusterek
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Beiklappen Aussenspiegel'
+  - index: 4968
+    type: string
+    value: Czas wlaczenia grzania lusterek
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Einschaltzeit Heizung Außenspiegel'
+  - index: 4997
+    type: string
+    value: Magistrala LIN, tylko E83
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83
+      Original: 'LIN-Bus, nur E83'
+  - index: 5013
+    type: string
+    value: Sterowanie podnosnikiem LP FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber VL FAT'
+  - index: 5038
+    type: string
+    value: Sterowanie podnosnikiem LT FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber HL FAT'
+  - index: 5063
+    type: string
+    value: Sterowanie podnosnikiem PP FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber VR FAT'
+  - index: 5088
+    type: string
+    value: Sterowanie podnosnikiem PT FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber HR FAT'
+  - index: 5113
+    type: string
+    value: Uzycie przycisku funkcyjnego 1 FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Bedienung Funktionstaste 1 FAT'
+  - index: 5132
+    type: string
+    value: Stan 1. przycisku funkcyjnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Zustand 1. Funktionstaste'
+  - index: 5151
+    type: string
+    value: Kat obrotu sciemniacza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Dimmer Drehwinkel'
+  - index: 5170
+    type: string
+    value: "Prosze najpierw wybrac grupe sygnalow:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Bitte wählen Sie zunächst die Signal-Gruppe:'
+  - index: 5180
+    type: string
+    value: < F1 >  Wejscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F1 >  Eingänge'
+  - index: 5185
+    type: string
+    value: < F2 >  Wyjscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F2 >  Ausgänge'
+  - index: 5190
+    type: string
+    value: < F3 >  Zdalne zamykanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F3 >  Funkschließanlage'
+  - index: 5195
+    type: string
+    value: < F5 >  bez potwierdzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F5 >  ohne Quittierung'
+  - index: 5200
+    type: string
+    value: < F6 >  z potwierdzeniem
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F6 >  mit Quittierung'
+  - index: 5206
+    type: string
+    value: "Status : bez potwierdzenia     "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : ohne Quittierung     '
+  - index: 5211
+    type: string
+    value: "Status : z potwierdzeniem      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : mit Quittierung      '
+  - index: 5216
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 5221
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F10>  Exit'
+  - index: 5226
+    type: string
+    value: Sterowanie / wejscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang
+      Original: 'Steuern / Eingänge'
+  - index: 5238
+    type: string
+    value: < F1 >  Podnosniki szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 5243
+    type: string
+    value: < F2 >  Zamek centralny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 5248
+    type: string
+    value: < F3 >  Styki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F3 >  Kontakt'
+  - index: 5253
+    type: string
+    value: < F4 >  Wycieranie i spryskiwanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F4 >  Wischen und Waschen'
+  - index: 5258
+    type: string
+    value: < F5 >  Alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F5 >  Diebstahlwarnanlage'
+  - index: 5263
+    type: string
+    value: < F6 >  Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F6 >  Sonst'
+  - index: 5268
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 5273
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5278
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F10>  Zurück'
+  - index: 5283
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 5288
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 5383
+    type: string
+    value: Sterowanie / wyjscia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang
+      Original: 'Steuern / Ausgänge'
+  - index: 5395
+    type: string
+    value: < F1 >  Podnosniki szyb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 5400
+    type: string
+    value: < F2 >  Zamek centralny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 5405
+    type: string
+    value: < F3 >  Wycieranie i spryskiwanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F3 >  Wischen und Waschen'
+  - index: 5410
+    type: string
+    value: < F4 >  Alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F4 >  Diebstahlwarnanlage'
+  - index: 5415
+    type: string
+    value: < F5 >  Regulacja lusterek
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F5 >  Spiegelverstellung'
+  - index: 5420
+    type: string
+    value: < F6 >  Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F6 >  Sonst'
+  - index: 5425
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 5430
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5435
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F10>  Zurück'
+  - index: 5440
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 5445
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 5588
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 5596
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 5598
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 5601
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 5602
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 5603
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 5604
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 5606
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 5611
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 5634
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 5635
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 5636
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 5637
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 5638
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 5639
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 5
+    value: Zamek c.
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 8
+    value: Druk sh.
+    notes: "Original: 'Druck S.'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Analog.
+    notes: "Original: 'Analog'"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: Wejscie
+    notes: "Original: 'Eingang'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Wyjscie
+    notes: "Original: 'Ausgang'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Pilot
+    notes: "Original: 'Funk'"
+  - kind: menu_item
+    parent: m_status
+    slot: 6
+    value: Pilot wew.
+    notes: "Original: 'Funk int.'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 1
+    value: Szyby
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 2
+    value: Zamek c.
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 3
+    value: Styki
+    notes: "Original: 'Kontakt'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 4
+    value: Wyc/Spr
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 7
+    value: Inne
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 1
+    value: Szyby
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 2
+    value: Zamek c.
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 3
+    value: Wyc/Spr
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 5
+    value: Inne
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status_lin_allg
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_lin_allg
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_lin_allg
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Wejscie
+    notes: "Original: 'Eingang'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Wyjscie
+    notes: "Original: 'Ausgang'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Pilot
+    notes: "Original: 'Funk'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: bez Quit
+    notes: "Original: 'ohne Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: z Quit
+    notes: "Original: 'mit Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 1
+    value: Szyby
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 2
+    value: Zamek c.
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 3
+    value: Styki
+    notes: "Original: 'Kontakt'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 4
+    value: Wyc/Spr
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 6
+    value: Inne
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 1
+    value: Szyby
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 2
+    value: Zamek c.
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 3
+    value: Wyc/Spr
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 5
+    value: Lusterko
+    notes: "Original: 'Spiegel'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 6
+    value: Inne
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_code
+    slot: 0
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 0
+    value: 1. polecenie ZC
+    notes: "Original: '1. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 1
+    value: 2. polecenie ZC
+    notes: "Original: '2. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 2
+    value: 3. polecenie ZC
+    notes: "Original: '3. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 3
+    value: 4. polecenie ZC
+    notes: "Original: '4. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 4
+    value: 5. polecenie ZC
+    notes: "Original: '5. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 5
+    value: 6. polecenie ZC
+    notes: "Original: '6. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 6
+    value: 7. polecenie ZC
+    notes: "Original: '7. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 7
+    value: 8. polecenie ZC
+    notes: "Original: '8. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 8
+    value: 9. polecenie ZC
+    notes: "Original: '9. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 9
+    value: 10. polecenie ZC
+    notes: "Original: '10. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 10
+    value: 11. polecenie ZC
+    notes: "Original: '11. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 11
+    value: 12. polecenie ZC
+    notes: "Original: '12. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 12
+    value: 13. polecenie ZC
+    notes: "Original: '13. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 13
+    value: 14. polecenie ZC
+    notes: "Original: '14. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 14
+    value: 15. polecenie ZC
+    notes: "Original: '15. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 15
+    value: Dane hex
+    notes: "Original: 'Hex-Daten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 0
+    value: Napiecie zacisk 30E
+    notes: "Original: 'Spannung Klemme 30E'"
+  - kind: line
+    parent: s_status_analog
+    slot: 1
+    value: Napiecie zacisk 30PULL
+    notes: "Original: 'Spannung Klemme 30PULL'"
+  - kind: line
+    parent: s_status_analog
+    slot: 2
+    value: Prad podnosnika szyby kierowca
+    notes: "Original: 'Strom Fensterheber Fahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 3
+    value: Prad podnosnika szyby pasazer
+    notes: "Original: 'Strom Fensterheber Beifahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 4
+    value: Prad podnosnika szyby kierowca tyl
+    notes: "Original: 'Strom Fensterheber Fahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 5
+    value: Prad podnosnika szyby pasazer tyl
+    notes: "Original: 'Strom Fensterheber Beifahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 6
+    value: Prad rozruchu podnosnika szyby kierowca
+    notes: "Original: 'Anlaufstrom Fensterheber Fahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 7
+    value: Prad rozruchu podnosnika szyby pasazer
+    notes: "Original: 'Anlaufstrom Fensterheber Beifahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 8
+    value: Prad rozruchu podnosnika szyby kierowca tyl
+    notes: "Original: 'Anlaufstrom Fensterheber Fahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 9
+    value: Prad rozruchu podnosnika szyby pasazer tyl
+    notes: "Original: 'Anlaufstrom Fensterheber Beifahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 10
+    value: Prad calkowity IC17 (ULQ2003)
+    notes: "Original: 'Summenstrom IC17 (ULQ2003)'"
+  - kind: line
+    parent: s_status_analog
+    slot: 11
+    value: Napiecie potencjometru wycieraczek
+    notes: "Original: 'Spannung Potentiometer Wischer'"
+  - kind: line
+    parent: s_status_analog
+    slot: 12
+    value: Stopien potencjometru wycieraczek
+    notes: "Original: 'Stufe Potentiometer Wischer'"
+  - kind: line
+    parent: s_status_analog
+    slot: 13
+    value: Predkosc / K-Bus
+    notes: "Original: 'Geschwindigkeit / K-Bus'"
+  - kind: line
+    parent: s_status_analog
+    slot: 14
+    value: Klasa predkosci wycieranie/spryskiwanie
+    notes: "Original: 'Geschwindigkeitsklasse Wischen/Waschen'"
+  - kind: line
+    parent: s_status_analog
+    slot: 15
+    value: Stosunek napiec zabezp. przed przytrz. drzwi kierowcy
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Fahrertür'"
+  - kind: line
+    parent: s_status_analog
+    slot: 16
+    value: Stosunek napiec zabezp. przed przytrz. drzwi pasazera
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür'"
+  - kind: line
+    parent: s_status_analog
+    slot: 17
+    value: Stosunek napiec zabezp. przed przytrz. drzwi kierowcy tyl
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Fahrertür hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 18
+    value: Stosunek napiec zabezp. przed przytrz. drzwi pasazera tyl
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 19
+    value: Napiecie zacisk 30 dla zabezp. przed przytrz.
+    notes: "Original: 'Spannung Klemme 30 für Einklemmschutz'"
+  - kind: line
+    parent: s_status_analog
+    slot: 20
+    value: Napiecie odlaczania odbiornikow 1
+    notes: "Original: 'Spannung Verbraucherabschaltung 1'"
+  - kind: line
+    parent: s_status_eingang_fh
+    slot: 0
+    value: Przelacznik podnosnika szyby
+    notes: "Original: 'Schalter Fensterheber'"
+  - kind: line
+    parent: s_status_eingang_fh
+    slot: 1
+    value: Blokada dziecieca szyb tylnych
+    notes: "Original: 'Kindersicherung Fensterheber hinten'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 0
+    value: Blokowanie / odblokowanie drzwi
+    notes: "Original: 'Verriegeln / Entriegeln Türen'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 1
+    value: Pilot zamka centralnego
+    notes: "Original: 'Funkfernbedienung Zentralverriegelung'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 2
+    value: Przycisk
+    notes: "Original: 'Taster'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 3
+    value: Kabriolet
+    notes: "Original: 'Cabrio'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 0
+    value: Styk drzwi kierowcy
+    notes: "Original: 'Türkontakt Fahrertür'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 1
+    value: Styk drzwi pasazera
+    notes: "Original: 'Türkontakt Beifahrertür'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 2
+    value: Styk drzwi kierowcy tyl
+    notes: "Original: 'Türkontakt Fahrertür hinten'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 3
+    value: Styk drzwi pasazera tyl
+    notes: "Original: 'Türkontakt Beifahrertür hinten'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 4
+    value: Styk klapy bagaznika
+    notes: "Original: 'Kontakt Heckklappe'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 5
+    value: Styk szyby tylnej
+    notes: "Original: 'Kontakt Heckscheibe'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 6
+    value: Styk maski
+    notes: "Original: 'Kontakt Motorhaube'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 7
+    value: Styk schowka
+    notes: "Original: 'Kontakt Handschuhfach'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 8
+    value: Kabriolet
+    notes: "Original: 'Cabrio'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 0
+    value: Przelacznik wycieraczek stopien 1
+    notes: "Original: 'Schalter Wischerstufe 1'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 1
+    value: Przelacznik wycieraczek stopien 2
+    notes: "Original: 'Schalter Wischerstufe 2'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 2
+    value: Styk polozenia spoczynkowego wycieraczek
+    notes: "Original: 'Rückstellkontakt Wischer'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 3
+    value: Przelacznik spryskiwacza
+    notes: "Original: 'Schalter Waschen'"
+  - kind: line
+    parent: s_status_eingang_dwa
+    slot: 0
+    value: Ochrona wnetrza
+    notes: "Original: 'Innenraumschutz'"
+  - kind: line
+    parent: s_status_eingang_dwa
+    slot: 1
+    value: Ochrona wnetrza 2
+    notes: "Original: 'Innenraumschutz 2'"
+  - kind: line
+    parent: s_status_eingang_dwa
+    slot: 2
+    value: Czujnik przechylu
+    notes: "Original: 'Neigungsgeber'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 0
+    value: Diagnoza odblokowanie
+    notes: "Original: 'Diagnose Entriegeln'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 1
+    value: Diagnoza blokowanie
+    notes: "Original: 'Diagnose Verriegeln'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 2
+    value: Diagnoza zabezpieczenie
+    notes: "Original: 'Diagnose Zentralsichern'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 3
+    value: Diagnoza pompa spryskiwacza
+    notes: "Original: 'Diagnose Waschpumpe'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 4
+    value: Diagnoza odlaczanie odbiornikow
+    notes: "Original: 'Diagnose Verbraucherabschaltung'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 5
+    value: Diagnoza oswietlenie wnetrza
+    notes: "Original: 'Diagnose Innenlicht'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 6
+    value: Diagnoza status alarmu
+    notes: "Original: 'Diagnose Status Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 0
+    value: Wlacznik oswietlenia wnetrza
+    notes: "Original: 'Schalter Innenlicht'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 1
+    value: Czujnik zderzenia
+    notes: "Original: 'Crash-Sensor'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 2
+    value: Napiecia
+    notes: "Original: 'Spannungen'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 3
+    value: Diagnoza grzanie dysz lewe
+    notes: "Original: 'Diagnose Spritzdüsenheizung links'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 4
+    value: Diagnoza grzanie dysz prawe
+    notes: "Original: 'Diagnose Spritzdüsenheizung rechts'"
+  - kind: line
+    parent: s_status_ausgang_fh
+    slot: 0
+    value: Wyjscia podnosnikow szyb
+    notes: "Original: 'Ausgänge Fensterheber'"
+  - kind: line
+    parent: s_status_ausgang_fh
+    slot: 1
+    value: Zabezpieczenie przed przytrzasnieciem
+    notes: "Original: 'Einklemmschutz'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 0
+    value: Silnik blokowanie
+    notes: "Original: 'Motor Verriegeln'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 1
+    value: Silnik blokowanie drzwi kierowcy
+    notes: "Original: 'Motor Verriegeln Fahrertür'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 2
+    value: Silnik zabezpieczenie
+    notes: "Original: 'Motor Zentralsichern'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 3
+    value: Silnik odblokowanie
+    notes: "Original: 'Motor Entriegeln'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 4
+    value: Silnik odblokowanie klapy bagaznika
+    notes: "Original: 'Motor Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 5
+    value: Przekaznik odblokowania szyby tylnej
+    notes: "Original: 'Relais Entriegeln Heckscheibe'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 0
+    value: Przekaznik wycieraczek stopien 1
+    notes: "Original: 'Relais Wischerstufe 1'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 1
+    value: Przekaznik wycieraczek stopien 2
+    notes: "Original: 'Relais Wischerstufe 2'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 2
+    value: Pompa spryskiwacza
+    notes: "Original: 'Waschpumpe'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 3
+    value: Przekaznik spryskiwaczy reflektorow
+    notes: "Original: 'Relais Scheinwerferreinigung'"
+  - kind: line
+    parent: s_status_ausgang_dwa
+    slot: 0
+    value: Syrena / sygnal alarmu
+    notes: "Original: 'Sirene / Alarmhorn'"
+  - kind: line
+    parent: s_status_ausgang_dwa
+    slot: 1
+    value: LED alarmu
+    notes: "Original: 'LED Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_status_ausgang_dwa
+    slot: 2
+    value: Status alarmu
+    notes: "Original: 'Status Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 0
+    value: Oswietlenie wnetrza
+    notes: "Original: 'Innenlicht'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 1
+    value: Odlaczanie odbiornikow WL
+    notes: "Original: 'Verbraucherabschaltung EIN'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 2
+    value: Odlaczanie odbiornikow 2 WL
+    notes: "Original: 'Verbraucherabschaltung 2 EIN'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 3
+    value: Aktywacja pull-up
+    notes: "Original: 'Enable Pull Up'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 4
+    value: Aktywacja sygnalow analog. grupa 1
+    notes: "Original: 'Enable Analogsignale Gruppe 1'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 5
+    value: Grzanie dysz lewe
+    notes: "Original: 'Spritzdüsenheizung links'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 6
+    value: Grzanie dysz prawe
+    notes: "Original: 'Spritzdüsenheizung rechts'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 0
+    value: Zadanie od CVM
+    notes: "Original: 'Anforderung von CVM'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 1
+    value: Zaciski
+    notes: "Original: 'Klemmen'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 3
+    value: Przebicie opony aktywne
+    notes: "Original: 'Reifenstechen aktiv'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 4
+    value: System w trybie crash
+    notes: "Original: 'System im Crash-Mode'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 5
+    value: System w trybie diagnozy
+    notes: "Original: 'System im Diagnosemode'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 6
+    value: Zamek centralny zablokowany
+    notes: "Original: 'Zentralverriegelung ist verriegelt'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 7
+    value: Zamek centralny zabezpieczony
+    notes: "Original: 'Zentralverriegelung ist gesichert'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 8
+    value: Zamek centralny odbezpieczony
+    notes: "Original: 'Zentralverriegelung ist entsichert'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 9
+    value: Zamek centralny selektywnie odblokowany
+    notes: "Original: 'Zentralverriegelung ist selektiv entriegelt'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 10
+    value: Swiatla awaryjne po zderzeniu
+    notes: "Original: 'Crash Warnblinken'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 11
+    value: Alarm optyczny
+    notes: "Original: 'Optischer Alarm'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 12
+    value: Pilot
+    notes: "Original: 'Fernbedienung'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 13
+    value: Status klapa dachu odblokowana
+    notes: "Original: 'Status Verdeckklappe entriegelt'"
+  - kind: line
+    parent: s_status_funk
+    slot: 0
+    value: Nadajnik
+    notes: "Original: 'Sender'"
+  - kind: line
+    parent: s_status_funk
+    slot: 1
+    value: Odebrano sygnal radiowy
+    notes: "Original: 'Funksignal empfangen'"
+  - kind: line
+    parent: s_status_funk
+    slot: 2
+    value: Odebrano sygnaly kluczyka
+    notes: "Original: 'Funkschlüsselsignale empfangen'"
+  - kind: line
+    parent: s_status_funk
+    slot: 3
+    value: Przyciski pilota
+    notes: "Original: 'Tasten Fernbedienung'"
+  - kind: line
+    parent: s_status_funk
+    slot: 4
+    value: Inicjalizacja kluczyka mozliwa
+    notes: "Original: 'Initialisierung Funkschlüssel möglich'"
+  - kind: line
+    parent: s_status_funk
+    slot: 5
+    value: Bateria kluczyka slaba
+    notes: "Original: 'Schlüssel Batterie schwach'"
+  - kind: line
+    parent: s_status_funk
+    slot: 6
+    value: Polecenie FS IB
+    notes: "Original: 'FS IB-Befehl'"
+  - kind: line
+    parent: s_status_funk
+    slot: 7
+    value: Zamek centralny
+    notes: "Original: 'Zentralverriegelung'"
+  - kind: line
+    parent: s_status_funk_intern
+    slot: 0
+    value: Liczba zainicjalizowanych kluczykow
+    notes: "Original: 'Anzahl der initialisierten Schlüssel'"
+  - kind: line
+    parent: s_status_funk_intern
+    slot: 1
+    value: aktualny kluczyk
+    notes: "Original: 'aktueller Schlüssel'"
+  - kind: line
+    parent: s_status_funk_intern
+    slot: 2
+    value: wszystkie kluczyki
+    notes: "Original: 'alle Schlüssel'"
+  - kind: line
+    parent: s_status_lin
+    slot: 0
+    value: STATUS LIN
+    notes: "Original: 'LIN-STATI'"
+  - kind: line
+    parent: s_status_lin_e83
+    slot: 0
+    value: STATUS LIN E83
+    notes: "Original: 'LIN-STATI E83'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 0
+    value: Przelacznik szyby kierowca w gore
+    notes: "Original: 'Schalter Fensterheber Fahrer auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 1
+    value: Przelacznik szyby kierowca w dol
+    notes: "Original: 'Schalter Fensterheber Fahrer zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 2
+    value: Przelacznik szyby pasazer w gore
+    notes: "Original: 'Schalter Fensterheber Beifahrer auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 3
+    value: Przelacznik szyby pasazer w dol
+    notes: "Original: 'Schalter Fensterheber Beifahrer zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 4
+    value: Przelacznik szyby kierowca tyl w gore
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 5
+    value: Przelacznik szyby kierowca tyl w dol
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 6
+    value: Przelacznik szyby pasazer tyl w gore
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 7
+    value: Przelacznik szyby pasazer tyl w dol
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 8
+    value: Przelacznik szyby kierowca tyl 2 w gore
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten 2 auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 9
+    value: Przelacznik szyby kierowca tyl 2 w dol
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten 2 zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 10
+    value: Przelacznik szyby pasazer tyl 2 w gore
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten 2 auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 11
+    value: Przelacznik szyby pasazer tyl 2 w dol
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten 2 zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 12
+    value: Blokada dziecieca szyb tylnych
+    notes: "Original: 'Kindersicherung Fensterheber hinten'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 0
+    value: Drzwi kierowcy blokowanie
+    notes: "Original: 'Fahrertür Verriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 1
+    value: Drzwi kierowcy odblokowanie
+    notes: "Original: 'Fahrertür Entriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 2
+    value: Drzwi pasazera blokowanie
+    notes: "Original: 'Beifahrertür Verriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 3
+    value: Drzwi pasazera odblokowanie
+    notes: "Original: 'Beifahrertür Entriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 4
+    value: Klapa bagaznika blokowanie
+    notes: "Original: 'Heckklappe Verriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 5
+    value: Klapa bagaznika odblokowanie
+    notes: "Original: 'Heckklappe Entriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 6
+    value: Przycisk Centerlock
+    notes: "Original: 'Taster Centerlock'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 7
+    value: Przycisk odblokowania klapy bagaznika
+    notes: "Original: 'Taster Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 8
+    value: Przycisk odblokowania klapy bagaznika wewn.
+    notes: "Original: 'Taster Entriegeln Heckklappe innen'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 9
+    value: Przycisk odblokowania szyby tylnej
+    notes: "Original: 'Taster Entriegeln Heckscheibe'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 0
+    value: Styk drzwi kierowcy
+    notes: "Original: 'Türkontakt Fahrertür'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 1
+    value: Styk drzwi pasazera
+    notes: "Original: 'Türkontakt Beifahrertür'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 2
+    value: Styk drzwi kierowcy tyl
+    notes: "Original: 'Türkontakt Fahrertür hinten'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 3
+    value: Styk drzwi pasazera tyl
+    notes: "Original: 'Türkontakt Beifahrertür hinten'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 4
+    value: Styk klapy bagaznika
+    notes: "Original: 'Kontakt Heckklappe'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 5
+    value: Styk szyby tylnej
+    notes: "Original: 'Kontakt Heckscheibe'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 6
+    value: Styk maski
+    notes: "Original: 'Kontakt Motorhaube'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 7
+    value: Styk schowka
+    notes: "Original: 'Kontakt Handschuhfach'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 0
+    value: Przelacznik wycieraczek stopien 1
+    notes: "Original: 'Schalter Wischerstufe 1'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 1
+    value: Przelacznik wycieraczek stopien 2
+    notes: "Original: 'Schalter Wischerstufe 2'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 2
+    value: Przelacznik wycieraczek stopien 1 + 2
+    notes: "Original: 'Schalter Wischerstufe 1 + 2'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 3
+    value: Styk polozenia spoczynkowego wycieraczek
+    notes: "Original: 'Rückstellkontakt Wischer'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 4
+    value: Przelacznik spryskiwacza
+    notes: "Original: 'Schalter Waschen'"
+  - kind: line
+    parent: s_steuern_eingang_dwa
+    slot: 0
+    value: Ochrona wnetrza
+    notes: "Original: 'Innenraumschutz'"
+  - kind: line
+    parent: s_steuern_eingang_dwa
+    slot: 1
+    value: Ochrona wnetrza 2
+    notes: "Original: 'Innenraumschutz 2'"
+  - kind: line
+    parent: s_steuern_eingang_dwa
+    slot: 2
+    value: Czujnik przechylu
+    notes: "Original: 'Neigungsgeber'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 0
+    value: Wlacznik oswietlenia wnetrza
+    notes: "Original: 'Schalter Innenlicht'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 1
+    value: Czujnik zderzenia
+    notes: "Original: 'Crash-Sensor'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 2
+    value: Napiecie zacisk R sprzet
+    notes: "Original: 'Spannung Klemme R Hardware'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 3
+    value: Zasilanie oswietlenia wnetrza, pompy spryskiwacza, ...
+    notes: "Original: 'Versorgung Innenlicht, Waschpumpe, ...'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 4
+    value: Zasilanie zamka centralnego
+    notes: "Original: 'Versorgung Zentralverriegelung'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 5
+    value: Zasilanie podnosnikow szyb przod
+    notes: "Original: 'Versorgung Fensterheber vorne'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 0
+    value: Silnik strona kierowcy w gore
+    notes: "Original: 'Motor Fahrerseite auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 1
+    value: Silnik strona kierowcy w dol
+    notes: "Original: 'Motor Fahrerseite zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 2
+    value: Silnik strona pasazera w gore
+    notes: "Original: 'Motor Beifahrerseite auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 3
+    value: Silnik strona pasazera w dol
+    notes: "Original: 'Motor Beifahrerseite zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 4
+    value: Przekaznik strona kierowcy tyl w gore
+    notes: "Original: 'Relais Fahrerseite hinten auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 5
+    value: Przekaznik strona kierowcy tyl w dol
+    notes: "Original: 'Relais Fahrerseite hinten zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 6
+    value: Przekaznik strona pasazera tyl w gore
+    notes: "Original: 'Relais Beifahrerseite hinten auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 7
+    value: Przekaznik strona pasazera tyl w dol
+    notes: "Original: 'Relais Beifahrerseite hinten zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 8
+    value: Zabezpieczenie przed przytrzasnieciem
+    notes: "Original: 'Einklemmschutz'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 0
+    value: Silnik zamka centralnego blokowanie
+    notes: "Original: 'Motor Zentralverriegelung Verriegeln'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 1
+    value: Silnik zamka centralnego blokowanie drzwi kierowcy
+    notes: "Original: 'Motor Zentralverriegelung Verriegeln Fahrertür'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 2
+    value: Silnik zamka centralnego zabezpieczenie
+    notes: "Original: 'Motor Zentralverriegelung Zentralsichern'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 3
+    value: Silnik zamka centralnego odblokowanie
+    notes: "Original: 'Motor Zentralverriegelung Entriegeln'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 4
+    value: Silnik zamka centralnego odblokowanie klapy bagaznika
+    notes: "Original: 'Motor Zentralverriegelung Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 5
+    value: Przekaznik zamka centralnego odblokowanie szyby tylnej
+    notes: "Original: 'Relais Zentralverriegelung Entriegeln Heckscheibe'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 0
+    value: Przekaznik wycieraczek stopien 1
+    notes: "Original: 'Relais Wischerstufe 1'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 1
+    value: Przekaznik wycieraczek stopien 2
+    notes: "Original: 'Relais Wischerstufe 2'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 2
+    value: Przekaznik wycieraczek stopien 1 + 2
+    notes: "Original: 'Relais Wischerstufe 1 + 2'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 3
+    value: Pompa spryskiwacza
+    notes: "Original: 'Waschpumpe'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 4
+    value: Przekaznik spryskiwaczy reflektorow
+    notes: "Original: 'Relais Scheinwerferreinigung'"
+  - kind: line
+    parent: s_steuern_ausgang_dwa
+    slot: 0
+    value: Syrena / sygnal alarmu
+    notes: "Original: 'Sirene / Alarmhorn'"
+  - kind: line
+    parent: s_steuern_ausgang_dwa
+    slot: 1
+    value: LED / alarm
+    notes: "Original: 'LED / Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_steuern_ausgang_dwa
+    slot: 2
+    value: Status / alarm
+    notes: "Original: 'Status / Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 0
+    value: Lusterko kierowcy w prawo
+    notes: "Original: 'Spiegel Fahrerseite rechts'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 1
+    value: Lusterko kierowcy w lewo
+    notes: "Original: 'Spiegel Fahrerseite links'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 2
+    value: Lusterko kierowcy w gore
+    notes: "Original: 'Spiegel Fahrerseite hoch'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 3
+    value: Lusterko kierowcy w dol
+    notes: "Original: 'Spiegel Fahrerseite runter'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 4
+    value: Lusterko kierowcy rozloz
+    notes: "Original: 'Spiegel Fahrerseite ausklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 5
+    value: Lusterko kierowcy zloz
+    notes: "Original: 'Spiegel Fahrerseite einklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 6
+    value: Lusterko pasazera w prawo
+    notes: "Original: 'Spiegel Beifahrerseite rechts'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 7
+    value: Lusterko pasazera w lewo
+    notes: "Original: 'Spiegel Beifahrerseite links'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 8
+    value: Lusterko pasazera w gore
+    notes: "Original: 'Spiegel Beifahrerseite hoch'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 9
+    value: Lusterko pasazera w dol
+    notes: "Original: 'Spiegel Beifahrerseite runter'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 10
+    value: Lusterko pasazera rozloz
+    notes: "Original: 'Spiegel Beifahrerseite ausklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 11
+    value: Lusterko pasazera zloz
+    notes: "Original: 'Spiegel Beifahrerseite einklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 12
+    value: Przywolaj pamiec 1
+    notes: "Original: 'Anfahren Memory 1'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 13
+    value: Przywolaj pamiec 2
+    notes: "Original: 'Anfahren Memory 2'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 14
+    value: Przywolaj pamiec 3
+    notes: "Original: 'Anfahren Memory 3'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 15
+    value: Przywolaj pamiec 4
+    notes: "Original: 'Anfahren Memory 4'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 16
+    value: Zapisz pamiec 1
+    notes: "Original: 'Speichern Memory 1'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 17
+    value: Zapisz pamiec 2
+    notes: "Original: 'Speichern Memory 2'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 18
+    value: Zapisz pamiec 3
+    notes: "Original: 'Speichern Memory 3'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 19
+    value: Zapisz pamiec 4
+    notes: "Original: 'Speichern Memory 4'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 20
+    value: Sciemnianie LIN
+    notes: "Original: 'Dimmung LIN'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 21
+    value: Grzanie lusterka wl. (2s)
+    notes: "Original: 'Spiegelheizung einschalten (2s)'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 22
+    value: LED przycisku funkcyjnego 1
+    notes: "Original: 'LED Funktionstaste 1'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 23
+    value: Autotest (regulacja, skladanie, grzanie)
+    notes: "Original: 'Selbsttest (Verstellung,Beiklappen,Heizung)'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 0
+    value: Oswietlenie wnetrza
+    notes: "Original: 'Innenlicht'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 1
+    value: Odlaczanie odbiornikow WL
+    notes: "Original: 'Verbraucherabschaltung EIN'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 2
+    value: Aktywacja pull-up
+    notes: "Original: 'Enable Pull Up'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 3
+    value: Grzanie dysz lewe
+    notes: "Original: 'Spritzdüsenheizung links'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 4
+    value: Grzanie dysz prawe
+    notes: "Original: 'Spritzdüsenheizung rechts'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 0
+    value: Nadajnik (low bit)
+    notes: "Original: 'Sender (Low-Bit)'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 1
+    value: Nadajnik (high bit)
+    notes: "Original: 'Sender (High-Bit)'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 2
+    value: Odebrano sygnal radiowy
+    notes: "Original: 'Funksignal empfangen'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 3
+    value: Odebrano sygnaly kluczyka
+    notes: "Original: 'Funkschlüsselsignale empfangen'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 4
+    value: Przycisk pilota 1 wcisniety
+    notes: "Original: 'Fernbedienung Taste 1 betätigt'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 5
+    value: Przycisk pilota 2 wcisniety
+    notes: "Original: 'Fernbedienung Taste 2 betätigt'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 6
+    value: Przycisk pilota 3 wcisniety
+    notes: "Original: 'Fernbedienung Taste 3 betätigt'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 7
+    value: Inicjalizacja kluczyka mozliwa
+    notes: "Original: 'Initialisierung Funkschlüssel möglich'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 8
+    value: Kluczyk nadajnik 1 bateria slaba
+    notes: "Original: 'Schlüssel Sender 1 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 9
+    value: Kluczyk nadajnik 2 bateria slaba
+    notes: "Original: 'Schlüssel Sender 2 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 10
+    value: Kluczyk nadajnik 3 bateria slaba
+    notes: "Original: 'Schlüssel Sender 3 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 11
+    value: Kluczyk nadajnik 4 bateria slaba
+    notes: "Original: 'Schlüssel Sender 4 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 12
+    value: Polecenie FS IB
+    notes: "Original: 'FS IB-Befehl'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 13
+    value: Przycisk odblokowania klapy bagaznika
+    notes: "Original: 'Taste Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 14
+    value: Zamek centralny odblokowanie
+    notes: "Original: 'Zentralverriegelung Entriegeln'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 15
+    value: Zamek centralny blokowanie
+    notes: "Original: 'Zentralverriegelung Verriegeln'"

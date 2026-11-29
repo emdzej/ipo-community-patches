@@ -1,0 +1,5726 @@
+inpax_patch_version: 1
+original:
+  name: AIRBAG.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 8000859c459e50f0a1794c042efbedaf4ea3db5e5127b7756b27ca138628b6ba
+target_encoding: cp1252
+description: |-
+  English translation of AIRBAG.IPO, the INPA script for the E46 airbag control module (MRS): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:18.292Z
+patches:
+  - index: 149
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 249
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 258
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 261
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 274
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 287
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 290
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 321
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 324
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 337
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 350
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 366
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 383
+    type: string
+    value: Release date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Freigabedatum'
+  - index: 393
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 422
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 427
+    type: string
+    value: < F3 >  Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 432
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 437
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 442
+    type: string
+    value: < F7 >  Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 447
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 452
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 457
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 462
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 467
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 482
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 510
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 524
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 538
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 566
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 580
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 595
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 609
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 625
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 642
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 659
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 676
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 693
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 710
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 727
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 744
+    type: string
+    value: Release date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Freigabedatum'
+  - index: 754
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 780
+    type: string
+    value: Coding date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Codierdatum'
+  - index: 831
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung'
+  - index: 847
+    type: string
+    value: Vehicle type
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fahrzeugtyp'
+  - index: 868
+    type: string
+    value: Lock bit
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Verriegelungsbit'
+  - index: 897
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Sitzbelegungserkennung'
+  - index: 916
+    type: string
+    value: Equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Ausstattung'
+  - index: 921
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fahrer'
+  - index: 926
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Beifahrer'
+  - index: 940
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 941
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 946
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 947
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 948
+    type: string
+    value: Belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Gurtstrammer'
+  - index: 957
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 958
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 963
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 964
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 965
+    type: string
+    value: Buckle switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Schloßschalter'
+  - index: 974
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 975
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 980
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 981
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 991
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 992
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 997
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ja'
+  - index: 998
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'nein'
+  - index: 1000
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2
+      Original: 'Codierung'
+  - index: 1016
+    type: string
+    value: Vehicle type
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 0
+      Original: 'Fahrzeugtyp'
+  - index: 1037
+    type: string
+    value: Lock bit
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 0
+      Original: 'Verriegelungsbit'
+  - index: 1066
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 0
+      Original: 'Sitzbelegungserkennung'
+  - index: 1094
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 0
+      Original: 'ja'
+  - index: 1095
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 0
+      Original: 'nein'
+  - index: 1102
+    type: string
+    value: Equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 1
+      Original: 'Ausstattung'
+  - index: 1107
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 1
+      Original: 'Fahrer'
+  - index: 1112
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 1
+      Original: 'Beifahrer'
+  - index: 1126
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 1
+      Original: 'ja'
+  - index: 1127
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 1
+      Original: 'nein'
+  - index: 1132
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 1
+      Original: 'ja'
+  - index: 1133
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 1
+      Original: 'nein'
+  - index: 1134
+    type: string
+    value: Belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 1
+      Original: 'Gurtstrammer'
+  - index: 1143
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 1
+      Original: 'ja'
+  - index: 1144
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 1
+      Original: 'nein'
+  - index: 1149
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 1
+      Original: 'ja'
+  - index: 1150
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 1
+      Original: 'nein'
+  - index: 1151
+    type: string
+    value: Buckle switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 1
+      Original: 'Schloßschalter'
+  - index: 1160
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 1
+      Original: 'ja'
+  - index: 1161
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 1
+      Original: 'nein'
+  - index: 1166
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 1
+      Original: 'ja'
+  - index: 1167
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 1
+      Original: 'nein'
+  - index: 1174
+    type: string
+    value: Equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 2
+      Original: 'Ausstattung'
+  - index: 1179
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 2
+      Original: 'Links'
+  - index: 1184
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 2
+      Original: 'Rechts'
+  - index: 1189
+    type: string
+    value: Side airbags
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_zae2 line 2
+      Original: 'Seitenairbags'
+  - index: 1198
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 2
+      Original: 'ja'
+  - index: 1199
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 2
+      Original: 'nein'
+  - index: 1204
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_zae2 line 2
+      Original: 'ja'
+  - index: 1205
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_zae2 line 2
+      Original: 'nein'
+  - index: 1207
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2
+      Original: 'Codierung'
+  - index: 1223
+    type: string
+    value: Equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 0
+      Original: 'Ausstattung'
+  - index: 1228
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 0
+      Original: 'Fahrer'
+  - index: 1233
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 0
+      Original: 'Beifahrer'
+  - index: 1247
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 0
+      Original: 'ja'
+  - index: 1248
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 0
+      Original: 'nein'
+  - index: 1253
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 0
+      Original: 'ja'
+  - index: 1254
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 0
+      Original: 'nein'
+  - index: 1255
+    type: string
+    value: Airbag stage 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 0
+      Original: 'Airbag Stufe 2'
+  - index: 1264
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 0
+      Original: 'ja'
+  - index: 1265
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 0
+      Original: 'nein'
+  - index: 1266
+    type: string
+    value: Belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 0
+      Original: 'Gurtstrammer'
+  - index: 1275
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 0
+      Original: 'ja'
+  - index: 1276
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 0
+      Original: 'nein'
+  - index: 1281
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 0
+      Original: 'ja'
+  - index: 1282
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 0
+      Original: 'nein'
+  - index: 1283
+    type: string
+    value: Buckle switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 0
+      Original: 'Schloßschalter'
+  - index: 1292
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 0
+      Original: 'ja'
+  - index: 1293
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 0
+      Original: 'nein'
+  - index: 1298
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 0
+      Original: 'ja'
+  - index: 1299
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 0
+      Original: 'nein'
+  - index: 1306
+    type: string
+    value: Equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 1
+      Original: 'Ausstattung'
+  - index: 1311
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 1
+      Original: 'Links'
+  - index: 1316
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 1
+      Original: 'Rechts'
+  - index: 1321
+    type: string
+    value: Head airbags
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 1
+      Original: 'Kopfairbags'
+  - index: 1330
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 1
+      Original: 'ja'
+  - index: 1331
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 1
+      Original: 'nein'
+  - index: 1336
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 1
+      Original: 'ja'
+  - index: 1337
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 1
+      Original: 'nein'
+  - index: 1338
+    type: string
+    value: Side airbags front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 1
+      Original: 'Seitenairbags vorne'
+  - index: 1347
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 1
+      Original: 'ja'
+  - index: 1348
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 1
+      Original: 'nein'
+  - index: 1353
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 1
+      Original: 'ja'
+  - index: 1354
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 1
+      Original: 'nein'
+  - index: 1355
+    type: string
+    value: Side airbags rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 1
+      Original: 'Seitenairbags hinten'
+  - index: 1364
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 1
+      Original: 'ja'
+  - index: 1365
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 1
+      Original: 'nein'
+  - index: 1370
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 1
+      Original: 'ja'
+  - index: 1371
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 1
+      Original: 'nein'
+  - index: 1378
+    type: string
+    value: Vehicle type
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 2
+      Original: 'Fahrzeugtyp'
+  - index: 1399
+    type: string
+    value: Lock bit
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 2
+      Original: 'Verriegelungsbit'
+  - index: 1428
+    type: string
+    value: Trigger switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 2
+      Original: 'Triggerschalter'
+  - index: 1437
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 2
+      Original: 'ja'
+  - index: 1438
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 2
+      Original: 'nein'
+  - index: 1439
+    type: string
+    value: USA variant
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 2
+      Original: 'USA- Variante'
+  - index: 1448
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 2
+      Original: 'ja'
+  - index: 1449
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 2
+      Original: 'nein'
+  - index: 1450
+    type: string
+    value: New SBE protocol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 2
+      Original: 'Neues SBE-Protokoll'
+  - index: 1459
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 2
+      Original: 'ja'
+  - index: 1460
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 2
+      Original: 'nein'
+  - index: 1461
+    type: string
+    value: ZAE2 emulation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 2
+      Original: 'ZAE2- Emulation'
+  - index: 1470
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 2
+      Original: 'ja'
+  - index: 1471
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 2
+      Original: 'nein'
+  - index: 1472
+    type: string
+    value: MRS1 emulation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 2
+      Original: 'MRS1- Emulation'
+  - index: 1481
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 2
+      Original: 'ja'
+  - index: 1482
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 2
+      Original: 'nein'
+  - index: 1489
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 3
+      Original: 'Sitzbelegungserkennung'
+  - index: 1508
+    type: string
+    value: Child seat detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 3
+      Original: 'Kindersitzbelegungserkennung'
+  - index: 1527
+    type: string
+    value: Battery positive disconnect
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs2 line 3
+      Original: 'Batterie Plus Abtrennung'
+  - index: 1536
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs2 line 3
+      Original: 'ja'
+  - index: 1537
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs2 line 3
+      Original: 'nein'
+  - index: 1539
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3
+      Original: 'Codierung'
+  - index: 1555
+    type: string
+    value: Airbag equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'Airbag-Ausstattung'
+  - index: 1560
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'Fahrer'
+  - index: 1565
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'Beifahrer'
+  - index: 1579
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1580
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1585
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1586
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1587
+    type: string
+    value: Airbag stage 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'Airbag Stufe 2'
+  - index: 1596
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1597
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1602
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1603
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1604
+    type: string
+    value: Belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'Gurtstrammer'
+  - index: 1613
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1614
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1619
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1620
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1621
+    type: string
+    value: Buckle switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'Schloßschalter'
+  - index: 1630
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1631
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1636
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1637
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1638
+    type: string
+    value: Seat back lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'Sitzlehnenverriegelung'
+  - index: 1647
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'unbekannt'
+  - index: 1657
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1658
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1663
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 0
+      Original: 'unbekannt'
+  - index: 1673
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 0
+      Original: 'ja'
+  - index: 1674
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 0
+      Original: 'nein'
+  - index: 1681
+    type: string
+    value: Airbag equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 1
+      Original: 'Airbag-Ausstattung'
+  - index: 1686
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 1
+      Original: 'Links'
+  - index: 1691
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 1
+      Original: 'Rechts'
+  - index: 1696
+    type: string
+    value: Side airbags front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 1
+      Original: 'Seitenairbags vorne'
+  - index: 1705
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1706
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1711
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1712
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1713
+    type: string
+    value: Side airbags rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 1
+      Original: 'Seitenairbags hinten'
+  - index: 1722
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1723
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1728
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1729
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1730
+    type: string
+    value: Head airbags front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 1
+      Original: 'Kopfairbags vorne'
+  - index: 1739
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1740
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1745
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1746
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1747
+    type: string
+    value: Head airbags rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 1
+      Original: 'Kopfairbags hinten'
+  - index: 1756
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1757
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1762
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 1
+      Original: 'ja'
+  - index: 1763
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 1
+      Original: 'nein'
+  - index: 1770
+    type: string
+    value: Battery positive disconnect 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 2
+      Original: 'Batterie Plus Abtrennung 1'
+  - index: 1779
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 2
+      Original: 'ja'
+  - index: 1780
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 2
+      Original: 'nein'
+  - index: 1781
+    type: string
+    value: Battery positive disconnect 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 2
+      Original: 'Batterie Plus Abtrennung 2'
+  - index: 1790
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 2
+      Original: 'ja'
+  - index: 1791
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 2
+      Original: 'nein'
+  - index: 1792
+    type: string
+    value: Belt buckles current interface
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 2
+      Original: 'Gurtschlösser Stromschnittstelle'
+  - index: 1801
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 2
+      Original: 'ja'
+  - index: 1802
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 2
+      Original: 'nein'
+  - index: 1803
+    type: string
+    value: Belt buckles voltage interface
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 2
+      Original: 'Gurtschlösser Spannungsschnittstelle'
+  - index: 1812
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 2
+      Original: 'ja'
+  - index: 1813
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 2
+      Original: 'nein'
+  - index: 1820
+    type: string
+    value: Front satellites
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 3
+      Original: 'Front Satelliten'
+  - index: 1829
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 3
+      Original: 'ja'
+  - index: 1830
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 3
+      Original: 'nein'
+  - index: 1831
+    type: string
+    value: Rear satellites
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 3
+      Original: 'Fond Satelliten'
+  - index: 1840
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 3
+      Original: 'ja'
+  - index: 1841
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 3
+      Original: 'nein'
+  - index: 1842
+    type: string
+    value: Rear module
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 3
+      Original: 'Fond Modul'
+  - index: 1851
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 3
+      Original: 'ja'
+  - index: 1852
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 3
+      Original: 'nein'
+  - index: 1853
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 3
+      Original: 'Sitzbelegungserkennung'
+  - index: 1862
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 3
+      Original: 'ja'
+  - index: 1863
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 3
+      Original: 'nein'
+  - index: 1864
+    type: string
+    value: Seat occupancy detection 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 3
+      Original: 'Sitzbelegungserkennung 2'
+  - index: 1873
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 3
+      Original: 'ja'
+  - index: 1874
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 3
+      Original: 'nein'
+  - index: 1875
+    type: string
+    value: Rollover sensor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 3
+      Original: 'Überrollsensor'
+  - index: 1884
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 3
+      Original: 'ja'
+  - index: 1885
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 3
+      Original: 'nein'
+  - index: 1892
+    type: string
+    value: Vehicle type
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: 'Fahrzeugtyp'
+  - index: 1908
+    type: string
+    value: Lock bit
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: 'Verriegelungsbit'
+  - index: 1932
+    type: string
+    value: USA variant
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: 'USA- Variante'
+  - index: 1941
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 4
+      Original: 'ja'
+  - index: 1942
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 4
+      Original: 'nein'
+  - index: 1943
+    type: string
+    value: LHD/RHD
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: 'Links-/Rechtslenker'
+  - index: 1952
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: 'unbekannt'
+  - index: 1962
+    type: string
+    value: LHD
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 4
+      Original: 'Linkslenker'
+  - index: 1963
+    type: string
+    value: RHD
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 4
+      Original: 'Rechtslenker'
+  - index: 1964
+    type: string
+    value: Trigger switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: 'Triggerschalter'
+  - index: 1973
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 4
+      Original: 'ja'
+  - index: 1974
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 4
+      Original: 'nein'
+  - index: 1975
+    type: string
+    value: Indicator lamp for child
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: 'Hinweislampe bei Kinder-'
+  - index: 1980
+    type: string
+    value: "        seat occupancy detection"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 4
+      Original: '        sitzbelegungserkennung'
+  - index: 1989
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 4
+      Original: 'ja'
+  - index: 1990
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 4
+      Original: 'nein'
+  - index: 1997
+    type: string
+    value: Bus connection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 5
+      Original: 'Bus-Anbindung'
+  - index: 2008
+    type: string
+    value: ZAE2 emulation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 5
+      Original: 'ZAE2- Emulation'
+  - index: 2017
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 5
+      Original: 'ja'
+  - index: 2018
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 5
+      Original: 'nein'
+  - index: 2019
+    type: string
+    value: MRS1 emulation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs3 line 5
+      Original: 'MRS1- Emulation'
+  - index: 2028
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs3 line 5
+      Original: 'ja'
+  - index: 2029
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs3 line 5
+      Original: 'nein'
+  - index: 2031
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4
+      Original: 'Codierung'
+  - index: 2055
+    type: string
+    value: Firing circuits 0-6
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'Zündkreise 0-6'
+  - index: 2060
+    type: string
+    value: ZK0 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'ZK0 verbaut'
+  - index: 2069
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 0
+      Original: 'ja'
+  - index: 2070
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 0
+      Original: 'nein'
+  - index: 2071
+    type: string
+    value: ZK1 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'ZK1 verbaut'
+  - index: 2080
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 0
+      Original: 'ja'
+  - index: 2081
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 0
+      Original: 'nein'
+  - index: 2082
+    type: string
+    value: ZK2 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'ZK2 verbaut'
+  - index: 2091
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 0
+      Original: 'ja'
+  - index: 2092
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 0
+      Original: 'nein'
+  - index: 2093
+    type: string
+    value: ZK3 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'ZK3 verbaut'
+  - index: 2102
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 0
+      Original: 'ja'
+  - index: 2103
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 0
+      Original: 'nein'
+  - index: 2104
+    type: string
+    value: ZK4 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'ZK4 verbaut'
+  - index: 2113
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 0
+      Original: 'ja'
+  - index: 2114
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 0
+      Original: 'nein'
+  - index: 2115
+    type: string
+    value: ZK5 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'ZK5 verbaut'
+  - index: 2124
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 0
+      Original: 'ja'
+  - index: 2125
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 0
+      Original: 'nein'
+  - index: 2126
+    type: string
+    value: ZK6 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 0
+      Original: 'ZK6 verbaut'
+  - index: 2135
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 0
+      Original: 'ja'
+  - index: 2136
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 0
+      Original: 'nein'
+  - index: 2143
+    type: string
+    value: Firing circuits 7-13
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'Zündkreise 7-13'
+  - index: 2148
+    type: string
+    value: ZK7 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'ZK7 verbaut'
+  - index: 2157
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 1
+      Original: 'ja'
+  - index: 2158
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 1
+      Original: 'nein'
+  - index: 2159
+    type: string
+    value: ZK8 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'ZK8 verbaut'
+  - index: 2168
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 1
+      Original: 'ja'
+  - index: 2169
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 1
+      Original: 'nein'
+  - index: 2170
+    type: string
+    value: ZK9 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'ZK9 verbaut'
+  - index: 2179
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 1
+      Original: 'ja'
+  - index: 2180
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 1
+      Original: 'nein'
+  - index: 2181
+    type: string
+    value: ZK10 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'ZK10 verbaut'
+  - index: 2190
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 1
+      Original: 'ja'
+  - index: 2191
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 1
+      Original: 'nein'
+  - index: 2192
+    type: string
+    value: ZK11 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'ZK11 verbaut'
+  - index: 2201
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 1
+      Original: 'ja'
+  - index: 2202
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 1
+      Original: 'nein'
+  - index: 2203
+    type: string
+    value: ZK12 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'ZK12 verbaut'
+  - index: 2212
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 1
+      Original: 'ja'
+  - index: 2213
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 1
+      Original: 'nein'
+  - index: 2214
+    type: string
+    value: ZK13 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 1
+      Original: 'ZK13 verbaut'
+  - index: 2223
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 1
+      Original: 'ja'
+  - index: 2224
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 1
+      Original: 'nein'
+  - index: 2231
+    type: string
+    value: Firing circuits 13-20
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'Zündkreise 13-20'
+  - index: 2236
+    type: string
+    value: ZK14 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'ZK14 verbaut'
+  - index: 2245
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 2
+      Original: 'ja'
+  - index: 2246
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 2
+      Original: 'nein'
+  - index: 2247
+    type: string
+    value: ZK15 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'ZK15 verbaut'
+  - index: 2256
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 2
+      Original: 'ja'
+  - index: 2257
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 2
+      Original: 'nein'
+  - index: 2258
+    type: string
+    value: ZK16 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'ZK16 verbaut'
+  - index: 2267
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 2
+      Original: 'ja'
+  - index: 2268
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 2
+      Original: 'nein'
+  - index: 2269
+    type: string
+    value: ZK17 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'ZK17 verbaut'
+  - index: 2278
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 2
+      Original: 'ja'
+  - index: 2279
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 2
+      Original: 'nein'
+  - index: 2280
+    type: string
+    value: ZK18 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'ZK18 verbaut'
+  - index: 2289
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 2
+      Original: 'ja'
+  - index: 2290
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 2
+      Original: 'nein'
+  - index: 2291
+    type: string
+    value: ZK19 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'ZK19 verbaut'
+  - index: 2300
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 2
+      Original: 'ja'
+  - index: 2301
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 2
+      Original: 'nein'
+  - index: 2302
+    type: string
+    value: ZK20 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 2
+      Original: 'ZK20 verbaut'
+  - index: 2311
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 2
+      Original: 'ja'
+  - index: 2312
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 2
+      Original: 'nein'
+  - index: 2319
+    type: string
+    value: Firing circuits 21-23 & equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'Zündkreise 21-23 & Ausstattung'
+  - index: 2324
+    type: string
+    value: ZK21 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'ZK21 verbaut'
+  - index: 2333
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 3
+      Original: 'ja'
+  - index: 2334
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 3
+      Original: 'nein'
+  - index: 2335
+    type: string
+    value: ZK22 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'ZK22 verbaut'
+  - index: 2344
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 3
+      Original: 'ja'
+  - index: 2345
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 3
+      Original: 'nein'
+  - index: 2346
+    type: string
+    value: ZK23 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'ZK23 verbaut'
+  - index: 2355
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 3
+      Original: 'ja'
+  - index: 2356
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 3
+      Original: 'nein'
+  - index: 2357
+    type: string
+    value: Driver belt buckle fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'Gurtschloss Fahrer verbaut'
+  - index: 2366
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 3
+      Original: 'ja'
+  - index: 2367
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 3
+      Original: 'nein'
+  - index: 2368
+    type: string
+    value: Belt buckle passenger fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'Gurtschloss Beifahrer verbaut'
+  - index: 2377
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 3
+      Original: 'ja'
+  - index: 2378
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 3
+      Original: 'nein'
+  - index: 2379
+    type: string
+    value: Belt buckle RL fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'Gurtschloss HL verbaut'
+  - index: 2388
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 3
+      Original: 'ja'
+  - index: 2389
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 3
+      Original: 'nein'
+  - index: 2390
+    type: string
+    value: Belt buckle RR fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 3
+      Original: 'Gurtschloss HR verbaut'
+  - index: 2399
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 3
+      Original: 'ja'
+  - index: 2400
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 3
+      Original: 'nein'
+  - index: 2407
+    type: string
+    value: Airbag equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'Airbag-Ausstattung'
+  - index: 2412
+    type: string
+    value: Belt buckle RM fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'Gurtschloss HM verbaut'
+  - index: 2421
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 4
+      Original: 'ja'
+  - index: 2422
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 4
+      Original: 'nein'
+  - index: 2423
+    type: string
+    value: Belt buckle F current intf.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'Gurtschloss V Stromschn.'
+  - index: 2432
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 4
+      Original: 'ja'
+  - index: 2433
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 4
+      Original: 'nein'
+  - index: 2434
+    type: string
+    value: Belt buckle F voltage intf.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'Gurtschloss V Spansschn.'
+  - index: 2443
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 4
+      Original: 'ja'
+  - index: 2444
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 4
+      Original: 'nein'
+  - index: 2445
+    type: string
+    value: SBE fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'SBE verbaut'
+  - index: 2454
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 4
+      Original: 'ja'
+  - index: 2455
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 4
+      Original: 'nein'
+  - index: 2456
+    type: string
+    value: SBE II fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'SBE II verbaut'
+  - index: 2465
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 4
+      Original: 'ja'
+  - index: 2466
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 4
+      Original: 'nein'
+  - index: 2467
+    type: string
+    value: SLV driver fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'SLV Fahrer verbaut'
+  - index: 2476
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 4
+      Original: 'ja'
+  - index: 2477
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 4
+      Original: 'nein'
+  - index: 2478
+    type: string
+    value: SLVs passenger fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 4
+      Original: 'SLVs Beifahrer verbaut'
+  - index: 2487
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 4
+      Original: 'ja'
+  - index: 2488
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 4
+      Original: 'nein'
+  - index: 2495
+    type: string
+    value: Airbag equipment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 5
+      Original: 'Airbag-Ausstattung'
+  - index: 2500
+    type: string
+    value: MRSA front fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 5
+      Original: 'MRSA Front verbaut'
+  - index: 2509
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 5
+      Original: 'ja'
+  - index: 2510
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 5
+      Original: 'nein'
+  - index: 2511
+    type: string
+    value: MRSA rear fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 5
+      Original: 'MRSA Fond verbaut'
+  - index: 2520
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 5
+      Original: 'ja'
+  - index: 2521
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 5
+      Original: 'nein'
+  - index: 2522
+    type: string
+    value: Rollover sensor fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 5
+      Original: 'Ueberrollsensor verbaut'
+  - index: 2531
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 5
+      Original: 'ja'
+  - index: 2532
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 5
+      Original: 'nein'
+  - index: 2533
+    type: string
+    value: Country version
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 5
+      Original: 'Laender version'
+  - index: 2544
+    type: string
+    value: Steering side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 5
+      Original: 'Lenkseite'
+  - index: 2555
+    type: string
+    value: HWL fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4 line 5
+      Original: 'HWL verbaut'
+  - index: 2564
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4 line 5
+      Original: 'ja'
+  - index: 2565
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4 line 5
+      Original: 'nein'
+  - index: 2567
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd
+      Original: 'Codierung'
+  - index: 2591
+    type: string
+    value: Firing circuits 0-6
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'Zündkreise 0-6'
+  - index: 2596
+    type: string
+    value: ZK0 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'ZK0 verbaut'
+  - index: 2605
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 0
+      Original: 'ja'
+  - index: 2606
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 0
+      Original: 'nein'
+  - index: 2607
+    type: string
+    value: ZK1 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'ZK1 verbaut'
+  - index: 2616
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 0
+      Original: 'ja'
+  - index: 2617
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 0
+      Original: 'nein'
+  - index: 2618
+    type: string
+    value: ZK2 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'ZK2 verbaut'
+  - index: 2627
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 0
+      Original: 'ja'
+  - index: 2628
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 0
+      Original: 'nein'
+  - index: 2629
+    type: string
+    value: ZK3 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'ZK3 verbaut'
+  - index: 2638
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 0
+      Original: 'ja'
+  - index: 2639
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 0
+      Original: 'nein'
+  - index: 2640
+    type: string
+    value: ZK4 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'ZK4 verbaut'
+  - index: 2649
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 0
+      Original: 'ja'
+  - index: 2650
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 0
+      Original: 'nein'
+  - index: 2651
+    type: string
+    value: ZK5 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'ZK5 verbaut'
+  - index: 2660
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 0
+      Original: 'ja'
+  - index: 2661
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 0
+      Original: 'nein'
+  - index: 2662
+    type: string
+    value: ZK6 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 0
+      Original: 'ZK6 verbaut'
+  - index: 2671
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 0
+      Original: 'ja'
+  - index: 2672
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 0
+      Original: 'nein'
+  - index: 2679
+    type: string
+    value: Firing circuits 7-14
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'Zündkreise 7-14'
+  - index: 2684
+    type: string
+    value: ZK7 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK7 verbaut'
+  - index: 2693
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2694
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2695
+    type: string
+    value: ZK8 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK8 verbaut'
+  - index: 2704
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2705
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2706
+    type: string
+    value: ZK9 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK9 verbaut'
+  - index: 2715
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2716
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2717
+    type: string
+    value: ZK10 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK10 verbaut'
+  - index: 2726
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2727
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2728
+    type: string
+    value: ZK11 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK11 verbaut'
+  - index: 2737
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2738
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2739
+    type: string
+    value: ZK12 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK12 verbaut'
+  - index: 2748
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2749
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2750
+    type: string
+    value: ZK13 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK13 verbaut'
+  - index: 2759
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2760
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2761
+    type: string
+    value: ZK14 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 1
+      Original: 'ZK14 verbaut'
+  - index: 2770
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 1
+      Original: 'ja'
+  - index: 2771
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 1
+      Original: 'nein'
+  - index: 2778
+    type: string
+    value: Belt contact & passenger airbag off switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 2
+      Original: 'Gurtkontakt & Passenger Airbag Off Schalter'
+  - index: 2783
+    type: string
+    value: Belt contact driver fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 2
+      Original: 'Gurtkontakt Fahrer verbaut'
+  - index: 2792
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 2
+      Original: 'ja'
+  - index: 2793
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 2
+      Original: 'nein'
+  - index: 2794
+    type: string
+    value: Belt contact passenger fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 2
+      Original: 'Gurtkontakt Beifahrer verbaut'
+  - index: 2803
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 2
+      Original: 'ja'
+  - index: 2804
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 2
+      Original: 'nein'
+  - index: 2805
+    type: string
+    value: Passenger off switch fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 2
+      Original: 'Passenger Off Schalter verbaut'
+  - index: 2814
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 2
+      Original: 'ja'
+  - index: 2815
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 2
+      Original: 'nein'
+  - index: 2816
+    type: string
+    value: Passenger off switch inverse fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 2
+      Original: 'Passenger Off Schalter inverse verbaut'
+  - index: 2825
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 2
+      Original: 'ja'
+  - index: 2826
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 2
+      Original: 'nein'
+  - index: 2833
+    type: string
+    value: "Further equipment:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'Weitere Ausstattung:'
+  - index: 2838
+    type: string
+    value: Upfront sensor left fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'Upfront Sensor links verbaut'
+  - index: 2847
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 3
+      Original: 'ja'
+  - index: 2848
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 3
+      Original: 'nein'
+  - index: 2849
+    type: string
+    value: Upfront sensor right fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'Upfront Sensor rechts verbaut'
+  - index: 2858
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 3
+      Original: 'ja'
+  - index: 2859
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 3
+      Original: 'nein'
+  - index: 2860
+    type: string
+    value: MRSA door sensor fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'MRSA Sensor Türe verbaut'
+  - index: 2869
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 3
+      Original: 'ja'
+  - index: 2870
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 3
+      Original: 'nein'
+  - index: 2871
+    type: string
+    value: SBE 1 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'SBE 1 verbaut'
+  - index: 2880
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 3
+      Original: 'ja'
+  - index: 2881
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 3
+      Original: 'nein'
+  - index: 2882
+    type: string
+    value: OC3 fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'OC3 verbaut'
+  - index: 2891
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 3
+      Original: 'ja'
+  - index: 2892
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 3
+      Original: 'nein'
+  - index: 2893
+    type: string
+    value: AWL direct fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'AWL direkt verbaut'
+  - index: 2902
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 3
+      Original: 'ja'
+  - index: 2903
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 3
+      Original: 'nein'
+  - index: 2904
+    type: string
+    value: POL fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_mrs4rd line 3
+      Original: 'POL verbaut'
+  - index: 2913
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code_mrs4rd line 3
+      Original: 'ja'
+  - index: 2914
+    type: string
+    value: no
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code_mrs4rd line 3
+      Original: 'nein'
+  - index: 2915
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 2946
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Startadresse'
+  - index: 2960
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Anzahl'
+  - index: 2974
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Daten'
+  - index: 2993
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 3005
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 3010
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 3015
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 3020
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 3030
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae
+      Original: 'Status lesen'
+  - index: 3046
+    type: string
+    value: Warning lamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 0
+      Original: 'Fehlerlampe'
+  - index: 3051
+    type: string
+    value: Ground monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 0
+      Original: 'Masseüberwachung'
+  - index: 3062
+    type: string
+    value: U-batt monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 0
+      Original: 'U-Batt-Überwachung'
+  - index: 3080
+    type: string
+    value: Belt buckle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 1
+      Original: 'Gurtschloß'
+  - index: 3085
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 1
+      Original: 'Fahrer'
+  - index: 3090
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 1
+      Original: 'Beifahrer'
+  - index: 3095
+    type: string
+    value: Buckle switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 1
+      Original: 'Schloßschalter'
+  - index: 3104
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_zae line 1
+      Original: 'ein '
+  - index: 3105
+    type: string
+    value: off
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_zae line 1
+      Original: 'aus'
+  - index: 3110
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_zae line 1
+      Original: 'ein '
+  - index: 3111
+    type: string
+    value: off
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_zae line 1
+      Original: 'aus'
+  - index: 3112
+    type: string
+    value: Resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 1
+      Original: 'Widerstand'
+  - index: 3129
+    type: string
+    value: Ground monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 1
+      Original: 'Masseüberwachung'
+  - index: 3146
+    type: string
+    value: Wiring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 1
+      Original: 'Leitungen'
+  - index: 3165
+    type: string
+    value: Pressure sensor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 2
+      Original: 'Druck-Sensor'
+  - index: 3170
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 2
+      Original: 'Fahrer'
+  - index: 3175
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 2
+      Original: 'Beifahrer'
+  - index: 3199
+    type: string
+    value: Firing circuit airbag
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 3
+      Original: 'Zündkreis Airbag'
+  - index: 3204
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 3
+      Original: 'Fahrer'
+  - index: 3209
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 3
+      Original: 'Beifahrer'
+  - index: 3214
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 3
+      Original: 'Maximaler Widerstand'
+  - index: 3231
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 3
+      Original: 'Minimaler Widerstand'
+  - index: 3248
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 3
+      Original: 'Masse-Leck'
+  - index: 3265
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 3
+      Original: 'U-Batt-Leck'
+  - index: 3284
+    type: string
+    value: Firing circuit belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 4
+      Original: 'Zündkreis Gurtstrammer'
+  - index: 3289
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 4
+      Original: 'Fahrer'
+  - index: 3294
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 4
+      Original: 'Beifahrer'
+  - index: 3299
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 4
+      Original: 'Maximaler Widerstand'
+  - index: 3316
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 4
+      Original: 'Minimaler Widerstand'
+  - index: 3333
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 4
+      Original: 'Masse-Leck'
+  - index: 3350
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 4
+      Original: 'U-Batt-Leck'
+  - index: 3369
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 5
+      Original: 'Sitzbelegungserkennung'
+  - index: 3374
+    type: string
+    value: Passenger seat occupied
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 5
+      Original: 'Beifahrersitz belegt'
+  - index: 3383
+    type: string
+    value: "yes    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_zae line 5
+      Original: 'ja    '
+  - index: 3384
+    type: string
+    value: "no  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_zae line 5
+      Original: 'nein  '
+  - index: 3385
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 5
+      Original: 'Maximaler Widerstand'
+  - index: 3396
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 5
+      Original: 'Minimaler Widerstand'
+  - index: 3407
+    type: string
+    value: Supply
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 5
+      Original: 'Versorgung'
+  - index: 3418
+    type: string
+    value: Communication
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae line 5
+      Original: 'Kommunikation'
+  - index: 3429
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae
+      Original: 'Status lesen'
+  - index: 3445
+    type: string
+    value: Warning lamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 0
+      Original: 'Fehlerlampe'
+  - index: 3450
+    type: string
+    value: Ground monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 0
+      Original: 'Masseüberwachung'
+  - index: 3461
+    type: string
+    value: U-batt monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 0
+      Original: 'U-Batt-Überwachung'
+  - index: 3479
+    type: string
+    value: Pressure sensor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 1
+      Original: 'Druck-Sensor'
+  - index: 3484
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 1
+      Original: 'Fahrer'
+  - index: 3489
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 1
+      Original: 'Beifahrer'
+  - index: 3513
+    type: string
+    value: Firing circuit airbag
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 2
+      Original: 'Zündkreis Airbag'
+  - index: 3518
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 2
+      Original: 'Fahrer'
+  - index: 3523
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 2
+      Original: 'Beifahrer'
+  - index: 3528
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 2
+      Original: 'Maximaler Widerstand'
+  - index: 3545
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 2
+      Original: 'Minimaler Widerstand'
+  - index: 3562
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 2
+      Original: 'Masse-Leck'
+  - index: 3579
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 2
+      Original: 'U-Batt-Leck'
+  - index: 3598
+    type: string
+    value: Firing circuit belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 3
+      Original: 'Zündkreis Gurtstrammer'
+  - index: 3603
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 3
+      Original: 'Fahrer'
+  - index: 3608
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 3
+      Original: 'Beifahrer'
+  - index: 3613
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 3
+      Original: 'Maximaler Widerstand'
+  - index: 3630
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 3
+      Original: 'Minimaler Widerstand'
+  - index: 3647
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 3
+      Original: 'Masse-Leck'
+  - index: 3664
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 3
+      Original: 'U-Batt-Leck'
+  - index: 3683
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 4
+      Original: 'Sitzbelegungserkennung'
+  - index: 3688
+    type: string
+    value: Passenger seat occupied
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 4
+      Original: 'Beifahrersitz belegt'
+  - index: 3697
+    type: string
+    value: "yes    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_bae line 4
+      Original: 'ja    '
+  - index: 3698
+    type: string
+    value: "no  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_bae line 4
+      Original: 'nein  '
+  - index: 3699
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 4
+      Original: 'Maximaler Widerstand'
+  - index: 3710
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 4
+      Original: 'Minimaler Widerstand'
+  - index: 3721
+    type: string
+    value: Supply
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 4
+      Original: 'Versorgung'
+  - index: 3732
+    type: string
+    value: Communication
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bae line 4
+      Original: 'Kommunikation'
+  - index: 3743
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2
+      Original: 'Status lesen'
+  - index: 3759
+    type: string
+    value: Warning lamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 0
+      Original: 'Fehlerlampe'
+  - index: 3764
+    type: string
+    value: Ground monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 0
+      Original: 'Masseüberwachung'
+  - index: 3775
+    type: string
+    value: U-batt monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 0
+      Original: 'U-Batt-Überwachung'
+  - index: 3793
+    type: string
+    value: Belt buckle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Gurtschloß'
+  - index: 3798
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Fahrer'
+  - index: 3803
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Beifahrer'
+  - index: 3808
+    type: string
+    value: Buckle switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Schloßschalter'
+  - index: 3817
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_zae2 line 1
+      Original: 'ein '
+  - index: 3818
+    type: string
+    value: off
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_zae2 line 1
+      Original: 'aus'
+  - index: 3823
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_zae2 line 1
+      Original: 'ein '
+  - index: 3824
+    type: string
+    value: off
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_zae2 line 1
+      Original: 'aus'
+  - index: 3825
+    type: string
+    value: Resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Widerstand'
+  - index: 3842
+    type: string
+    value: Ground monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Masseüberwachung'
+  - index: 3859
+    type: string
+    value: Positive monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Plusüberwachung'
+  - index: 3876
+    type: string
+    value: Plausibility wiring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 1
+      Original: 'Plausibilität Leitungen'
+  - index: 3895
+    type: string
+    value: Firing circuit airbag
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 2
+      Original: 'Zündkreis Airbag'
+  - index: 3900
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 2
+      Original: 'Fahrer'
+  - index: 3905
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 2
+      Original: 'Beifahrer'
+  - index: 3910
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 2
+      Original: 'Maximaler Widerstand'
+  - index: 3927
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 2
+      Original: 'Minimaler Widerstand'
+  - index: 3944
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 2
+      Original: 'Masse-Leck'
+  - index: 3961
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 2
+      Original: 'U-Batt-Leck'
+  - index: 3980
+    type: string
+    value: Firing circuit belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 3
+      Original: 'Zündkreis Gurtstrammer'
+  - index: 3985
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 3
+      Original: 'Fahrer'
+  - index: 3990
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 3
+      Original: 'Beifahrer'
+  - index: 3995
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 3
+      Original: 'Maximaler Widerstand'
+  - index: 4012
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 3
+      Original: 'Minimaler Widerstand'
+  - index: 4029
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 3
+      Original: 'Masse-Leck'
+  - index: 4046
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 3
+      Original: 'U-Batt-Leck'
+  - index: 4065
+    type: string
+    value: Firing circuit side airbags
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 4
+      Original: 'Zündkreis Seitenairbags'
+  - index: 4070
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 4
+      Original: 'Links'
+  - index: 4075
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 4
+      Original: 'Rechts'
+  - index: 4080
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 4
+      Original: 'Maximaler Widerstand'
+  - index: 4097
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 4
+      Original: 'Minimaler Widerstand'
+  - index: 4114
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 4
+      Original: 'Masse-Leck'
+  - index: 4131
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 4
+      Original: 'U-Batt-Leck'
+  - index: 4150
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: 'Sitzbelegungserkennung'
+  - index: 4155
+    type: string
+    value: Passenger seat occupied
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: 'Beifahrersitz belegt'
+  - index: 4164
+    type: string
+    value: "yes    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_zae2 line 5
+      Original: 'ja    '
+  - index: 4165
+    type: string
+    value: "no  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_zae2 line 5
+      Original: 'nein  '
+  - index: 4166
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: 'Maximaler Widerstand'
+  - index: 4177
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: 'Minimaler Widerstand'
+  - index: 4204
+    type: string
+    value: Communication
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: 'Kommunikation'
+  - index: 4215
+    type: string
+    value: Analog leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: 'Analogleck'
+  - index: 4226
+    type: string
+    value: Digital line
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: 'Digitalleitung'
+  - index: 4236
+    type: string
+    value: -> Ground
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 5
+      Original: '-> Masse'
+  - index: 4255
+    type: string
+    value: Child seat detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: 'Kindersitzerkennung'
+  - index: 4260
+    type: string
+    value: Plausibility
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: 'Plausibilität'
+  - index: 4271
+    type: string
+    value: analog resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: 'analoger Widerstand'
+  - index: 4282
+    type: string
+    value: Communication
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: 'Kommunikation'
+  - index: 4293
+    type: string
+    value: Analog line
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: 'Analogleitung'
+  - index: 4303
+    type: string
+    value: -> Ground
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: '-> Masse'
+  - index: 4320
+    type: string
+    value: Digital line
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: 'Digitalleitung'
+  - index: 4330
+    type: string
+    value: -> Ground
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: '-> Masse'
+  - index: 4347
+    type: string
+    value: -> Fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 6
+      Original: '-> Fehler'
+  - index: 4360
+    type: string
+    value: Side airbag sensors MRSA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 7
+      Original: 'Seitenairbag Sensoren MRSA'
+  - index: 4365
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 7
+      Original: 'Links'
+  - index: 4370
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 7
+      Original: 'Rechts'
+  - index: 4375
+    type: string
+    value: Fault message
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 7
+      Original: 'Fehlermeldung'
+  - index: 4392
+    type: string
+    value: Communication
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_zae2 line 7
+      Original: 'Kommunikation'
+  - index: 4409
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2
+      Original: 'Status lesen'
+  - index: 4425
+    type: string
+    value: Warning lamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 0
+      Original: 'Fehlerlampe'
+  - index: 4430
+    type: string
+    value: Ground monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 0
+      Original: 'Masseüberwachung'
+  - index: 4441
+    type: string
+    value: U-batt monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 0
+      Original: 'U-Batt-Überwachung'
+  - index: 4452
+    type: string
+    value: Power supply
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 0
+      Original: 'Spannungsversorgung'
+  - index: 4470
+    type: string
+    value: Belt buckle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Gurtschloß'
+  - index: 4475
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Fahrer'
+  - index: 4480
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Beifahrer'
+  - index: 4485
+    type: string
+    value: Buckle switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Schloßschalter'
+  - index: 4494
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs2 line 1
+      Original: 'ein '
+  - index: 4495
+    type: string
+    value: off
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs2 line 1
+      Original: 'aus'
+  - index: 4500
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs2 line 1
+      Original: 'ein '
+  - index: 4501
+    type: string
+    value: off
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs2 line 1
+      Original: 'aus'
+  - index: 4502
+    type: string
+    value: Resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Widerstand'
+  - index: 4519
+    type: string
+    value: Ground monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Masseüberwachung'
+  - index: 4536
+    type: string
+    value: Positive monitoring
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Plusüberwachung'
+  - index: 4553
+    type: string
+    value: Plausibility
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 1
+      Original: 'Plausibilität'
+  - index: 4577
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 2
+      Original: 'Fahrer'
+  - index: 4582
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 2
+      Original: 'Beifahrer'
+  - index: 4587
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 2
+      Original: 'Maximaler Widerstand'
+  - index: 4604
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 2
+      Original: 'Minimaler Widerstand'
+  - index: 4621
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 2
+      Original: 'Masse-Leck'
+  - index: 4638
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 2
+      Original: 'U-Batt-Leck'
+  - index: 4657
+    type: string
+    value: Belt tensioner
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 3
+      Original: 'Gurtstrammer'
+  - index: 4662
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 3
+      Original: 'Fahrer'
+  - index: 4667
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 3
+      Original: 'Beifahrer'
+  - index: 4672
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 3
+      Original: 'Maximaler Widerstand'
+  - index: 4689
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 3
+      Original: 'Minimaler Widerstand'
+  - index: 4706
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 3
+      Original: 'Masse-Leck'
+  - index: 4723
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 3
+      Original: 'U-Batt-Leck'
+  - index: 4742
+    type: string
+    value: Side airbags
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 4
+      Original: 'Seitenairbags'
+  - index: 4747
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 4
+      Original: 'Links'
+  - index: 4752
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 4
+      Original: 'Rechts'
+  - index: 4757
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 4
+      Original: 'Maximaler Widerstand'
+  - index: 4774
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 4
+      Original: 'Minimaler Widerstand'
+  - index: 4791
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 4
+      Original: 'Masse-Leck'
+  - index: 4808
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 4
+      Original: 'U-Batt-Leck'
+  - index: 4827
+    type: string
+    value: Side airbags rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 5
+      Original: 'Seitenairbags hinten'
+  - index: 4832
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 5
+      Original: 'Links'
+  - index: 4837
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 5
+      Original: 'Rechts'
+  - index: 4842
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 5
+      Original: 'Maximaler Widerstand'
+  - index: 4859
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 5
+      Original: 'Minimaler Widerstand'
+  - index: 4876
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 5
+      Original: 'Masse-Leck'
+  - index: 4893
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 5
+      Original: 'U-Batt-Leck'
+  - index: 4912
+    type: string
+    value: Firing circuit head airbags
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 6
+      Original: 'Zündkreis Kopfairbags'
+  - index: 4917
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 6
+      Original: 'Links'
+  - index: 4922
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 6
+      Original: 'Rechts'
+  - index: 4927
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 6
+      Original: 'Maximaler Widerstand'
+  - index: 4944
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 6
+      Original: 'Minimaler Widerstand'
+  - index: 4961
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 6
+      Original: 'Masse-Leck'
+  - index: 4978
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 6
+      Original: 'U-Batt-Leck'
+  - index: 4997
+    type: string
+    value: Firing circuit
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 7
+      Original: 'Zündkreis'
+  - index: 5002
+    type: string
+    value: Positive disconnect
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 7
+      Original: 'Plus Abtrennung'
+  - index: 5007
+    type: string
+    value: Maximum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 7
+      Original: 'Maximaler Widerstand'
+  - index: 5018
+    type: string
+    value: Minimum resistance
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 7
+      Original: 'Minimaler Widerstand'
+  - index: 5029
+    type: string
+    value: Ground leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 7
+      Original: 'Masse-Leck'
+  - index: 5040
+    type: string
+    value: U-batt leak
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 7
+      Original: 'U-Batt-Leck'
+  - index: 5053
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: 'Sitzbelegungserkennung'
+  - index: 5058
+    type: string
+    value: Passenger seat
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: 'Beifahrersitz'
+  - index: 5067
+    type: string
+    value: "occupied    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs2 line 8
+      Original: 'belegt    '
+  - index: 5068
+    type: string
+    value: "not occupied  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs2 line 8
+      Original: 'nicht belegt  '
+  - index: 5069
+    type: string
+    value: Communication
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: 'Kommunikation'
+  - index: 5080
+    type: string
+    value: Plausibility
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: 'Plausibilität'
+  - index: 5091
+    type: string
+    value: Line to
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: 'Leitung gegen'
+  - index: 5101
+    type: string
+    value: -> Ground
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: '-> Masse'
+  - index: 5118
+    type: string
+    value: Short circuit
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: 'Kurzschluss'
+  - index: 5127
+    type: string
+    value: "no      "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs2 line 8
+      Original: 'nein      '
+  - index: 5128
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs2 line 8
+      Original: 'ja'
+  - index: 5129
+    type: string
+    value: Open circuit
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 8
+      Original: 'Unterbrechung'
+  - index: 5138
+    type: string
+    value: "no      "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs2 line 8
+      Original: 'nein      '
+  - index: 5139
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs2 line 8
+      Original: 'ja'
+  - index: 5142
+    type: string
+    value: Child seat detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 9
+      Original: 'Kindersitzerkennung'
+  - index: 5147
+    type: string
+    value: Child seat
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 9
+      Original: 'Kindersitz'
+  - index: 5156
+    type: string
+    value: "occupied    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs2 line 9
+      Original: 'belegt    '
+  - index: 5157
+    type: string
+    value: "not occupied  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs2 line 9
+      Original: 'nicht belegt  '
+  - index: 5158
+    type: string
+    value: Plausibility
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 9
+      Original: 'Plausibilität'
+  - index: 5191
+    type: string
+    value: Seat position
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 9
+      Original: 'Sitzposition'
+  - index: 5204
+    type: string
+    value: Side airbag sensors
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 10
+      Original: 'Seitenairbag Sensoren'
+  - index: 5209
+    type: string
+    value: Left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 10
+      Original: 'Links'
+  - index: 5214
+    type: string
+    value: Right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 10
+      Original: 'Rechts'
+  - index: 5219
+    type: string
+    value: Fault message
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 10
+      Original: 'Fehlermeldung'
+  - index: 5236
+    type: string
+    value: Communication
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 10
+      Original: 'Kommunikation'
+  - index: 5253
+    type: string
+    value: Line
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 10
+      Original: 'Leitung'
+  - index: 5270
+    type: string
+    value: ALGO parameters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs2 line 10
+      Original: 'ALGO-Parameter'
+  - index: 5287
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3
+      Original: 'Status lesen'
+  - index: 5303
+    type: string
+    value: Firing circuits 0-7
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreise 0-7'
+  - index: 5308
+    type: string
+    value: "Firing circuit 0:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 0:'
+  - index: 5319
+    type: string
+    value: "Firing circuit 1:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 1:'
+  - index: 5330
+    type: string
+    value: "Firing circuit 2:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 2:'
+  - index: 5341
+    type: string
+    value: "Firing circuit 3:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 3:'
+  - index: 5352
+    type: string
+    value: "Firing circuit 4:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 4:'
+  - index: 5363
+    type: string
+    value: "Firing circuit 5:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 5:'
+  - index: 5374
+    type: string
+    value: "Firing circuit 6:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 6:'
+  - index: 5385
+    type: string
+    value: "Firing circuit 7:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 0
+      Original: 'Zündkreis 7:'
+  - index: 5402
+    type: string
+    value: Firing circuits 8-15
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreise 8-15'
+  - index: 5407
+    type: string
+    value: "Firing circuit 8:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 8:'
+  - index: 5418
+    type: string
+    value: "Firing circuit 9:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 9:'
+  - index: 5429
+    type: string
+    value: "Firing circuit 10:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 10:'
+  - index: 5440
+    type: string
+    value: "Firing circuit 11:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 11:'
+  - index: 5451
+    type: string
+    value: "Firing circuit 12:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 12:'
+  - index: 5462
+    type: string
+    value: "Firing circuit 13:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 13:'
+  - index: 5473
+    type: string
+    value: "Firing circuit 14:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 14:'
+  - index: 5484
+    type: string
+    value: "Firing circuit 15:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 1
+      Original: 'Zündkreis 15:'
+  - index: 5501
+    type: string
+    value: Satellite front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 2
+      Original: 'Satellit vorne rechts'
+  - index: 5512
+    type: string
+    value: Satellite front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 2
+      Original: 'Satellit vorne links'
+  - index: 5525
+    type: string
+    value: Belt buckle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 3
+      Original: 'Gurtschloß'
+  - index: 5530
+    type: string
+    value: Belt buckle driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 3
+      Original: 'Gurtschloß Fahrer'
+  - index: 5535
+    type: string
+    value: Belt buckle passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 3
+      Original: 'Gurtschloß Beifahrer'
+  - index: 5558
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 3
+      Original: 'nicht verbaut '
+  - index: 5564
+    type: string
+    value: "plugged in "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 3
+      Original: 'gesteckt '
+  - index: 5565
+    type: string
+    value: not plugged in or not OK
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 3
+      Original: 'nicht gesteckt oder n.i.O.'
+  - index: 5570
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 3
+      Original: 'nicht verbaut '
+  - index: 5576
+    type: string
+    value: "plugged in "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 3
+      Original: 'gesteckt '
+  - index: 5577
+    type: string
+    value: not plugged in or not OK
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 3
+      Original: 'nicht gesteckt oder n.i.O.'
+  - index: 5584
+    type: string
+    value: Seat occupancy detection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 4
+      Original: 'Sitzbelegungserkennung'
+  - index: 5589
+    type: string
+    value: System status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 4
+      Original: 'Systemstatus'
+  - index: 5600
+    type: string
+    value: Passenger seat
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 4
+      Original: 'Beifahrersitz'
+  - index: 5609
+    type: string
+    value: "not occupied    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 4
+      Original: 'nicht belegt    '
+  - index: 5610
+    type: string
+    value: "occupied  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 4
+      Original: 'belegt  '
+  - index: 5611
+    type: string
+    value: Child seat
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 4
+      Original: 'Kindersitz'
+  - index: 5620
+    type: string
+    value: "yes    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 4
+      Original: 'ja    '
+  - index: 5621
+    type: string
+    value: "no  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 4
+      Original: 'nein  '
+  - index: 5631
+    type: string
+    value: "yes    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 4
+      Original: 'ja    '
+  - index: 5632
+    type: string
+    value: "no  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 4
+      Original: 'nein  '
+  - index: 5635
+    type: string
+    value: Seat back lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'Sitzlehnenverriegelung'
+  - index: 5640
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'Fahrer'
+  - index: 5645
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'Beifahrer'
+  - index: 5664
+    type: string
+    value: Not locked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'Nichtverriegelung'
+  - index: 5669
+    type: string
+    value: Locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'Verriegelung'
+  - index: 5674
+    type: string
+    value: Module state
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'Modulzustand'
+  - index: 5679
+    type: string
+    value: System state
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'Systemzustand'
+  - index: 5691
+    type: string
+    value: not
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'nicht'
+  - index: 5696
+    type: string
+    value: fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'verbaut'
+  - index: 5705
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5715
+    type: string
+    value: "folded    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 5
+      Original: 'geklappt    '
+  - index: 5716
+    type: string
+    value: "locked or not OK   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 5
+      Original: 'verriegelt oder n.i.O.   '
+  - index: 5721
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5731
+    type: string
+    value: "locked    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 5
+      Original: 'verriegelt    '
+  - index: 5732
+    type: string
+    value: "folded or not OK   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 5
+      Original: 'geklappt oder n.i.O.   '
+  - index: 5737
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5753
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5766
+    type: string
+    value: not
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'nicht'
+  - index: 5771
+    type: string
+    value: fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'verbaut'
+  - index: 5780
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5790
+    type: string
+    value: "folded    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 5
+      Original: 'geklappt    '
+  - index: 5791
+    type: string
+    value: "locked or not OK   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 5
+      Original: 'verriegelt oder n.i.O.   '
+  - index: 5796
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5806
+    type: string
+    value: "locked    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs3 line 5
+      Original: 'verriegelt    '
+  - index: 5807
+    type: string
+    value: "folded or not OK   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_mrs3 line 5
+      Original: 'geklappt oder n.i.O.   '
+  - index: 5812
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5828
+    type: string
+    value: unknown
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs3 line 5
+      Original: 'unbekannt'
+  - index: 5840
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4
+      Original: 'Status lesen'
+  - index: 5864
+    type: string
+    value: Firing circuits 0-7
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreise 0-7'
+  - index: 5869
+    type: string
+    value: "Firing circuit 0:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 0:'
+  - index: 5880
+    type: string
+    value: "Firing circuit 1:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 1:'
+  - index: 5891
+    type: string
+    value: "Firing circuit 2:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 2:'
+  - index: 5902
+    type: string
+    value: "Firing circuit 3:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 3:'
+  - index: 5913
+    type: string
+    value: "Firing circuit 4:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 4:'
+  - index: 5924
+    type: string
+    value: "Firing circuit 5:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 5:'
+  - index: 5935
+    type: string
+    value: "Firing circuit 6:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 6:'
+  - index: 5946
+    type: string
+    value: "Firing circuit 7:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 0
+      Original: 'Zündkreis 7:'
+  - index: 5963
+    type: string
+    value: Firing circuits 8-15
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreise 8-15'
+  - index: 5968
+    type: string
+    value: "Firing circuit 8:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 8:'
+  - index: 5979
+    type: string
+    value: "Firing circuit 9:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 9:'
+  - index: 5990
+    type: string
+    value: "Firing circuit 10:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 10:'
+  - index: 6001
+    type: string
+    value: "Firing circuit 11:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 11:'
+  - index: 6012
+    type: string
+    value: "Firing circuit 12:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 12:'
+  - index: 6023
+    type: string
+    value: "Firing circuit 13:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 13:'
+  - index: 6034
+    type: string
+    value: "Firing circuit 14:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 14:'
+  - index: 6045
+    type: string
+    value: "Firing circuit 15:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 1
+      Original: 'Zündkreis 15:'
+  - index: 6062
+    type: string
+    value: Firing circuits 15-23
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreise 15-23'
+  - index: 6067
+    type: string
+    value: "Firing circuit 15:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 15:'
+  - index: 6078
+    type: string
+    value: "Firing circuit 16:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 16:'
+  - index: 6089
+    type: string
+    value: "Firing circuit 17:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 17:'
+  - index: 6100
+    type: string
+    value: "Firing circuit 18:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 18:'
+  - index: 6111
+    type: string
+    value: "Firing circuit 19:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 19:'
+  - index: 6122
+    type: string
+    value: "Firing circuit 20:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 20:'
+  - index: 6133
+    type: string
+    value: "Firing circuit 21:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 21:'
+  - index: 6144
+    type: string
+    value: "Firing circuit 22:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 22:'
+  - index: 6155
+    type: string
+    value: "Firing circuit 23:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 2
+      Original: 'Zündkreis 23:'
+  - index: 6168
+    type: string
+    value: Belt buckles
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'Gurtschloeßer'
+  - index: 6173
+    type: string
+    value: not plugged in
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'nicht gesteckt'
+  - index: 6178
+    type: string
+    value: plugged in
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'gesteckt'
+  - index: 6183
+    type: string
+    value: fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'fehler'
+  - index: 6188
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'Fahrer'
+  - index: 6193
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'Beifahrer'
+  - index: 6198
+    type: string
+    value: RL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'HL'
+  - index: 6203
+    type: string
+    value: RR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'HR'
+  - index: 6208
+    type: string
+    value: RM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 3
+      Original: 'HM'
+  - index: 6240
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 3
+      Original: 'nicht verbaut '
+  - index: 6264
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 3
+      Original: 'nicht verbaut '
+  - index: 6288
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 3
+      Original: 'nicht verbaut '
+  - index: 6312
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 3
+      Original: 'nicht verbaut '
+  - index: 6336
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 3
+      Original: 'nicht verbaut '
+  - index: 6363
+    type: string
+    value: occupied occupant
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 4
+      Original: 'belegt Insasse'
+  - index: 6368
+    type: string
+    value: not occ. occupant
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 4
+      Original: 'nicht bel. Insasse'
+  - index: 6373
+    type: string
+    value: occ. child seat
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 4
+      Original: 'bel. Kindersitz'
+  - index: 6383
+    type: string
+    value: fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 4
+      Original: 'fehler'
+  - index: 6388
+    type: string
+    value: SBE pass.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 4
+      Original: 'SBE BF'
+  - index: 6393
+    type: string
+    value: SBE II pass.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 4
+      Original: 'SBE II BF'
+  - index: 6416
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 4
+      Original: 'nicht verbaut '
+  - index: 6440
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 4
+      Original: 'nicht verbaut '
+  - index: 6479
+    type: string
+    value: not locked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 5
+      Original: 'nicht verriegelt'
+  - index: 6484
+    type: string
+    value: correctly locked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 5
+      Original: 'korrekt verriegelt'
+  - index: 6489
+    type: string
+    value: defective
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 5
+      Original: 'defekt'
+  - index: 6494
+    type: string
+    value: general fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 5
+      Original: 'sammel fehler'
+  - index: 6499
+    type: string
+    value: SLV driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 5
+      Original: 'SLV Fahrer'
+  - index: 6504
+    type: string
+    value: SLV pass.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 5
+      Original: 'SLV BF'
+  - index: 6527
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 5
+      Original: 'nicht verbaut '
+  - index: 6557
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4 line 5
+      Original: 'nicht verbaut '
+  - index: 6590
+    type: string
+    value: reports fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 6
+      Original: 'sendet fehler'
+  - index: 6595
+    type: string
+    value: comm fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 6
+      Original: 'komm fehler'
+  - index: 6600
+    type: string
+    value: line fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 6
+      Original: 'leitungs fehler'
+  - index: 6605
+    type: string
+    value: wrong type
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4 line 6
+      Original: 'falsche Typ'
+  - index: 6680
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd
+      Original: 'Status lesen'
+  - index: 6704
+    type: string
+    value: Firing circuits 0-7
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreise 0-7'
+  - index: 6709
+    type: string
+    value: "Firing circuit 0:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 0:'
+  - index: 6720
+    type: string
+    value: "Firing circuit 1:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 1:'
+  - index: 6731
+    type: string
+    value: "Firing circuit 2:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 2:'
+  - index: 6742
+    type: string
+    value: "Firing circuit 3:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 3:'
+  - index: 6753
+    type: string
+    value: "Firing circuit 4:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 4:'
+  - index: 6764
+    type: string
+    value: "Firing circuit 5:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 5:'
+  - index: 6775
+    type: string
+    value: "Firing circuit 6:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 6:'
+  - index: 6786
+    type: string
+    value: "Firing circuit 7:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 0
+      Original: 'Zündkreis 7:'
+  - index: 6803
+    type: string
+    value: Firing circuits 8-14
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreise 8-14'
+  - index: 6808
+    type: string
+    value: "Firing circuit 8:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreis 8:'
+  - index: 6819
+    type: string
+    value: "Firing circuit 9:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreis 9:'
+  - index: 6830
+    type: string
+    value: "Firing circuit 10:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreis 10:'
+  - index: 6841
+    type: string
+    value: "Firing circuit 11:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreis 11:'
+  - index: 6852
+    type: string
+    value: "Firing circuit 12:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreis 12:'
+  - index: 6863
+    type: string
+    value: "Firing circuit 13:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreis 13:'
+  - index: 6874
+    type: string
+    value: "Firing circuit 14:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 1
+      Original: 'Zündkreis 14:'
+  - index: 6887
+    type: string
+    value: "Belt contacts:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Gurtkontakte:'
+  - index: 6892
+    type: string
+    value: not plugged in
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'nicht gesteckt'
+  - index: 6897
+    type: string
+    value: plugged in
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'gesteckt'
+  - index: 6902
+    type: string
+    value: faults
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Fehler'
+  - index: 6907
+    type: string
+    value: Driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Fahrer'
+  - index: 6912
+    type: string
+    value: Passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Beifahrer'
+  - index: 6935
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4rd line 2
+      Original: 'nicht verbaut '
+  - index: 6959
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4rd line 2
+      Original: 'nicht verbaut '
+  - index: 6979
+    type: string
+    value: "Seat occupancy detection:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Sitzbelegungserkennung:'
+  - index: 6984
+    type: string
+    value: occupied
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'belegt'
+  - index: 6989
+    type: string
+    value: not occupied
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'nicht belegt'
+  - index: 6994
+    type: string
+    value: faults
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Fehler'
+  - index: 6999
+    type: string
+    value: Class 0
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Klasse 0'
+  - index: 7004
+    type: string
+    value: Class 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Klasse 1'
+  - index: 7009
+    type: string
+    value: Class 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Klasse 2'
+  - index: 7014
+    type: string
+    value: Class 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Klasse 3'
+  - index: 7019
+    type: string
+    value: Class 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 2
+      Original: 'Klasse 4'
+  - index: 7052
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4rd line 2
+      Original: 'nicht verbaut '
+  - index: 7076
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4rd line 2
+      Original: 'nicht verbaut '
+  - index: 7120
+    type: string
+    value: Reports fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'Sendet Fehler'
+  - index: 7125
+    type: string
+    value: Comm. fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'Komm.fehler'
+  - index: 7130
+    type: string
+    value: Line fault
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'Leitungsfehler'
+  - index: 7135
+    type: string
+    value: wrong type
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'falscher Typ'
+  - index: 7140
+    type: string
+    value: MRSA door L
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'MRSA Türe L'
+  - index: 7145
+    type: string
+    value: MRSA door R
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'MRSA Türe R'
+  - index: 7150
+    type: string
+    value: MRSA B-pillar L
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'MRSA B-Säule L'
+  - index: 7155
+    type: string
+    value: MRSA B-pillar R
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'MRSA B-Säule R'
+  - index: 7160
+    type: string
+    value: Upfront sensor L
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'Upfront Sensor L'
+  - index: 7165
+    type: string
+    value: Upfront sensor R
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 3
+      Original: 'Upfront Sensor R'
+  - index: 7330
+    type: string
+    value: Passenger airbag off switch (POS)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 4
+      Original: 'Passenger Airbag Off Schalter (POS)'
+  - index: 7335
+    type: string
+    value: not switched
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 4
+      Original: 'nicht geschaltet'
+  - index: 7340
+    type: string
+    value: switched
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 4
+      Original: 'geschaltet'
+  - index: 7345
+    type: string
+    value: faults
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_mrs4rd line 4
+      Original: 'Fehler'
+  - index: 7378
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4rd line 4
+      Original: 'nicht verbaut '
+  - index: 7402
+    type: string
+    value: "not fitted "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_mrs4rd line 4
+      Original: 'nicht verbaut '
+  - index: 7432
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 7434
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 7442
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 7443
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 7444
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 7445
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 7447
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 7493
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 7494
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 7495
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 7496
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 7497
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 7498
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_code_zae2
+    slot: 0
+    value: Equipment 1
+    notes: "Original: 'Ausstattung 1'"
+  - kind: line
+    parent: s_code_zae2
+    slot: 1
+    value: Equipment 2
+    notes: "Original: 'Ausstattung 2'"
+  - kind: line
+    parent: s_code_zae2
+    slot: 2
+    value: Equipment 3
+    notes: "Original: 'Ausstattung 3'"
+  - kind: line
+    parent: s_code_mrs2
+    slot: 0
+    value: Equipment 1
+    notes: "Original: 'Ausstattung 1'"
+  - kind: line
+    parent: s_code_mrs2
+    slot: 1
+    value: Equipment 2
+    notes: "Original: 'Ausstattung 2'"
+  - kind: line
+    parent: s_code_mrs2
+    slot: 2
+    value: Equipment 3
+    notes: "Original: 'Ausstattung 3'"
+  - kind: line
+    parent: s_code_mrs2
+    slot: 3
+    value: Equipment 4
+    notes: "Original: 'Ausstattung 4'"
+  - kind: line
+    parent: s_code_mrs3
+    slot: 0
+    value: Equipment 1
+    notes: "Original: 'Ausstattung 1'"
+  - kind: line
+    parent: s_code_mrs3
+    slot: 1
+    value: Equipment 2
+    notes: "Original: 'Ausstattung 2'"
+  - kind: line
+    parent: s_code_mrs3
+    slot: 2
+    value: Equipment 3
+    notes: "Original: 'Ausstattung 3'"
+  - kind: line
+    parent: s_code_mrs3
+    slot: 3
+    value: Equipment 4
+    notes: "Original: 'Ausstattung 4'"
+  - kind: line
+    parent: s_code_mrs3
+    slot: 4
+    value: Equipment 5
+    notes: "Original: 'Ausstattung 5'"
+  - kind: line
+    parent: s_code_mrs3
+    slot: 5
+    value: Equipment 6
+    notes: "Original: 'Ausstattung 6'"
+  - kind: line
+    parent: s_code_mrs4
+    slot: 0
+    value: Equipment 1
+    notes: "Original: 'Ausstattung 1'"
+  - kind: line
+    parent: s_code_mrs4
+    slot: 1
+    value: Equipment 2
+    notes: "Original: 'Ausstattung 2'"
+  - kind: line
+    parent: s_code_mrs4
+    slot: 2
+    value: Equipment 3
+    notes: "Original: 'Ausstattung 3'"
+  - kind: line
+    parent: s_code_mrs4
+    slot: 3
+    value: Equipment 4
+    notes: "Original: 'Ausstattung 4'"
+  - kind: line
+    parent: s_code_mrs4
+    slot: 4
+    value: Equipment 5
+    notes: "Original: 'Ausstattung 5'"
+  - kind: line
+    parent: s_code_mrs4
+    slot: 5
+    value: Equipment 6
+    notes: "Original: 'Ausstattung 6'"
+  - kind: line
+    parent: s_code_mrs4rd
+    slot: 0
+    value: Equipment 1
+    notes: "Original: 'Ausstattung 1'"
+  - kind: line
+    parent: s_code_mrs4rd
+    slot: 1
+    value: Equipment 2
+    notes: "Original: 'Ausstattung 2'"
+  - kind: line
+    parent: s_code_mrs4rd
+    slot: 2
+    value: Equipment 3
+    notes: "Original: 'Ausstattung 3'"
+  - kind: line
+    parent: s_code_mrs4rd
+    slot: 3
+    value: Equipment 4
+    notes: "Original: 'Ausstattung 4'"
+  - kind: line
+    parent: s_status_zae
+    slot: 0
+    value: Warning lamp
+    notes: "Original: 'Fehlerlampe'"
+  - kind: line
+    parent: s_status_zae
+    slot: 1
+    value: Seat belt buckle
+    notes: "Original: 'Gurtschloß'"
+  - kind: line
+    parent: s_status_zae
+    slot: 2
+    value: Pressure sensor
+    notes: "Original: 'Druck-Sensor'"
+  - kind: line
+    parent: s_status_zae
+    slot: 3
+    value: Firing circuit airbag
+    notes: "Original: 'Zündkreis Airbag'"
+  - kind: line
+    parent: s_status_zae
+    slot: 4
+    value: Firing circuit belt tensioner
+    notes: "Original: 'Zündkreis Gurtstrammer'"
+  - kind: line
+    parent: s_status_zae
+    slot: 5
+    value: Seat occupancy detection
+    notes: "Original: 'Sitzbelegungserkennung'"
+  - kind: line
+    parent: s_status_bae
+    slot: 0
+    value: Warning lamp
+    notes: "Original: 'Fehlerlampe'"
+  - kind: line
+    parent: s_status_bae
+    slot: 1
+    value: Pressure sensor
+    notes: "Original: 'Druck-Sensor'"
+  - kind: line
+    parent: s_status_bae
+    slot: 2
+    value: Firing circuit airbag
+    notes: "Original: 'Zündkreis Airbag'"
+  - kind: line
+    parent: s_status_bae
+    slot: 3
+    value: Firing circuit belt tensioner
+    notes: "Original: 'Zündkreis Gurtstrammer'"
+  - kind: line
+    parent: s_status_bae
+    slot: 4
+    value: Seat occupancy detection
+    notes: "Original: 'Sitzbelegungserkennung'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 0
+    value: Warning lamp
+    notes: "Original: 'Fehlerlampe'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 1
+    value: Seat belt buckle
+    notes: "Original: 'Gurtschloß'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 2
+    value: Firing circuit airbag
+    notes: "Original: 'Zündkreis Airbag'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 3
+    value: Firing circuit belt tensioner
+    notes: "Original: 'Zündkreis Gurtstrammer'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 4
+    value: Firing circuit side airbags
+    notes: "Original: 'Zündkreis Seitenairbags'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 5
+    value: Seat occupancy detection
+    notes: "Original: 'Sitzbelegungserkennung'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 6
+    value: Child seat detection
+    notes: "Original: 'Kindersitzerkennung'"
+  - kind: line
+    parent: s_status_zae2
+    slot: 7
+    value: Side airbag sensors MRSA
+    notes: "Original: 'Seitenairbag Sensoren MRSA'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 0
+    value: Warning lamp
+    notes: "Original: 'Fehlerlampe'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 1
+    value: Seat belt buckle
+    notes: "Original: 'Gurtschloß'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 3
+    value: Firing circuit belt tensioner
+    notes: "Original: 'Zündkreis Gurtstrammer'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 4
+    value: Firing circuit side airbags
+    notes: "Original: 'Zündkreis Seitenairbags'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 5
+    value: Firing circuit side airbags rear
+    notes: "Original: 'Zündkreis Seitenairbags hinten'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 6
+    value: Head airbags
+    notes: "Original: 'Kopfairbags'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 7
+    value: Further firing circuits
+    notes: "Original: 'Weitere Zündkreise'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 8
+    value: Seat occupancy detection
+    notes: "Original: 'Sitzbelegungserkennung'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 9
+    value: Child seat detection
+    notes: "Original: 'Kindersitzerkennung'"
+  - kind: line
+    parent: s_status_mrs2
+    slot: 10
+    value: Side airbag sensors
+    notes: "Original: 'Seitenairbag Sensoren'"
+  - kind: line
+    parent: s_status_mrs3
+    slot: 2
+    value: Satellite
+    notes: "Original: 'Satellit'"
+  - kind: line
+    parent: s_status_mrs3
+    slot: 3
+    value: Seat belt buckle
+    notes: "Original: 'Gurtschloß'"
+  - kind: line
+    parent: s_status_mrs3
+    slot: 4
+    value: Seat occupancy detection
+    notes: "Original: 'Sitzbelegungserkennung'"
+  - kind: line
+    parent: s_status_mrs3
+    slot: 5
+    value: Seat backrest locking
+    notes: "Original: 'Sitzlehnenverriegelung'"
+  - kind: line
+    parent: s_status_mrs4
+    slot: 3
+    value: Seat belt buckle
+    notes: "Original: 'Gurtschloß'"
+  - kind: line
+    parent: s_status_mrs4
+    slot: 5
+    value: SAV
+    notes: "Original: 'SLV'"
+  - kind: line
+    parent: s_status_mrs4rd
+    slot: 2
+    value: Belt contact
+    notes: "Original: 'Gurtkontakt'"

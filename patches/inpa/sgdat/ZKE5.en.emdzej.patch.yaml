@@ -1,0 +1,3642 @@
+inpax_patch_version: 1
+original:
+  name: ZKE5.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 2d4d9ba0c96a49e422bdc9e6c4873bc48341021694743def488976f6944422b9
+target_encoding: cp1252
+description: |-
+  English translation of ZKE5.IPO, the INPA script for the E46 central body electronics (ZKE5 / general module): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:32.281Z
+patches:
+  - index: 152
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 214
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 224
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 227
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 240
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 254
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 257
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 271
+    type: string
+    value: Read shadow memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 274
+    type: string
+    value: Reading the shadow memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 287
+    type: string
+    value: Read shadow memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 313
+    type: string
+    value: Print shadow memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 8
+      Original: 'Shadowspeicher drucken'
+  - index: 316
+    type: string
+    value: Reading the shadow memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 8
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 329
+    type: string
+    value: Print shadow memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 8
+      Original: 'Shadowspeicher drucken'
+  - index: 343
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 346
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 359
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 371
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 405
+    type: string
+    value: Read status / inputs
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_eingang
+      Original: 'Status lesen / Eingänge'
+  - index: 439
+    type: string
+    value: Read status / outputs
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_ausgang
+      Original: 'Status lesen / Ausgänge'
+  - index: 473
+    type: string
+    value: Read status / LIN bus
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_lin_allg
+      Original: 'Status lesen / LIN-Bus'
+  - index: 506
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 540
+    type: string
+    value: Activate / inputs
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_eingang
+      Original: 'Steuern / Eingänge'
+  - index: 574
+    type: string
+    value: Activate / outputs
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_ausgang
+      Original: 'Steuern / Ausgänge'
+  - index: 638
+    type: string
+    value: ACTIVATED DIGITAL VALUE
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_steuern state 0
+      Original: 'ANGESTEUERTER DIGITALWERT'
+  - index: 651
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_spiegel state 0
+      Original: 'Steuern'
+  - index: 657
+    type: string
+    value: ACTIVATED VALUE
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_spiegel state 0
+      Original: 'ANGESTEUERTER WERT'
+  - index: 659
+    type: string
+    value: Activation
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_spiegel state 0
+      Original: 'Ansteuerung'
+  - index: 660
+    type: string
+    value: cancel
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_spiegel state 0
+      Original: 'abbrechen'
+  - index: 663
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 679
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 696
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 706
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 735
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 740
+    type: string
+    value: < F3 >  Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 745
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 750
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 755
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 760
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 765
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 770
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 775
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 780
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 795
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 823
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 837
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 851
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 879
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 893
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 908
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 922
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 938
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 955
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 972
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 989
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 1006
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 1023
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1040
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1057
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1067
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1091
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung'
+  - index: 1107
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Codierung'
+  - index: 1140
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1152
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1157
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1162
+    type: string
+    value: < F3 >  Read shadow memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Shadowspeicher lesen'
+  - index: 1167
+    type: string
+    value: < F5 >  Read ring buffer (ZV)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F5 >  Ringspeicher lesen (ZV)'
+  - index: 1172
+    type: string
+    value: < F8 >  Print shadow memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F8 >  Shadowspeicher drucken'
+  - index: 1177
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1182
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1187
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1197
+    type: string
+    value: ZV ring buffer
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv
+      Original: 'ZV-Ringspeicher'
+  - index: 1208
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in screen s_fehler_zv
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1209
+    type: string
+    value: No.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv
+      Original: 'Nr.'
+  - index: 1214
+    type: string
+    value: ZV command
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv
+      Original: 'ZV-Befehl'
+  - index: 2191
+    type: string
+    value: Pointer
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv line 15
+      Original: 'Zeiger'
+  - index: 2208
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_zv line 15
+      Original: 'Daten'
+  - index: 2224
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 2236
+    type: string
+    value: < F1 >  Analog values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Analogwerte'
+  - index: 2241
+    type: string
+    value: < F2 >  Inputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Eingänge'
+  - index: 2246
+    type: string
+    value: < F3 >  Outputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Ausgänge'
+  - index: 2251
+    type: string
+    value: < F4 >  Read K-Bus (inputs/outputs)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  K-Bus (Ein-/Ausgänge) lesen'
+  - index: 2256
+    type: string
+    value: < F5 >  Remote locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Funkschließanlage'
+  - index: 2261
+    type: string
+    value: < F6 >  Remote locking (internal)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F6 >  Funkschließanlage (intern)'
+  - index: 2266
+    type: string
+    value: < F7 >  LIN bus
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F7 >  LIN-Bus'
+  - index: 2271
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2276
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2281
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Zurück'
+  - index: 2286
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2296
+    type: string
+    value: Read status / analog values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog
+      Original: 'Status lesen / Analogwerte'
+  - index: 2314
+    type: string
+    value: "Voltage terminal 30E [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Spannung Klemme 30E [Volt] : '
+  - index: 2330
+    type: string
+    value: "Voltage terminal 30PULL [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 1
+      Original: 'Spannung Klemme 30PULL [Volt] : '
+  - index: 2346
+    type: string
+    value: "Current window lifter driver side [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 2
+      Original: 'Strom Fensterheber Fahrerseite [Ampere] : '
+  - index: 2362
+    type: string
+    value: "Current window lifter passenger side [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 3
+      Original: 'Strom Fensterheber Beifahrerseite [Ampere] : '
+  - index: 2378
+    type: string
+    value: "Current window lifter driver side rear [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 4
+      Original: 'Strom Fensterheber Fahrerseite hinten [Ampere] : '
+  - index: 2394
+    type: string
+    value: "Current window lifter passenger side rear [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 5
+      Original: 'Strom Fensterheber Beifahrerseite hinten [Ampere] : '
+  - index: 2410
+    type: string
+    value: "Starting current window lifter driver side [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 6
+      Original: 'Anlaufstrom Fensterheber Fahrerseite [Ampere] : '
+  - index: 2426
+    type: string
+    value: "Starting current window lifter passenger side rear [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 7
+      Original: 'Anlaufstrom Fensterheber Beifahrerseite hinten [Ampere] : '
+  - index: 2442
+    type: string
+    value: "Starting current window lifter driver side rear [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 8
+      Original: 'Anlaufstrom Fensterheber Fahrerseite hinten [Ampere] : '
+  - index: 2458
+    type: string
+    value: "Starting current window lifter passenger side rear [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 9
+      Original: 'Anlaufstrom Fensterheber Beifahrerseite hinten [Ampere] : '
+  - index: 2474
+    type: string
+    value: "Total current IC17 (ULQ2003) [A] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 10
+      Original: 'Summenstrom IC17 (ULQ2003) [Ampere] : '
+  - index: 2490
+    type: string
+    value: "Wiper potentiometer voltage [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 11
+      Original: 'Spannung Potentiometer Wischer [Volt] : '
+  - index: 2506
+    type: string
+    value: "Wiper potentiometer stage [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 12
+      Original: 'Stufe Potentiometer Wischer [1] : '
+  - index: 2522
+    type: string
+    value: "Speed / K-Bus [km/h] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 13
+      Original: 'Geschwindigkeit / K-Bus [km/h] : '
+  - index: 2538
+    type: string
+    value: "Speed class wipe/wash [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 14
+      Original: 'Geschwindigkeitsklasse Wischen/Waschen [1] : '
+  - index: 2554
+    type: string
+    value: "Voltage ratio anti-trap driver door [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 15
+      Original: 'Spannungsverhältnis Einklemmschutz Fahrertür [1] : '
+  - index: 2570
+    type: string
+    value: "Voltage ratio anti-trap passenger door [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 16
+      Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür [1] : '
+  - index: 2586
+    type: string
+    value: "Voltage ratio anti-trap driver door rear [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 17
+      Original: 'Spannungsverhältnis Einklemmschutz Fahrertür hinten [1] : '
+  - index: 2602
+    type: string
+    value: "Voltage ratio anti-trap passenger door rear [1] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 18
+      Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür hinten [1] : '
+  - index: 2618
+    type: string
+    value: "Voltage terminal 30 for anti-trap [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 19
+      Original: 'Spannung Klemme 30 für Einklemmschutz [Volt] : '
+  - index: 2634
+    type: string
+    value: "Voltage load shedding 1 [V] : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 20
+      Original: 'Spannung Verbraucherabschaltung 1 [Volt] : '
+  - index: 2646
+    type: string
+    value: Read status / inputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang
+      Original: 'Status lesen / Eingänge'
+  - index: 2658
+    type: string
+    value: < F1 >  Window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 2663
+    type: string
+    value: < F2 >  Central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 2668
+    type: string
+    value: < F3 >  Contacts
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F3 >  Kontakt'
+  - index: 2673
+    type: string
+    value: < F4 >  Wipe and wash
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F4 >  Wischen und Waschen'
+  - index: 2678
+    type: string
+    value: < F5 >  Anti-theft alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F5 >  Diebstahlwarnanlage'
+  - index: 2683
+    type: string
+    value: < F6 >  Diagnosis
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F6 >  Diagnose'
+  - index: 2688
+    type: string
+    value: < F7 >  Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F7 >  Sonst'
+  - index: 2693
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2698
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2703
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '< F10>  Zurück'
+  - index: 2708
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2718
+    type: string
+    value: Inputs / window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh
+      Original: 'Eingänge / Fensterheber'
+  - index: 2734
+    type: string
+    value: Switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Schalter'
+  - index: 2739
+    type: string
+    value: open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'auf'
+  - index: 2744
+    type: string
+    value: close
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'zu'
+  - index: 2749
+    type: string
+    value: Window lifter driver
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Fahrer'
+  - index: 2766
+    type: string
+    value: Window lifter passenger
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Beifahrer'
+  - index: 2783
+    type: string
+    value: Window lifter driver rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Fahrer hinten'
+  - index: 2800
+    type: string
+    value: Window lifter passenger rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Beifahrer hinten'
+  - index: 2817
+    type: string
+    value: Window lifter driver rear 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Fahrer hinten 2'
+  - index: 2834
+    type: string
+    value: Window lifter passenger rear 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 0
+      Original: 'Fensterheber Beifahrer hinten 2'
+  - index: 2853
+    type: string
+    value: Child lock rear window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_fh line 1
+      Original: 'Kindersicherung Fensterheber hinten'
+  - index: 2864
+    type: string
+    value: Inputs / central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv
+      Original: 'Eingänge / Zentralverriegelung'
+  - index: 2880
+    type: string
+    value: Lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Verriegeln'
+  - index: 2885
+    type: string
+    value: Unlock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Entriegeln'
+  - index: 2890
+    type: string
+    value: Driver door
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Fahrertür'
+  - index: 2907
+    type: string
+    value: Passenger door
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Beifahrertür'
+  - index: 2924
+    type: string
+    value: Tailgate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 0
+      Original: 'Heckklappe'
+  - index: 2943
+    type: string
+    value: Remote control central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 1
+      Original: 'Funkfernbedienung Zentralverriegelung'
+  - index: 2956
+    type: string
+    value: Centerlock button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Centerlock'
+  - index: 2967
+    type: string
+    value: Tailgate unlock button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Entriegeln Heckklappe'
+  - index: 2978
+    type: string
+    value: Tailgate unlock button inside
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Entriegeln Heckklappe innen'
+  - index: 2989
+    type: string
+    value: Rear window unlock button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 2
+      Original: 'Taster Entriegeln Heckscheibe'
+  - index: 3002
+    type: string
+    value: "Convertible: glovebox valet position"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 3
+      Original: 'Cabrio: Hotelstellung Handschuhfach'
+  - index: 3013
+    type: string
+    value: "Convertible: roof cover open button"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 3
+      Original: 'Cabrio: Taster Verdeckdeckel Öffnen'
+  - index: 3018
+    type: string
+    value: (manual roof only)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_zv line 3
+      Original: '(nur mech. Verdeck)'
+  - index: 3029
+    type: string
+    value: Inputs / contacts
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt
+      Original: 'Eingänge / Kontakt'
+  - index: 3045
+    type: string
+    value: Door contact driver door
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 0
+      Original: 'Türkontakt Fahrertür'
+  - index: 3058
+    type: string
+    value: Door contact passenger door
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 1
+      Original: 'Türkontakt Beifahrertür'
+  - index: 3071
+    type: string
+    value: Door contact driver door rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 2
+      Original: 'Türkontakt Fahrertür hinten'
+  - index: 3084
+    type: string
+    value: Door contact passenger door rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 3
+      Original: 'Türkontakt Beifahrertür hinten'
+  - index: 3097
+    type: string
+    value: Tailgate contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 4
+      Original: 'Kontakt Heckklappe'
+  - index: 3110
+    type: string
+    value: Rear window contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 5
+      Original: 'Kontakt Heckscheibe'
+  - index: 3123
+    type: string
+    value: Bonnet contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 6
+      Original: 'Kontakt Motorhaube'
+  - index: 3136
+    type: string
+    value: Glovebox contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 7
+      Original: 'Kontakt Handschuhfach'
+  - index: 3149
+    type: string
+    value: "Convertible:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Cabrio:'
+  - index: 3154
+    type: string
+    value: Roof cover lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Schloss Verdeckdeckel'
+  - index: 3159
+    type: string
+    value: Driver side open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Fahrerseite offen'
+  - index: 3164
+    type: string
+    value: (manual roof only)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: '(nur mech. Verdeck)'
+  - index: 3175
+    type: string
+    value: Passenger side open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Beifahrerseite offen'
+  - index: 3180
+    type: string
+    value: (manual roof only)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: '(nur mech. Verdeck)'
+  - index: 3191
+    type: string
+    value: "Convertible:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Cabrio:'
+  - index: 3196
+    type: string
+    value: Soft-close open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_kontakt line 8
+      Original: 'Zuziehhilfe offen'
+  - index: 3207
+    type: string
+    value: Inputs / wipe and wash
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa
+      Original: 'Eingänge / Wischen und Waschen'
+  - index: 3223
+    type: string
+    value: Wiper stage 1 switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 0
+      Original: 'Schalter Wischerstufe 1'
+  - index: 3236
+    type: string
+    value: Wiper stage 2 switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 1
+      Original: 'Schalter Wischerstufe 2'
+  - index: 3249
+    type: string
+    value: Wiper park contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 2
+      Original: 'Rückstellkontakt Wischer'
+  - index: 3262
+    type: string
+    value: Wash switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_wiwa line 3
+      Original: 'Schalter Waschen'
+  - index: 3273
+    type: string
+    value: Inputs / anti-theft alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa
+      Original: 'Eingänge / Diebstahlwarnanlage'
+  - index: 3289
+    type: string
+    value: Interior protection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa line 0
+      Original: 'Innenraumschutz'
+  - index: 3302
+    type: string
+    value: Interior protection 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa line 1
+      Original: 'Innenraumschutz 2'
+  - index: 3315
+    type: string
+    value: Tilt sensor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_dwa line 2
+      Original: 'Neigungsgeber'
+  - index: 3326
+    type: string
+    value: Inputs / diagnosis
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag
+      Original: 'Eingänge / Diagnose'
+  - index: 3342
+    type: string
+    value: Diagnosis unlock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 0
+      Original: 'Diagnose Entriegeln'
+  - index: 3353
+    type: string
+    value: Tailgate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 0
+      Original: 'Heckklappe'
+  - index: 3366
+    type: string
+    value: Diagnosis lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 1
+      Original: 'Diagnose Verriegeln'
+  - index: 3377
+    type: string
+    value: Driver door
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 1
+      Original: 'Fahrertür'
+  - index: 3390
+    type: string
+    value: Diagnosis deadlock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 2
+      Original: 'Diagnose Zentralsichern'
+  - index: 3403
+    type: string
+    value: Diagnosis washer pump
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 3
+      Original: 'Diagnose Waschpumpe'
+  - index: 3416
+    type: string
+    value: Diagnosis load shedding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 4
+      Original: 'Diagnose Verbraucherabschaltung'
+  - index: 3429
+    type: string
+    value: Diagnosis interior light
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 5
+      Original: 'Diagnose Innenlicht'
+  - index: 3442
+    type: string
+    value: Diagnosis anti-theft alarm status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_diag line 6
+      Original: 'Diagnose Status Diebstahlwarnanlage'
+  - index: 3453
+    type: string
+    value: Inputs / other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst
+      Original: 'Eingänge / Sonst'
+  - index: 3469
+    type: string
+    value: Interior light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 0
+      Original: 'Schalter Innenlicht'
+  - index: 3482
+    type: string
+    value: Crash sensor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 1
+      Original: 'Crash-Sensor'
+  - index: 3495
+    type: string
+    value: Terminal R hardware
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Klemme R Hardware'
+  - index: 3506
+    type: string
+    value: Supply interior light, washer pump, ...
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Versorgung Innenlicht, Waschpumpe, ...'
+  - index: 3517
+    type: string
+    value: Supply central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Versorgung Zentralverriegelung'
+  - index: 3528
+    type: string
+    value: Supply front window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 2
+      Original: 'Versorgung Fensterheber vorne'
+  - index: 3541
+    type: string
+    value: Diagnosis washer jet heating left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 3
+      Original: 'Diagnose Spritzdüsenheizung links'
+  - index: 3554
+    type: string
+    value: Diagnosis washer jet heating right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_eingang_sonst line 4
+      Original: 'Diagnose Spritzdüsenheizung rechts'
+  - index: 3565
+    type: string
+    value: Read status / outputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang
+      Original: 'Status lesen / Ausgänge'
+  - index: 3577
+    type: string
+    value: < F1 >  Window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 3582
+    type: string
+    value: < F2 >  Central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 3587
+    type: string
+    value: < F3 >  Wipe and wash
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F3 >  Wischen und Waschen'
+  - index: 3592
+    type: string
+    value: < F4 >  Anti-theft alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F4 >  Diebstahlwarnanlage'
+  - index: 3597
+    type: string
+    value: < F5 >  Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F5 >  Sonst'
+  - index: 3602
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 3607
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 3612
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '< F10>  Zurück'
+  - index: 3617
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 3627
+    type: string
+    value: Outputs / window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh
+      Original: 'Ausgänge / Fensterheber'
+  - index: 3643
+    type: string
+    value: open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'auf'
+  - index: 3648
+    type: string
+    value: close
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'zu'
+  - index: 3653
+    type: string
+    value: Motor driver side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Fahrerseite'
+  - index: 3670
+    type: string
+    value: Motor passenger side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Beifahrerseite'
+  - index: 3687
+    type: string
+    value: Motor driver side rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Fahrerseite hinten'
+  - index: 3704
+    type: string
+    value: Motor passenger side rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 0
+      Original: 'Motor Beifahrerseite hinten'
+  - index: 3723
+    type: string
+    value: Anti-trap
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_fh line 1
+      Original: 'Einklemmschutz'
+  - index: 3734
+    type: string
+    value: Outputs / central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv
+      Original: 'Ausgänge / Zentralverriegelung'
+  - index: 3750
+    type: string
+    value: Lock motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 0
+      Original: 'Motor Verriegeln'
+  - index: 3763
+    type: string
+    value: Lock motor driver door
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 1
+      Original: 'Motor Verriegeln Fahrertür'
+  - index: 3776
+    type: string
+    value: Deadlock motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 2
+      Original: 'Motor Zentralsichern'
+  - index: 3789
+    type: string
+    value: Unlock motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 3
+      Original: 'Motor Entriegeln'
+  - index: 3802
+    type: string
+    value: Tailgate unlock motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 4
+      Original: 'Motor Entriegeln Heckklappe'
+  - index: 3815
+    type: string
+    value: Rear window unlock relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_zv line 5
+      Original: 'Relais Entriegeln Heckscheibe'
+  - index: 3826
+    type: string
+    value: Outputs / wipe and wash
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa
+      Original: 'Ausgänge / Wischen und Waschen'
+  - index: 3842
+    type: string
+    value: Wiper stage 1 relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 0
+      Original: 'Relais Wischerstufe 1'
+  - index: 3855
+    type: string
+    value: Wiper stage 2 relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 1
+      Original: 'Relais Wischerstufe 2'
+  - index: 3868
+    type: string
+    value: Washer pump
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 2
+      Original: 'Waschpumpe'
+  - index: 3881
+    type: string
+    value: Headlight washer relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_wiwa line 3
+      Original: 'Relais Scheinwerferreinigung'
+  - index: 3892
+    type: string
+    value: Outputs / anti-theft alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa
+      Original: 'Ausgänge / Diebstahlwarnanlage'
+  - index: 3908
+    type: string
+    value: Siren alarm horn
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa line 0
+      Original: 'Sirene Alarmhorn'
+  - index: 3921
+    type: string
+    value: Anti-theft alarm LED
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa line 1
+      Original: 'LED Diebstahlwarnanlage'
+  - index: 3934
+    type: string
+    value: Anti-theft alarm status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_dwa line 2
+      Original: 'Status Diebstahlwarnanlage'
+  - index: 3945
+    type: string
+    value: Outputs / other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst
+      Original: 'Ausgänge / Sonst'
+  - index: 3961
+    type: string
+    value: Interior light
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 0
+      Original: 'Innenlicht'
+  - index: 3974
+    type: string
+    value: Load shedding ON
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 1
+      Original: 'Verbraucherabschaltung EIN'
+  - index: 3987
+    type: string
+    value: Load shedding 2 ON
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 2
+      Original: 'Verbraucherabschaltung 2 EIN'
+  - index: 4000
+    type: string
+    value: Enable pull-up
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 3
+      Original: 'Enable Pull Up'
+  - index: 4013
+    type: string
+    value: Enable analog signals group 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 4
+      Original: 'Enable Analogsignale Gruppe 1'
+  - index: 4026
+    type: string
+    value: Washer jet heating left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 5
+      Original: 'Spritzdüsenheizung links'
+  - index: 4039
+    type: string
+    value: Washer jet heating right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ausgang_sonst line 6
+      Original: 'Spritzdüsenheizung rechts'
+  - index: 4050
+    type: string
+    value: Read K-Bus (inputs/outputs)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus
+      Original: 'K-Bus (Ein-/Ausgänge) lesen'
+  - index: 4066
+    type: string
+    value: "CVM: windows open"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Fenster auf'
+  - index: 4077
+    type: string
+    value: "CVM: windows close"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Fenster zu'
+  - index: 4088
+    type: string
+    value: "CVM: roof open"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Verdeck auf'
+  - index: 4099
+    type: string
+    value: "CVM: roof close"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 0
+      Original: 'CVM: Verdeck zu'
+  - index: 4112
+    type: string
+    value: Terminal R
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 1
+      Original: 'Klemme R'
+  - index: 4123
+    type: string
+    value: Terminal 15
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 1
+      Original: 'Klemme 15'
+  - index: 4134
+    type: string
+    value: Terminal 58
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 1
+      Original: 'Klemme 58'
+  - index: 4147
+    type: string
+    value: EWS enabled
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 2
+      Original: 'EWS freigeschaltet'
+  - index: 4158
+    type: string
+    value: valid key inserted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 2
+      Original: 'gültiger Schlüssel steckt'
+  - index: 4171
+    type: string
+    value: Tyre puncture active
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 3
+      Original: 'Reifenstechen aktiv'
+  - index: 4184
+    type: string
+    value: System in crash mode
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 4
+      Original: 'System im Crash-Mode'
+  - index: 4197
+    type: string
+    value: System in diagnostic mode
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 5
+      Original: 'System im Diagnosemode'
+  - index: 4210
+    type: string
+    value: Central locking is locked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 6
+      Original: 'Zentralverriegelung ist verriegelt'
+  - index: 4223
+    type: string
+    value: Central locking is deadlocked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 7
+      Original: 'Zentralverriegelung ist gesichert'
+  - index: 4236
+    type: string
+    value: Central locking is un-deadlocked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 8
+      Original: 'Zentralverriegelung ist entsichert'
+  - index: 4249
+    type: string
+    value: Central locking is selectively unlocked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 9
+      Original: 'Zentralverriegelung ist selektiv entriegelt'
+  - index: 4262
+    type: string
+    value: Crash hazard flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 10
+      Original: 'Crash Warnblinken'
+  - index: 4275
+    type: string
+    value: Visual alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 11
+      Original: 'Optischer Alarm'
+  - index: 4288
+    type: string
+    value: Remote transmitter battery low
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'FB-Sender Batterie schwach'
+  - index: 4299
+    type: string
+    value: Remote number available (personalisation)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'FB-Nummer liegt vor (Personalisierung)'
+  - index: 4310
+    type: string
+    value: Transmitter / last ER pressed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Sender / zuletzt ER gedrückt'
+  - index: 4337
+    type: string
+    value: Lock button pressed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Taste Verriegeln gedrückt'
+  - index: 4348
+    type: string
+    value: Unlock button pressed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Taste Entriegeln gedrückt'
+  - index: 4359
+    type: string
+    value: Tailgate button pressed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 12
+      Original: 'Taste Heckklappe gedrückt'
+  - index: 4372
+    type: string
+    value: Status roof cover unlocked
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_k_bus line 13
+      Original: 'Status Verdeckklappe entriegelt'
+  - index: 4383
+    type: string
+    value: Inputs remote locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk
+      Original: 'Eingänge Funkschließanlage'
+  - index: 4399
+    type: string
+    value: Transmitter
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 0
+      Original: 'Sender'
+  - index: 4428
+    type: string
+    value: Radio signal received
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 1
+      Original: 'Funksignal empfangen'
+  - index: 4441
+    type: string
+    value: Radio key signals received
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 2
+      Original: 'Funkschlüsselsignale empfangen'
+  - index: 4454
+    type: string
+    value: Remote control button 1 pressed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 3
+      Original: 'Fernbedienung Taste 1 betätigt'
+  - index: 4465
+    type: string
+    value: Remote control button 2 pressed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 3
+      Original: 'Fernbedienung Taste 2 betätigt'
+  - index: 4476
+    type: string
+    value: Remote control button 3 pressed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 3
+      Original: 'Fernbedienung Taste 3 betätigt'
+  - index: 4489
+    type: string
+    value: Radio key initialisation possible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 4
+      Original: 'Initialisierung Funkschlüssel möglich'
+  - index: 4502
+    type: string
+    value: Key transmitter 1 battery low
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 1 Batterie schwach'
+  - index: 4513
+    type: string
+    value: Key transmitter 2 battery low
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 2 Batterie schwach'
+  - index: 4524
+    type: string
+    value: Key transmitter 3 battery low
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 3 Batterie schwach'
+  - index: 4535
+    type: string
+    value: Key transmitter 4 battery low
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 5
+      Original: 'Schlüssel Sender 4 Batterie schwach'
+  - index: 4548
+    type: string
+    value: FS IB command
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 6
+      Original: 'FS IB-Befehl'
+  - index: 4561
+    type: string
+    value: Tailgate unlock button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 7
+      Original: 'Taste Entriegeln Heckklappe'
+  - index: 4572
+    type: string
+    value: Central locking unlock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 7
+      Original: 'Zentralverriegelung Entriegeln'
+  - index: 4583
+    type: string
+    value: Central locking lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk line 7
+      Original: 'Zentralverriegelung Verriegeln'
+  - index: 4594
+    type: string
+    value: Remote locking (data from internal memory)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern
+      Original: 'Funkschließanlage (Daten aus dem internen Speicher)'
+  - index: 4611
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in screen s_status_funk_intern
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 4615
+    type: string
+    value: "Number of initialised keys :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 0
+      Original: 'Anzahl der initialisierten Schlüssel :'
+  - index: 4628
+    type: string
+    value: no data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 0
+      Original: 'keine Daten'
+  - index: 4635
+    type: string
+    value: current key
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 1
+      Original: 'aktueller Schlüssel'
+  - index: 4640
+    type: string
+    value: "Number :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 1
+      Original: 'Nummer :'
+  - index: 4666
+    type: string
+    value: all keys
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'alle Schlüssel'
+  - index: 4671
+    type: string
+    value: "Number :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4693
+    type: string
+    value: "Number :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4715
+    type: string
+    value: "Number :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4737
+    type: string
+    value: "Number :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_funk_intern line 2
+      Original: 'Nummer :'
+  - index: 4759
+    type: string
+    value: LIN bus status selection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg
+      Original: 'Status LIN-Bus Auswahl'
+  - index: 4771
+    type: string
+    value: < F1 >  Read LIN bus status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F1 >  LIN-Bus Status lesen'
+  - index: 4776
+    type: string
+    value: < F2 >  LIN bus status, E83 only
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F2 >  LIN-Bus Status, nur E83'
+  - index: 4781
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4786
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '< F10>  Zurück'
+  - index: 4791
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_allg line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 4801
+    type: string
+    value: Read LIN bus status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin
+      Original: 'LIN-Bus Status lesen'
+  - index: 4817
+    type: string
+    value: Exterior mirror selector FAT/BFT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Umschalter Außenspiegel FAT/BFT'
+  - index: 4838
+    type: string
+    value: Exterior mirror fold button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Taster Außenspiegel Beiklappen'
+  - index: 4859
+    type: string
+    value: Exterior mirror FAT/BFT horizontal
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Außenspiegel FAT/BFT Horizontal'
+  - index: 4880
+    type: string
+    value: Exterior mirror FAT/BFT vertical
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Außenspiegel FAT/BFT Vertikal'
+  - index: 4901
+    type: string
+    value: Exterior mirror activation info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Ansteuerinformation Außenspiegel'
+  - index: 4922
+    type: string
+    value: Exterior mirror adjustment direction
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Außenspiegel Verstellrichtung'
+  - index: 4947
+    type: string
+    value: Exterior mirror folding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Beiklappen Aussenspiegel'
+  - index: 4968
+    type: string
+    value: Exterior mirror heating on time
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin line 0
+      Original: 'Einschaltzeit Heizung Außenspiegel'
+  - index: 4997
+    type: string
+    value: LIN bus, E83 only
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83
+      Original: 'LIN-Bus, nur E83'
+  - index: 5013
+    type: string
+    value: Window lifter control FL FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber VL FAT'
+  - index: 5038
+    type: string
+    value: Window lifter control RL FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber HL FAT'
+  - index: 5063
+    type: string
+    value: Window lifter control FR FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber VR FAT'
+  - index: 5088
+    type: string
+    value: Window lifter control RR FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Steuerung Fensterheber HR FAT'
+  - index: 5113
+    type: string
+    value: Function button 1 operation FAT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Bedienung Funktionstaste 1 FAT'
+  - index: 5132
+    type: string
+    value: State of 1st function button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Zustand 1. Funktionstaste'
+  - index: 5151
+    type: string
+    value: Dimmer rotation angle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_lin_e83 line 0
+      Original: 'Dimmer Drehwinkel'
+  - index: 5170
+    type: string
+    value: "Please select the signal group first:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Bitte wählen Sie zunächst die Signal-Gruppe:'
+  - index: 5180
+    type: string
+    value: < F1 >  Inputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F1 >  Eingänge'
+  - index: 5185
+    type: string
+    value: < F2 >  Outputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F2 >  Ausgänge'
+  - index: 5190
+    type: string
+    value: < F3 >  Remote locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F3 >  Funkschließanlage'
+  - index: 5195
+    type: string
+    value: < F5 >  without acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F5 >  ohne Quittierung'
+  - index: 5200
+    type: string
+    value: < F6 >  with acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F6 >  mit Quittierung'
+  - index: 5206
+    type: string
+    value: "Status : without acknowledgement     "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : ohne Quittierung     '
+  - index: 5211
+    type: string
+    value: "Status : with acknowledgement      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : mit Quittierung      '
+  - index: 5216
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 5226
+    type: string
+    value: Activate / inputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang
+      Original: 'Steuern / Eingänge'
+  - index: 5238
+    type: string
+    value: < F1 >  Window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 5243
+    type: string
+    value: < F2 >  Central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 5248
+    type: string
+    value: < F3 >  Contacts
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F3 >  Kontakt'
+  - index: 5253
+    type: string
+    value: < F4 >  Wipe and wash
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F4 >  Wischen und Waschen'
+  - index: 5258
+    type: string
+    value: < F5 >  Anti-theft alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F5 >  Diebstahlwarnanlage'
+  - index: 5263
+    type: string
+    value: < F6 >  Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F6 >  Sonst'
+  - index: 5268
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 5273
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5278
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '< F10>  Zurück'
+  - index: 5283
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eingang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 5383
+    type: string
+    value: Activate / outputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang
+      Original: 'Steuern / Ausgänge'
+  - index: 5395
+    type: string
+    value: < F1 >  Window lifters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F1 >  Fensterheber'
+  - index: 5400
+    type: string
+    value: < F2 >  Central locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F2 >  Zentralverriegelung'
+  - index: 5405
+    type: string
+    value: < F3 >  Wipe and wash
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F3 >  Wischen und Waschen'
+  - index: 5410
+    type: string
+    value: < F4 >  Anti-theft alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F4 >  Diebstahlwarnanlage'
+  - index: 5415
+    type: string
+    value: < F5 >  Mirror adjustment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F5 >  Spiegelverstellung'
+  - index: 5420
+    type: string
+    value: < F6 >  Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F6 >  Sonst'
+  - index: 5425
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F8 >  Auswahl'
+  - index: 5430
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5435
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '< F10>  Zurück'
+  - index: 5440
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ausgang line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 5596
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 5598
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 5601
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 5602
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 5603
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 5604
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 5606
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 5634
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 5635
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 5636
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 5637
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 5638
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 5639
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 5
+    value: C.lock
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 8
+    value: Print sh.
+    notes: "Original: 'Druck S.'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: Input
+    notes: "Original: 'Eingang'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Output
+    notes: "Original: 'Ausgang'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Remote
+    notes: "Original: 'Funk'"
+  - kind: menu_item
+    parent: m_status
+    slot: 6
+    value: Remote int
+    notes: "Original: 'Funk int.'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 1
+    value: Windows
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 2
+    value: C.lock
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 3
+    value: Contact
+    notes: "Original: 'Kontakt'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 4
+    value: Wipe/Wash
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 7
+    value: Other
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_eingang
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 1
+    value: Windows
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 2
+    value: C.lock
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 3
+    value: Wipe/Wash
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 5
+    value: Other
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_ausgang
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_lin_allg
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_lin_allg
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Input
+    notes: "Original: 'Eingang'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Output
+    notes: "Original: 'Ausgang'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Remote
+    notes: "Original: 'Funk'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: w/o Quit
+    notes: "Original: 'ohne Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: with Quit
+    notes: "Original: 'mit Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 1
+    value: Windows
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 2
+    value: C.lock
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 3
+    value: Contact
+    notes: "Original: 'Kontakt'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 4
+    value: Wipe/Wash
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 6
+    value: Other
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_eingang
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 1
+    value: Windows
+    notes: "Original: 'FH'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 2
+    value: C.lock
+    notes: "Original: 'ZV'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 3
+    value: Wipe/Wash
+    notes: "Original: 'WiWa'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 5
+    value: Mirror
+    notes: "Original: 'Spiegel'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 6
+    value: Other
+    notes: "Original: 'Sonst'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_ausgang
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_code
+    slot: 0
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 0
+    value: 1st CL command
+    notes: "Original: '1. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 1
+    value: 2nd CL command
+    notes: "Original: '2. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 2
+    value: 3rd CL command
+    notes: "Original: '3. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 3
+    value: 4th CL command
+    notes: "Original: '4. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 4
+    value: 5th CL command
+    notes: "Original: '5. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 5
+    value: 6th CL command
+    notes: "Original: '6. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 6
+    value: 7th CL command
+    notes: "Original: '7. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 7
+    value: 8th CL command
+    notes: "Original: '8. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 8
+    value: 9th CL command
+    notes: "Original: '9. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 9
+    value: 10th CL command
+    notes: "Original: '10. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 10
+    value: 11th CL command
+    notes: "Original: '11. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 11
+    value: 12th CL command
+    notes: "Original: '12. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 12
+    value: 13th CL command
+    notes: "Original: '13. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 13
+    value: 14th CL command
+    notes: "Original: '14. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 14
+    value: 15th CL command
+    notes: "Original: '15. ZV-Befehl'"
+  - kind: line
+    parent: s_fehler_zv
+    slot: 15
+    value: Hex data
+    notes: "Original: 'Hex-Daten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 0
+    value: Voltage terminal 30E
+    notes: "Original: 'Spannung Klemme 30E'"
+  - kind: line
+    parent: s_status_analog
+    slot: 1
+    value: Voltage terminal 30PULL
+    notes: "Original: 'Spannung Klemme 30PULL'"
+  - kind: line
+    parent: s_status_analog
+    slot: 2
+    value: Current window lifter driver side
+    notes: "Original: 'Strom Fensterheber Fahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 3
+    value: Current window lifter passenger side
+    notes: "Original: 'Strom Fensterheber Beifahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 4
+    value: Current window lifter driver side rear
+    notes: "Original: 'Strom Fensterheber Fahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 5
+    value: Current window lifter passenger side rear
+    notes: "Original: 'Strom Fensterheber Beifahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 6
+    value: Start-up current window lifter driver side
+    notes: "Original: 'Anlaufstrom Fensterheber Fahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 7
+    value: Start-up current window lifter passenger side
+    notes: "Original: 'Anlaufstrom Fensterheber Beifahrerseite'"
+  - kind: line
+    parent: s_status_analog
+    slot: 8
+    value: Start-up current window lifter driver side rear
+    notes: "Original: 'Anlaufstrom Fensterheber Fahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 9
+    value: Start-up current window lifter passenger side rear
+    notes: "Original: 'Anlaufstrom Fensterheber Beifahrerseite hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 10
+    value: Total current IC17 (ULQ2003)
+    notes: "Original: 'Summenstrom IC17 (ULQ2003)'"
+  - kind: line
+    parent: s_status_analog
+    slot: 11
+    value: Voltage wiper potentiometer
+    notes: "Original: 'Spannung Potentiometer Wischer'"
+  - kind: line
+    parent: s_status_analog
+    slot: 12
+    value: Stage wiper potentiometer
+    notes: "Original: 'Stufe Potentiometer Wischer'"
+  - kind: line
+    parent: s_status_analog
+    slot: 13
+    value: Speed / K-Bus
+    notes: "Original: 'Geschwindigkeit / K-Bus'"
+  - kind: line
+    parent: s_status_analog
+    slot: 14
+    value: Speed class wipe/wash
+    notes: "Original: 'Geschwindigkeitsklasse Wischen/Waschen'"
+  - kind: line
+    parent: s_status_analog
+    slot: 15
+    value: Voltage ratio anti-trap driver door
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Fahrertür'"
+  - kind: line
+    parent: s_status_analog
+    slot: 16
+    value: Voltage ratio anti-trap passenger door
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür'"
+  - kind: line
+    parent: s_status_analog
+    slot: 17
+    value: Voltage ratio anti-trap driver door rear
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Fahrertür hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 18
+    value: Voltage ratio anti-trap passenger door rear
+    notes: "Original: 'Spannungsverhältnis Einklemmschutz Beifahrertür hinten'"
+  - kind: line
+    parent: s_status_analog
+    slot: 19
+    value: Voltage terminal 30 for anti-trap
+    notes: "Original: 'Spannung Klemme 30 für Einklemmschutz'"
+  - kind: line
+    parent: s_status_analog
+    slot: 20
+    value: Voltage load shedding 1
+    notes: "Original: 'Spannung Verbraucherabschaltung 1'"
+  - kind: line
+    parent: s_status_eingang_fh
+    slot: 0
+    value: Window lifter switch
+    notes: "Original: 'Schalter Fensterheber'"
+  - kind: line
+    parent: s_status_eingang_fh
+    slot: 1
+    value: Child lock window lifter rear
+    notes: "Original: 'Kindersicherung Fensterheber hinten'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 0
+    value: Lock / unlock doors
+    notes: "Original: 'Verriegeln / Entriegeln Türen'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 1
+    value: Remote control central locking
+    notes: "Original: 'Funkfernbedienung Zentralverriegelung'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 2
+    value: Button
+    notes: "Original: 'Taster'"
+  - kind: line
+    parent: s_status_eingang_zv
+    slot: 3
+    value: Convertible
+    notes: "Original: 'Cabrio'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 0
+    value: Door contact driver door
+    notes: "Original: 'Türkontakt Fahrertür'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 1
+    value: Door contact passenger door
+    notes: "Original: 'Türkontakt Beifahrertür'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 2
+    value: Door contact driver door rear
+    notes: "Original: 'Türkontakt Fahrertür hinten'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 3
+    value: Door contact passenger door rear
+    notes: "Original: 'Türkontakt Beifahrertür hinten'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 4
+    value: Contact tailgate
+    notes: "Original: 'Kontakt Heckklappe'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 5
+    value: Contact rear window
+    notes: "Original: 'Kontakt Heckscheibe'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 6
+    value: Contact bonnet
+    notes: "Original: 'Kontakt Motorhaube'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 7
+    value: Contact glovebox
+    notes: "Original: 'Kontakt Handschuhfach'"
+  - kind: line
+    parent: s_status_eingang_kontakt
+    slot: 8
+    value: Convertible
+    notes: "Original: 'Cabrio'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 0
+    value: Wiper stage 1 switch
+    notes: "Original: 'Schalter Wischerstufe 1'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 1
+    value: Wiper stage 2 switch
+    notes: "Original: 'Schalter Wischerstufe 2'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 2
+    value: Wiper park contact
+    notes: "Original: 'Rückstellkontakt Wischer'"
+  - kind: line
+    parent: s_status_eingang_wiwa
+    slot: 3
+    value: Wash switch
+    notes: "Original: 'Schalter Waschen'"
+  - kind: line
+    parent: s_status_eingang_dwa
+    slot: 0
+    value: Interior protection
+    notes: "Original: 'Innenraumschutz'"
+  - kind: line
+    parent: s_status_eingang_dwa
+    slot: 1
+    value: Interior protection 2
+    notes: "Original: 'Innenraumschutz 2'"
+  - kind: line
+    parent: s_status_eingang_dwa
+    slot: 2
+    value: Tilt sensor
+    notes: "Original: 'Neigungsgeber'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 0
+    value: Diagnosis unlock
+    notes: "Original: 'Diagnose Entriegeln'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 1
+    value: Diagnosis lock
+    notes: "Original: 'Diagnose Verriegeln'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 2
+    value: Diagnosis double lock
+    notes: "Original: 'Diagnose Zentralsichern'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 3
+    value: Diagnosis washer pump
+    notes: "Original: 'Diagnose Waschpumpe'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 4
+    value: Diagnosis load shedding
+    notes: "Original: 'Diagnose Verbraucherabschaltung'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 5
+    value: Diagnosis interior light
+    notes: "Original: 'Diagnose Innenlicht'"
+  - kind: line
+    parent: s_status_eingang_diag
+    slot: 6
+    value: Diagnosis status anti-theft alarm
+    notes: "Original: 'Diagnose Status Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 0
+    value: Interior light switch
+    notes: "Original: 'Schalter Innenlicht'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 1
+    value: Crash sensor
+    notes: "Original: 'Crash-Sensor'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 2
+    value: Voltages
+    notes: "Original: 'Spannungen'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 3
+    value: Diagnosis washer jet heating left
+    notes: "Original: 'Diagnose Spritzdüsenheizung links'"
+  - kind: line
+    parent: s_status_eingang_sonst
+    slot: 4
+    value: Diagnosis washer jet heating right
+    notes: "Original: 'Diagnose Spritzdüsenheizung rechts'"
+  - kind: line
+    parent: s_status_ausgang_fh
+    slot: 0
+    value: Outputs window lifter
+    notes: "Original: 'Ausgänge Fensterheber'"
+  - kind: line
+    parent: s_status_ausgang_fh
+    slot: 1
+    value: Anti-trap protection
+    notes: "Original: 'Einklemmschutz'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 0
+    value: Motor lock
+    notes: "Original: 'Motor Verriegeln'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 1
+    value: Motor lock driver door
+    notes: "Original: 'Motor Verriegeln Fahrertür'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 2
+    value: Motor double lock
+    notes: "Original: 'Motor Zentralsichern'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 3
+    value: Motor unlock
+    notes: "Original: 'Motor Entriegeln'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 4
+    value: Motor unlock tailgate
+    notes: "Original: 'Motor Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_status_ausgang_zv
+    slot: 5
+    value: Relay unlock rear window
+    notes: "Original: 'Relais Entriegeln Heckscheibe'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 0
+    value: Relay wiper stage 1
+    notes: "Original: 'Relais Wischerstufe 1'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 1
+    value: Relay wiper stage 2
+    notes: "Original: 'Relais Wischerstufe 2'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 2
+    value: Washer pump
+    notes: "Original: 'Waschpumpe'"
+  - kind: line
+    parent: s_status_ausgang_wiwa
+    slot: 3
+    value: Relay headlight washer
+    notes: "Original: 'Relais Scheinwerferreinigung'"
+  - kind: line
+    parent: s_status_ausgang_dwa
+    slot: 0
+    value: Siren / alarm horn
+    notes: "Original: 'Sirene / Alarmhorn'"
+  - kind: line
+    parent: s_status_ausgang_dwa
+    slot: 1
+    value: LED anti-theft alarm
+    notes: "Original: 'LED Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_status_ausgang_dwa
+    slot: 2
+    value: Status anti-theft alarm
+    notes: "Original: 'Status Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 0
+    value: Interior light
+    notes: "Original: 'Innenlicht'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 1
+    value: Load shedding ON
+    notes: "Original: 'Verbraucherabschaltung EIN'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 2
+    value: Load shedding 2 ON
+    notes: "Original: 'Verbraucherabschaltung 2 EIN'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 3
+    value: Enable pull-up
+    notes: "Original: 'Enable Pull Up'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 4
+    value: Enable analog signals group 1
+    notes: "Original: 'Enable Analogsignale Gruppe 1'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 5
+    value: Washer jet heating left
+    notes: "Original: 'Spritzdüsenheizung links'"
+  - kind: line
+    parent: s_status_ausgang_sonst
+    slot: 6
+    value: Washer jet heating right
+    notes: "Original: 'Spritzdüsenheizung rechts'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 0
+    value: Request from CVM
+    notes: "Original: 'Anforderung von CVM'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 1
+    value: Terminals
+    notes: "Original: 'Klemmen'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 3
+    value: Tyre puncture active
+    notes: "Original: 'Reifenstechen aktiv'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 4
+    value: System in crash mode
+    notes: "Original: 'System im Crash-Mode'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 5
+    value: System in diagnostic mode
+    notes: "Original: 'System im Diagnosemode'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 6
+    value: Central locking is locked
+    notes: "Original: 'Zentralverriegelung ist verriegelt'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 7
+    value: Central locking is double locked
+    notes: "Original: 'Zentralverriegelung ist gesichert'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 8
+    value: Central locking is unsecured
+    notes: "Original: 'Zentralverriegelung ist entsichert'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 9
+    value: Central locking is selectively unlocked
+    notes: "Original: 'Zentralverriegelung ist selektiv entriegelt'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 10
+    value: Crash hazard flashing
+    notes: "Original: 'Crash Warnblinken'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 11
+    value: Visual alarm
+    notes: "Original: 'Optischer Alarm'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 12
+    value: Remote control
+    notes: "Original: 'Fernbedienung'"
+  - kind: line
+    parent: s_status_k_bus
+    slot: 13
+    value: Status roof flap unlocked
+    notes: "Original: 'Status Verdeckklappe entriegelt'"
+  - kind: line
+    parent: s_status_funk
+    slot: 0
+    value: Transmitter
+    notes: "Original: 'Sender'"
+  - kind: line
+    parent: s_status_funk
+    slot: 1
+    value: Radio signal received
+    notes: "Original: 'Funksignal empfangen'"
+  - kind: line
+    parent: s_status_funk
+    slot: 2
+    value: Radio key signals received
+    notes: "Original: 'Funkschlüsselsignale empfangen'"
+  - kind: line
+    parent: s_status_funk
+    slot: 3
+    value: Remote control buttons
+    notes: "Original: 'Tasten Fernbedienung'"
+  - kind: line
+    parent: s_status_funk
+    slot: 4
+    value: Remote key initialisation possible
+    notes: "Original: 'Initialisierung Funkschlüssel möglich'"
+  - kind: line
+    parent: s_status_funk
+    slot: 5
+    value: Key battery low
+    notes: "Original: 'Schlüssel Batterie schwach'"
+  - kind: line
+    parent: s_status_funk
+    slot: 6
+    value: FS IB command
+    notes: "Original: 'FS IB-Befehl'"
+  - kind: line
+    parent: s_status_funk
+    slot: 7
+    value: Central locking
+    notes: "Original: 'Zentralverriegelung'"
+  - kind: line
+    parent: s_status_funk_intern
+    slot: 0
+    value: Number of initialised keys
+    notes: "Original: 'Anzahl der initialisierten Schlüssel'"
+  - kind: line
+    parent: s_status_funk_intern
+    slot: 1
+    value: current key
+    notes: "Original: 'aktueller Schlüssel'"
+  - kind: line
+    parent: s_status_funk_intern
+    slot: 2
+    value: all keys
+    notes: "Original: 'alle Schlüssel'"
+  - kind: line
+    parent: s_status_lin
+    slot: 0
+    value: LIN STATUS
+    notes: "Original: 'LIN-STATI'"
+  - kind: line
+    parent: s_status_lin_e83
+    slot: 0
+    value: LIN STATUS E83
+    notes: "Original: 'LIN-STATI E83'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 0
+    value: Window switch driver up
+    notes: "Original: 'Schalter Fensterheber Fahrer auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 1
+    value: Window switch driver down
+    notes: "Original: 'Schalter Fensterheber Fahrer zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 2
+    value: Window switch passenger up
+    notes: "Original: 'Schalter Fensterheber Beifahrer auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 3
+    value: Window switch passenger down
+    notes: "Original: 'Schalter Fensterheber Beifahrer zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 4
+    value: Window switch driver rear up
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 5
+    value: Window switch driver rear down
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 6
+    value: Window switch passenger rear up
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 7
+    value: Window switch passenger rear down
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 8
+    value: Window switch driver rear 2 up
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten 2 auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 9
+    value: Window switch driver rear 2 down
+    notes: "Original: 'Schalter Fensterheber Fahrer hinten 2 zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 10
+    value: Window switch passenger rear 2 up
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten 2 auf'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 11
+    value: Window switch passenger rear 2 down
+    notes: "Original: 'Schalter Fensterheber Beifahrer hinten 2 zu'"
+  - kind: line
+    parent: s_steuern_eingang_fh
+    slot: 12
+    value: Child lock window lifter rear
+    notes: "Original: 'Kindersicherung Fensterheber hinten'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 0
+    value: Driver door lock
+    notes: "Original: 'Fahrertür Verriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 1
+    value: Driver door unlock
+    notes: "Original: 'Fahrertür Entriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 2
+    value: Passenger door lock
+    notes: "Original: 'Beifahrertür Verriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 3
+    value: Passenger door unlock
+    notes: "Original: 'Beifahrertür Entriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 4
+    value: Tailgate lock
+    notes: "Original: 'Heckklappe Verriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 5
+    value: Tailgate unlock
+    notes: "Original: 'Heckklappe Entriegeln'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 6
+    value: Centre lock button
+    notes: "Original: 'Taster Centerlock'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 7
+    value: Button unlock tailgate
+    notes: "Original: 'Taster Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 8
+    value: Button unlock tailgate inside
+    notes: "Original: 'Taster Entriegeln Heckklappe innen'"
+  - kind: line
+    parent: s_steuern_eingang_zv
+    slot: 9
+    value: Button unlock rear window
+    notes: "Original: 'Taster Entriegeln Heckscheibe'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 0
+    value: Door contact driver door
+    notes: "Original: 'Türkontakt Fahrertür'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 1
+    value: Door contact passenger door
+    notes: "Original: 'Türkontakt Beifahrertür'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 2
+    value: Door contact driver door rear
+    notes: "Original: 'Türkontakt Fahrertür hinten'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 3
+    value: Door contact passenger door rear
+    notes: "Original: 'Türkontakt Beifahrertür hinten'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 4
+    value: Contact tailgate
+    notes: "Original: 'Kontakt Heckklappe'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 5
+    value: Contact rear window
+    notes: "Original: 'Kontakt Heckscheibe'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 6
+    value: Contact bonnet
+    notes: "Original: 'Kontakt Motorhaube'"
+  - kind: line
+    parent: s_steuern_eingang_kontakt
+    slot: 7
+    value: Contact glovebox
+    notes: "Original: 'Kontakt Handschuhfach'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 0
+    value: Wiper stage 1 switch
+    notes: "Original: 'Schalter Wischerstufe 1'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 1
+    value: Wiper stage 2 switch
+    notes: "Original: 'Schalter Wischerstufe 2'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 2
+    value: Wiper stage 1 + 2 switch
+    notes: "Original: 'Schalter Wischerstufe 1 + 2'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 3
+    value: Wiper park contact
+    notes: "Original: 'Rückstellkontakt Wischer'"
+  - kind: line
+    parent: s_steuern_eingang_wiwa
+    slot: 4
+    value: Wash switch
+    notes: "Original: 'Schalter Waschen'"
+  - kind: line
+    parent: s_steuern_eingang_dwa
+    slot: 0
+    value: Interior protection
+    notes: "Original: 'Innenraumschutz'"
+  - kind: line
+    parent: s_steuern_eingang_dwa
+    slot: 1
+    value: Interior protection 2
+    notes: "Original: 'Innenraumschutz 2'"
+  - kind: line
+    parent: s_steuern_eingang_dwa
+    slot: 2
+    value: Tilt sensor
+    notes: "Original: 'Neigungsgeber'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 0
+    value: Interior light switch
+    notes: "Original: 'Schalter Innenlicht'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 1
+    value: Crash sensor
+    notes: "Original: 'Crash-Sensor'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 2
+    value: Voltage terminal R hardware
+    notes: "Original: 'Spannung Klemme R Hardware'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 3
+    value: Supply interior light, washer pump, ...
+    notes: "Original: 'Versorgung Innenlicht, Waschpumpe, ...'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 4
+    value: Supply central locking
+    notes: "Original: 'Versorgung Zentralverriegelung'"
+  - kind: line
+    parent: s_steuern_eingang_sonst
+    slot: 5
+    value: Supply window lifters front
+    notes: "Original: 'Versorgung Fensterheber vorne'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 0
+    value: Motor driver side up
+    notes: "Original: 'Motor Fahrerseite auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 1
+    value: Motor driver side down
+    notes: "Original: 'Motor Fahrerseite zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 2
+    value: Motor passenger side up
+    notes: "Original: 'Motor Beifahrerseite auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 3
+    value: Motor passenger side down
+    notes: "Original: 'Motor Beifahrerseite zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 4
+    value: Relay driver side rear up
+    notes: "Original: 'Relais Fahrerseite hinten auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 5
+    value: Relay driver side rear down
+    notes: "Original: 'Relais Fahrerseite hinten zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 6
+    value: Relay passenger side rear up
+    notes: "Original: 'Relais Beifahrerseite hinten auf'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 7
+    value: Relay passenger side rear down
+    notes: "Original: 'Relais Beifahrerseite hinten zu'"
+  - kind: line
+    parent: s_steuern_ausgang_fh
+    slot: 8
+    value: Anti-trap protection
+    notes: "Original: 'Einklemmschutz'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 0
+    value: Motor central locking lock
+    notes: "Original: 'Motor Zentralverriegelung Verriegeln'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 1
+    value: Motor central locking lock driver door
+    notes: "Original: 'Motor Zentralverriegelung Verriegeln Fahrertür'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 2
+    value: Motor central locking double lock
+    notes: "Original: 'Motor Zentralverriegelung Zentralsichern'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 3
+    value: Motor central locking unlock
+    notes: "Original: 'Motor Zentralverriegelung Entriegeln'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 4
+    value: Motor central locking unlock tailgate
+    notes: "Original: 'Motor Zentralverriegelung Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_steuern_ausgang_zv
+    slot: 5
+    value: Relay central locking unlock rear window
+    notes: "Original: 'Relais Zentralverriegelung Entriegeln Heckscheibe'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 0
+    value: Relay wiper stage 1
+    notes: "Original: 'Relais Wischerstufe 1'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 1
+    value: Relay wiper stage 2
+    notes: "Original: 'Relais Wischerstufe 2'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 2
+    value: Relay wiper stage 1 + 2
+    notes: "Original: 'Relais Wischerstufe 1 + 2'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 3
+    value: Washer pump
+    notes: "Original: 'Waschpumpe'"
+  - kind: line
+    parent: s_steuern_ausgang_wiwa
+    slot: 4
+    value: Relay headlight washer
+    notes: "Original: 'Relais Scheinwerferreinigung'"
+  - kind: line
+    parent: s_steuern_ausgang_dwa
+    slot: 0
+    value: Siren / alarm horn
+    notes: "Original: 'Sirene / Alarmhorn'"
+  - kind: line
+    parent: s_steuern_ausgang_dwa
+    slot: 1
+    value: LED / anti-theft alarm
+    notes: "Original: 'LED / Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_steuern_ausgang_dwa
+    slot: 2
+    value: Status / anti-theft alarm
+    notes: "Original: 'Status / Diebstahlwarnanlage'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 0
+    value: Mirror driver side right
+    notes: "Original: 'Spiegel Fahrerseite rechts'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 1
+    value: Mirror driver side left
+    notes: "Original: 'Spiegel Fahrerseite links'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 2
+    value: Mirror driver side up
+    notes: "Original: 'Spiegel Fahrerseite hoch'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 3
+    value: Mirror driver side down
+    notes: "Original: 'Spiegel Fahrerseite runter'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 4
+    value: Mirror driver side unfold
+    notes: "Original: 'Spiegel Fahrerseite ausklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 5
+    value: Mirror driver side fold
+    notes: "Original: 'Spiegel Fahrerseite einklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 6
+    value: Mirror passenger side right
+    notes: "Original: 'Spiegel Beifahrerseite rechts'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 7
+    value: Mirror passenger side left
+    notes: "Original: 'Spiegel Beifahrerseite links'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 8
+    value: Mirror passenger side up
+    notes: "Original: 'Spiegel Beifahrerseite hoch'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 9
+    value: Mirror passenger side down
+    notes: "Original: 'Spiegel Beifahrerseite runter'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 10
+    value: Mirror passenger side unfold
+    notes: "Original: 'Spiegel Beifahrerseite ausklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 11
+    value: Mirror passenger side fold
+    notes: "Original: 'Spiegel Beifahrerseite einklappen'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 12
+    value: Recall memory 1
+    notes: "Original: 'Anfahren Memory 1'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 13
+    value: Recall memory 2
+    notes: "Original: 'Anfahren Memory 2'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 14
+    value: Recall memory 3
+    notes: "Original: 'Anfahren Memory 3'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 15
+    value: Recall memory 4
+    notes: "Original: 'Anfahren Memory 4'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 16
+    value: Store memory 1
+    notes: "Original: 'Speichern Memory 1'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 17
+    value: Store memory 2
+    notes: "Original: 'Speichern Memory 2'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 18
+    value: Store memory 3
+    notes: "Original: 'Speichern Memory 3'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 19
+    value: Store memory 4
+    notes: "Original: 'Speichern Memory 4'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 20
+    value: Dimming LIN
+    notes: "Original: 'Dimmung LIN'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 21
+    value: Mirror heating on (2s)
+    notes: "Original: 'Spiegelheizung einschalten (2s)'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 22
+    value: LED function button 1
+    notes: "Original: 'LED Funktionstaste 1'"
+  - kind: line
+    parent: s_steuern_ausgang_spiegel
+    slot: 23
+    value: Self-test (adjust, fold, heating)
+    notes: "Original: 'Selbsttest (Verstellung,Beiklappen,Heizung)'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 0
+    value: Interior light
+    notes: "Original: 'Innenlicht'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 1
+    value: Load shedding ON
+    notes: "Original: 'Verbraucherabschaltung EIN'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 2
+    value: Enable pull-up
+    notes: "Original: 'Enable Pull Up'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 3
+    value: Washer jet heating left
+    notes: "Original: 'Spritzdüsenheizung links'"
+  - kind: line
+    parent: s_steuern_ausgang_sonst
+    slot: 4
+    value: Washer jet heating right
+    notes: "Original: 'Spritzdüsenheizung rechts'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 0
+    value: Transmitter (low bit)
+    notes: "Original: 'Sender (Low-Bit)'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 1
+    value: Transmitter (high bit)
+    notes: "Original: 'Sender (High-Bit)'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 2
+    value: Radio signal received
+    notes: "Original: 'Funksignal empfangen'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 3
+    value: Radio key signals received
+    notes: "Original: 'Funkschlüsselsignale empfangen'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 4
+    value: Remote control button 1 pressed
+    notes: "Original: 'Fernbedienung Taste 1 betätigt'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 5
+    value: Remote control button 2 pressed
+    notes: "Original: 'Fernbedienung Taste 2 betätigt'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 6
+    value: Remote control button 3 pressed
+    notes: "Original: 'Fernbedienung Taste 3 betätigt'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 7
+    value: Remote key initialisation possible
+    notes: "Original: 'Initialisierung Funkschlüssel möglich'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 8
+    value: Key transmitter 1 battery low
+    notes: "Original: 'Schlüssel Sender 1 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 9
+    value: Key transmitter 2 battery low
+    notes: "Original: 'Schlüssel Sender 2 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 10
+    value: Key transmitter 3 battery low
+    notes: "Original: 'Schlüssel Sender 3 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 11
+    value: Key transmitter 4 battery low
+    notes: "Original: 'Schlüssel Sender 4 Batterie schwach'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 12
+    value: FS IB command
+    notes: "Original: 'FS IB-Befehl'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 13
+    value: Button unlock tailgate
+    notes: "Original: 'Taste Entriegeln Heckklappe'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 14
+    value: Central locking unlock
+    notes: "Original: 'Zentralverriegelung Entriegeln'"
+  - kind: line
+    parent: s_steuern_funk
+    slot: 15
+    value: Central locking lock
+    notes: "Original: 'Zentralverriegelung Verriegeln'"

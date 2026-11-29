@@ -1,0 +1,2414 @@
+inpax_patch_version: 1
+original:
+  name: ABSASC5.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 2ddd3f037e9ed59e413c8d68928f7991a1e24ff4da419f9d5830ddaa1b95d7ad
+target_encoding: cp1252
+description: |-
+  English translation of ABSASC5.IPO, the INPA script for the Bosch DSC 5.7 brake control module (E46): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:15.731Z
+patches:
+  - index: 8
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 100
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 109
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 112
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 125
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 138
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 141
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 172
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 175
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 188
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 200
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_dsc3
+      Original: 'Status lesen'
+  - index: 234
+    type: string
+    value: Actuators
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sgl1_abs5
+      Original: 'Stellglieder'
+  - index: 306
+    type: string
+    value: Actuators
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sgl1_asc5
+      Original: 'Stellglieder'
+  - index: 378
+    type: string
+    value: Actuators
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sgl1_dsc3
+      Original: 'Stellglieder'
+  - index: 475
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 491
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 508
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 518
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 547
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 552
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 557
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 562
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 567
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 572
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 577
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 582
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 587
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 602
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 630
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 644
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 658
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 686
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 700
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 715
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 729
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 745
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 762
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 779
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 796
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 813
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 830
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 847
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 864
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 874
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 898
+    type: string
+    value: BB number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BB-Nummer'
+  - index: 915
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 927
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 932
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 937
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 942
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 952
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5
+      Original: 'Status lesen'
+  - index: 968
+    type: string
+    value: Wheel speeds
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 977
+    type: string
+    value: front left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'vorne links'
+  - index: 992
+    type: string
+    value: front right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'vorne rechts'
+  - index: 1007
+    type: string
+    value: rear left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'hinten links'
+  - index: 1022
+    type: string
+    value: rear right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'hinten rechts'
+  - index: 1035
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 1
+      Original: 'Bremslichtschalter'
+  - index: 1044
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abs5 line 1
+      Original: 'EIN  '
+  - index: 1045
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abs5 line 1
+      Original: 'AUS  '
+  - index: 1048
+    type: string
+    value: Pump motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 2
+      Original: 'Pumpenmotor'
+  - index: 1057
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abs5 line 2
+      Original: 'EIN  '
+  - index: 1058
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abs5 line 2
+      Original: 'AUS  '
+  - index: 1061
+    type: string
+    value: Valve relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 3
+      Original: 'Ventilrelais'
+  - index: 1070
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abs5 line 3
+      Original: 'EIN  '
+  - index: 1071
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abs5 line 3
+      Original: 'AUS  '
+  - index: 1072
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5
+      Original: 'Status lesen'
+  - index: 1088
+    type: string
+    value: Wheel speeds
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1097
+    type: string
+    value: front left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'vorne links'
+  - index: 1112
+    type: string
+    value: front right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'vorne rechts'
+  - index: 1127
+    type: string
+    value: rear left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'hinten links'
+  - index: 1142
+    type: string
+    value: rear right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'hinten rechts'
+  - index: 1159
+    type: string
+    value: Throttle actual value
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 1
+      Original: 'Drosselklappen Istwert'
+  - index: 1174
+    type: string
+    value: Engine speed
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 1
+      Original: 'Motordrehzahl'
+  - index: 1187
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 2
+      Original: 'Bremslichtschalter'
+  - index: 1196
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 2
+      Original: 'EIN  '
+  - index: 1197
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 2
+      Original: 'AUS  '
+  - index: 1200
+    type: string
+    value: Pump motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 3
+      Original: 'Pumpenmotor'
+  - index: 1209
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 3
+      Original: 'EIN  '
+  - index: 1210
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 3
+      Original: 'AUS  '
+  - index: 1213
+    type: string
+    value: Valve relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 4
+      Original: 'Ventilrelais'
+  - index: 1222
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 4
+      Original: 'EIN  '
+  - index: 1223
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 4
+      Original: 'AUS  '
+  - index: 1226
+    type: string
+    value: ASC off button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 5
+      Original: 'ASC Passivtaster'
+  - index: 1235
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 5
+      Original: 'EIN  '
+  - index: 1236
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 5
+      Original: 'AUS  '
+  - index: 1239
+    type: string
+    value: Handbrake switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 6
+      Original: 'Handbremsschalter'
+  - index: 1248
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 6
+      Original: 'EIN  '
+  - index: 1249
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 6
+      Original: 'AUS  '
+  - index: 1250
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d
+      Original: 'Status lesen'
+  - index: 1266
+    type: string
+    value: Wheel speeds
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1275
+    type: string
+    value: front left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'vorne links'
+  - index: 1290
+    type: string
+    value: front right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'vorne rechts'
+  - index: 1305
+    type: string
+    value: rear left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'hinten links'
+  - index: 1320
+    type: string
+    value: rear right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'hinten rechts'
+  - index: 1337
+    type: string
+    value: Engine speed
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 1
+      Original: 'Motordrehzahl'
+  - index: 1350
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 2
+      Original: 'Bremslichtschalter'
+  - index: 1359
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 2
+      Original: 'EIN  '
+  - index: 1360
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 2
+      Original: 'AUS  '
+  - index: 1363
+    type: string
+    value: Pump motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 3
+      Original: 'Pumpenmotor'
+  - index: 1372
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 3
+      Original: 'EIN  '
+  - index: 1373
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 3
+      Original: 'AUS  '
+  - index: 1376
+    type: string
+    value: Valve relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 4
+      Original: 'Ventilrelais'
+  - index: 1385
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 4
+      Original: 'EIN  '
+  - index: 1386
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 4
+      Original: 'AUS  '
+  - index: 1389
+    type: string
+    value: ASC off button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 5
+      Original: 'ASC Passivtaster'
+  - index: 1398
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 5
+      Original: 'EIN  '
+  - index: 1399
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 5
+      Original: 'AUS  '
+  - index: 1402
+    type: string
+    value: Handbrake switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 6
+      Original: 'Handbremsschalter'
+  - index: 1411
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 6
+      Original: 'EIN  '
+  - index: 1412
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 6
+      Original: 'AUS  '
+  - index: 1415
+    type: string
+    value: Injection quantity signal
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 7
+      Original: 'Einspritzmengensignal'
+  - index: 1424
+    type: string
+    value: ASC controlling
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 7
+      Original: 'ASC geregelt'
+  - index: 1439
+    type: string
+    value: not controlling
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 7
+      Original: 'ungeregelt'
+  - index: 1450
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5
+      Original: 'Status lesen'
+  - index: 1466
+    type: string
+    value: Wheel speeds
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1475
+    type: string
+    value: front left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'vorne links'
+  - index: 1490
+    type: string
+    value: front right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'vorne rechts'
+  - index: 1505
+    type: string
+    value: rear left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'hinten links'
+  - index: 1520
+    type: string
+    value: rear right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'hinten rechts'
+  - index: 1537
+    type: string
+    value: Throttle actual value
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 1
+      Original: 'Drosselklappen Istwert'
+  - index: 1552
+    type: string
+    value: Engine speed
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 1
+      Original: 'Motordrehzahl'
+  - index: 1565
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 2
+      Original: 'Bremslichtschalter'
+  - index: 1574
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 2
+      Original: 'EIN  '
+  - index: 1575
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 2
+      Original: 'AUS  '
+  - index: 1578
+    type: string
+    value: Pump motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 3
+      Original: 'Pumpenmotor'
+  - index: 1587
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 3
+      Original: 'EIN  '
+  - index: 1588
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 3
+      Original: 'AUS  '
+  - index: 1591
+    type: string
+    value: Valve relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 4
+      Original: 'Ventilrelais'
+  - index: 1600
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 4
+      Original: 'EIN  '
+  - index: 1601
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 4
+      Original: 'AUS  '
+  - index: 1604
+    type: string
+    value: Brake switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 5
+      Original: 'Bremsschalter'
+  - index: 1613
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 5
+      Original: 'EIN  '
+  - index: 1614
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 5
+      Original: 'AUS  '
+  - index: 1617
+    type: string
+    value: Handbrake switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 6
+      Original: 'Handbremsschalter'
+  - index: 1626
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 6
+      Original: 'EIN  '
+  - index: 1627
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 6
+      Original: 'AUS  '
+  - index: 1630
+    type: string
+    value: Clutch switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 7
+      Original: 'Kupplungsschalter'
+  - index: 1639
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 7
+      Original: 'EIN  '
+  - index: 1640
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 7
+      Original: 'AUS  '
+  - index: 1641
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5
+      Original: 'Status lesen'
+  - index: 1657
+    type: string
+    value: Wheel speeds
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1666
+    type: string
+    value: front left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'vorne links'
+  - index: 1681
+    type: string
+    value: front right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'vorne rechts'
+  - index: 1696
+    type: string
+    value: rear left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'hinten links'
+  - index: 1711
+    type: string
+    value: rear right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'hinten rechts'
+  - index: 1728
+    type: string
+    value: Steering angle
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 1
+      Original: 'Lenkwinkel'
+  - index: 1731
+    type: string
+    value: "[deg]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 1
+      Original: '[Grad]'
+  - index: 1743
+    type: string
+    value: Engine speed
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 1
+      Original: 'Motordrehzahl'
+  - index: 1756
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 2
+      Original: 'Bremslichtschalter'
+  - index: 1765
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 2
+      Original: 'EIN  '
+  - index: 1766
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 2
+      Original: 'AUS  '
+  - index: 1769
+    type: string
+    value: Pump motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 3
+      Original: 'Pumpenmotor'
+  - index: 1778
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 3
+      Original: 'EIN  '
+  - index: 1779
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 3
+      Original: 'AUS  '
+  - index: 1782
+    type: string
+    value: Valve relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 4
+      Original: 'Ventilrelais'
+  - index: 1791
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 4
+      Original: 'EIN  '
+  - index: 1792
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 4
+      Original: 'AUS  '
+  - index: 1795
+    type: string
+    value: ASC off button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 5
+      Original: 'ASC Passivtaster'
+  - index: 1804
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 5
+      Original: 'EIN  '
+  - index: 1805
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 5
+      Original: 'AUS  '
+  - index: 1808
+    type: string
+    value: Handbrake switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 6
+      Original: 'Handbremsschalter'
+  - index: 1817
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 6
+      Original: 'EIN  '
+  - index: 1818
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 6
+      Original: 'AUS  '
+  - index: 1821
+    type: string
+    value: Active rear axle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 7
+      Original: 'Aktive Hinterachse'
+  - index: 1830
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 7
+      Original: 'EIN  '
+  - index: 1831
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 7
+      Original: 'AUS  '
+  - index: 1832
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3
+      Original: 'Status lesen'
+  - index: 1844
+    type: string
+    value: < F1 >  Wheel speeds
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F1 >  Radgeschwindigkeiten'
+  - index: 1849
+    type: string
+    value: < F2 >  Analog inputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F2 >  Analogeingänge'
+  - index: 1854
+    type: string
+    value: < F3 >  Digital inputs, outputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F3 >  Digitale Ein-, Ausgänge'
+  - index: 1864
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1869
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1874
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F10>  Ende'
+  - index: 1879
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1889
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_geschw
+      Original: 'Status lesen'
+  - index: 1905
+    type: string
+    value: Wheel speeds
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_geschw line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1914
+    type: string
+    value: front left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'vorne links'
+  - index: 1929
+    type: string
+    value: front right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'vorne rechts'
+  - index: 1944
+    type: string
+    value: rear left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'hinten links'
+  - index: 1959
+    type: string
+    value: rear right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'hinten rechts'
+  - index: 1970
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_analog
+      Original: 'Status lesen'
+  - index: 1990
+    type: string
+    value: Steering angle
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: 'Lenkwinkel'
+  - index: 1993
+    type: string
+    value: "[deg]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: '[Grad]'
+  - index: 2005
+    type: string
+    value: Yaw rate
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: 'Drehrate'
+  - index: 2008
+    type: string
+    value: "[deg/s]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: '[Grad/sec]'
+  - index: 2022
+    type: string
+    value: Pressure
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 1
+      Original: 'Druck'
+  - index: 2037
+    type: string
+    value: Lateral acceleration
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 1
+      Original: 'Querbeschleunigung'
+  - index: 2054
+    type: string
+    value: Off button
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: 'Passivtaster'
+  - index: 2057
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: '[Volt]'
+  - index: 2069
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: 'Bremslichtschalter'
+  - index: 2072
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: '[Volt]'
+  - index: 2086
+    type: string
+    value: Terminal 15
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: 'Klemme 15'
+  - index: 2089
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: '[Volt]'
+  - index: 2101
+    type: string
+    value: Wheel speed sensor
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: 'Drehzahlfühler'
+  - index: 2104
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: '[Volt]'
+  - index: 2112
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital
+      Original: 'Status lesen'
+  - index: 2128
+    type: string
+    value: DSC off button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 0
+      Original: 'DSC-Passivtaster'
+  - index: 2137
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 0
+      Original: 'EIN  '
+  - index: 2138
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 0
+      Original: 'AUS  '
+  - index: 2141
+    type: string
+    value: HDC on button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 1
+      Original: 'HDC-Aktivtaster'
+  - index: 2150
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 1
+      Original: 'EIN  '
+  - index: 2151
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 1
+      Original: 'AUS  '
+  - index: 2154
+    type: string
+    value: Handbrake switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 2
+      Original: 'Handbremsschalter'
+  - index: 2163
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 2
+      Original: 'EIN  '
+  - index: 2164
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 2
+      Original: 'AUS  '
+  - index: 2167
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 3
+      Original: 'Bremslichtschalter'
+  - index: 2176
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 3
+      Original: 'EIN  '
+  - index: 2177
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 3
+      Original: 'AUS  '
+  - index: 2180
+    type: string
+    value: Inlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 4
+      Original: 'Einlaßventil vorne links'
+  - index: 2189
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 4
+      Original: 'EIN  '
+  - index: 2190
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 4
+      Original: 'AUS  '
+  - index: 2193
+    type: string
+    value: Outlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 5
+      Original: 'Auslaßventil vorne links'
+  - index: 2202
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 5
+      Original: 'EIN  '
+  - index: 2203
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 5
+      Original: 'AUS  '
+  - index: 2206
+    type: string
+    value: Inlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 6
+      Original: 'Einlaßventil hinten rechts'
+  - index: 2215
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 6
+      Original: 'EIN  '
+  - index: 2216
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 6
+      Original: 'AUS  '
+  - index: 2219
+    type: string
+    value: Outlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 7
+      Original: 'Auslaßventil hinten rechts'
+  - index: 2228
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 7
+      Original: 'EIN  '
+  - index: 2229
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 7
+      Original: 'AUS  '
+  - index: 2232
+    type: string
+    value: Inlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 8
+      Original: 'Einlaßventil vorne rechts'
+  - index: 2241
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 8
+      Original: 'EIN  '
+  - index: 2242
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 8
+      Original: 'AUS  '
+  - index: 2245
+    type: string
+    value: Outlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 9
+      Original: 'Auslaßventil vorne rechts'
+  - index: 2254
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 9
+      Original: 'EIN  '
+  - index: 2255
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 9
+      Original: 'AUS  '
+  - index: 2258
+    type: string
+    value: Inlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 10
+      Original: 'Einlaßventil hinten links'
+  - index: 2267
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 10
+      Original: 'EIN  '
+  - index: 2268
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 10
+      Original: 'AUS  '
+  - index: 2271
+    type: string
+    value: Outlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 11
+      Original: 'Auslaßventil hinten links'
+  - index: 2280
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 11
+      Original: 'EIN  '
+  - index: 2281
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 11
+      Original: 'AUS  '
+  - index: 2284
+    type: string
+    value: Switchover valve front axle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 12
+      Original: 'Umschaltventil Vorderachse'
+  - index: 2293
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 12
+      Original: 'EIN  '
+  - index: 2294
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 12
+      Original: 'AUS  '
+  - index: 2297
+    type: string
+    value: Switchover valve rear axle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 13
+      Original: 'Umschaltventil Hinterachse'
+  - index: 2306
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 13
+      Original: 'EIN  '
+  - index: 2307
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 13
+      Original: 'AUS  '
+  - index: 2310
+    type: string
+    value: Precharge valve front axle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 14
+      Original: 'Vorladeventil Vorderachse'
+  - index: 2319
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 14
+      Original: 'EIN  '
+  - index: 2320
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 14
+      Original: 'AUS  '
+  - index: 2323
+    type: string
+    value: Precharge valve rear axle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 15
+      Original: 'Vorladeventil Hinterachse'
+  - index: 2332
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 15
+      Original: 'EIN  '
+  - index: 2333
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 15
+      Original: 'AUS  '
+  - index: 2336
+    type: string
+    value: Pump motor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 16
+      Original: 'Pumpenmotor'
+  - index: 2345
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 16
+      Original: 'EIN  '
+  - index: 2346
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 16
+      Original: 'AUS  '
+  - index: 2349
+    type: string
+    value: Precharge pump
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 17
+      Original: 'Vorladepumpe'
+  - index: 2358
+    type: string
+    value: "ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 17
+      Original: 'EIN  '
+  - index: 2359
+    type: string
+    value: "OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 17
+      Original: 'AUS  '
+  - index: 2380
+    type: string
+    value: Engine speed
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_can line 0
+      Original: 'Motordrehzahl'
+  - index: 2391
+    type: string
+    value: Activate actuator
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Stellglied ansteuern'
+  - index: 2403
+    type: string
+    value: < F1 >  Actuators
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Stellglieder'
+  - index: 2408
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2413
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2423
+    type: string
+    value: Activate actuator
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5
+      Original: 'Stellglied ansteuern'
+  - index: 2435
+    type: string
+    value: < F1 >  Inlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F1 >  Einlaßventil vorne links'
+  - index: 2440
+    type: string
+    value: < F2 >  Inlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F2 >  Einlaßventil vorne rechts'
+  - index: 2445
+    type: string
+    value: < F3 >  Inlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F3 >  Einlaßventil hinten links'
+  - index: 2450
+    type: string
+    value: < F4 >  Inlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F4 >  Einlaßventil hinten rechts'
+  - index: 2455
+    type: string
+    value: < F5 >  Inlet valve rear (3-channel)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F5 >  Einlaßventil hinten (3-Kanal)'
+  - index: 2460
+    type: string
+    value: < F6 >  Pump
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F6 >  Pumpe'
+  - index: 2465
+    type: string
+    value: <Shift> + < F1 >  Outlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F1 >  Auslaßventil vorne links'
+  - index: 2470
+    type: string
+    value: <Shift> + < F2 >  Outlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F2 >  Auslaßventil vorne rechts'
+  - index: 2475
+    type: string
+    value: <Shift> + < F3 >  Outlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F3 >  Auslaßventil hinten links'
+  - index: 2480
+    type: string
+    value: <Shift> + < F4 >  Outlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F4 >  Auslaßventil hinten rechts'
+  - index: 2485
+    type: string
+    value: <Shift> + < F5 >  Outlet valve rear (3-channel)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F5 >  Auslaßventil hinten (3-Kanal)'
+  - index: 2490
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F10>  Zurück'
+  - index: 2500
+    type: string
+    value: Activate actuator
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5
+      Original: 'Stellglied ansteuern'
+  - index: 2512
+    type: string
+    value: < F1 >  Inlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F1 >  Einlaßventil vorne links'
+  - index: 2517
+    type: string
+    value: < F2 >  Inlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F2 >  Einlaßventil vorne rechts'
+  - index: 2522
+    type: string
+    value: < F3 >  Inlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F3 >  Einlaßventil hinten links'
+  - index: 2527
+    type: string
+    value: < F4 >  Inlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F4 >  Einlaßventil hinten rechts'
+  - index: 2532
+    type: string
+    value: < F5 >  Pump
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F5 >  Pumpe'
+  - index: 2537
+    type: string
+    value: < F6 >  ASC switchover valve
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F6 >  ASC Umschaltventil'
+  - index: 2542
+    type: string
+    value: <Shift> + < F1 >  Outlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F1 >  Auslaßventil vorne links'
+  - index: 2547
+    type: string
+    value: <Shift> + < F2 >  Outlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F2 >  Auslaßventil vorne rechts'
+  - index: 2552
+    type: string
+    value: <Shift> + < F3 >  Outlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F3 >  Auslaßventil hinten links'
+  - index: 2557
+    type: string
+    value: <Shift> + < F4 >  Outlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F4 >  Auslaßventil hinten rechts'
+  - index: 2562
+    type: string
+    value: <Shift> + < F6 >  ASC shut-off valve
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F6 >  ASC Absperrventil'
+  - index: 2567
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F10>  Zurück'
+  - index: 2577
+    type: string
+    value: Activate actuator
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3
+      Original: 'Stellglied ansteuern'
+  - index: 2589
+    type: string
+    value: < F1 >  Inlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F1 >  Einlaßventil vorne links'
+  - index: 2594
+    type: string
+    value: < F2 >  Inlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F2 >  Einlaßventil vorne rechts'
+  - index: 2599
+    type: string
+    value: < F3 >  Inlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F3 >  Einlaßventil hinten links'
+  - index: 2604
+    type: string
+    value: < F4 >  Inlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F4 >  Einlaßventil hinten rechts'
+  - index: 2609
+    type: string
+    value: < F5 >  Pump
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F5 >  Pumpe'
+  - index: 2614
+    type: string
+    value: < F6 >  ASC switchover valve 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F6 >  ASC Umschaltventil 1'
+  - index: 2619
+    type: string
+    value: < F7 >  ASC precharge valve 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F7 >  ASC Vorladeventil 1'
+  - index: 2624
+    type: string
+    value: <Shift> + < F1 >  Outlet valve front left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F1 >  Auslaßventil vorne links'
+  - index: 2629
+    type: string
+    value: <Shift> + < F2 >  Outlet valve front right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F2 >  Auslaßventil vorne rechts'
+  - index: 2634
+    type: string
+    value: <Shift> + < F3 >  Outlet valve rear left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F3 >  Auslaßventil hinten links'
+  - index: 2639
+    type: string
+    value: <Shift> + < F4 >  Outlet valve rear right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F4 >  Auslaßventil hinten rechts'
+  - index: 2644
+    type: string
+    value: <Shift> + < F5 >  Precharge pump 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F5 >  Vorladepumpe 1'
+  - index: 2649
+    type: string
+    value: <Shift> + < F6 >  ASC switchover valve 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F6 >  ASC Umschaltventil 2'
+  - index: 2654
+    type: string
+    value: <Shift> + < F7 >  ASC precharge valve 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F7 >  ASC Vorladeventil 2'
+  - index: 2659
+    type: string
+    value: <Shift> + < F8 >  Precharge pump 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F8 >  Vorladepumpe 2'
+  - index: 2664
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F10>  Zurück'
+  - index: 2684
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2686
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2695
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2696
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2697
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2698
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2700
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2740
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2741
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2742
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2743
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2744
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2745
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 1
+    value: Speed
+    notes: "Original: 'Gesch'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 1
+    value: IV FL
+    notes: "Original: 'EV VL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 11
+    value: OV FL
+    notes: "Original: 'AV VL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 2
+    value: IV FR
+    notes: "Original: 'EV VR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 12
+    value: OV FR
+    notes: "Original: 'AV VR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 3
+    value: IV RL
+    notes: "Original: 'EV HL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 13
+    value: OV RL
+    notes: "Original: 'AV HL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 4
+    value: IV RR
+    notes: "Original: 'EV HR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 14
+    value: OV RR
+    notes: "Original: 'AV HR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 5
+    value: IV R
+    notes: "Original: 'EV H'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 15
+    value: OV R
+    notes: "Original: 'AV H'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 6
+    value: Pump
+    notes: "Original: 'Pumpe'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 1
+    value: IV FL
+    notes: "Original: 'EV VL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 11
+    value: OV FL
+    notes: "Original: 'AV VL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 2
+    value: IV FR
+    notes: "Original: 'EV VR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 12
+    value: OV FR
+    notes: "Original: 'AV VR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 3
+    value: IV RL
+    notes: "Original: 'EV HL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 13
+    value: OV RL
+    notes: "Original: 'AV HL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 4
+    value: IV RR
+    notes: "Original: 'EV HR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 14
+    value: OV RR
+    notes: "Original: 'AV HR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 5
+    value: Pump
+    notes: "Original: 'Pumpe'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 1
+    value: IV FL
+    notes: "Original: 'EV VL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 11
+    value: OV FL
+    notes: "Original: 'AV VL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 2
+    value: IV FR
+    notes: "Original: 'EV VR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 12
+    value: OV FR
+    notes: "Original: 'AV VR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 3
+    value: IV RL
+    notes: "Original: 'EV HL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 13
+    value: OV RL
+    notes: "Original: 'AV HL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 4
+    value: IV RR
+    notes: "Original: 'EV HR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 14
+    value: OV RR
+    notes: "Original: 'AV HR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 5
+    value: Pump
+    notes: "Original: 'Pumpe'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 0
+    value: Wheel speeds
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 1
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 2
+    value: Pump motor
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 3
+    value: Valve relay
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 0
+    value: Wheel speeds
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 1
+    value: Throttle actual value engine speed
+    notes: "Original: 'Drosselklappen Istwert Motordrehzahl'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 2
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 3
+    value: Pump motor
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 4
+    value: Valve relay
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 5
+    value: ASC passive button
+    notes: "Original: 'ASC Passivtaster'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 6
+    value: Handbrake switch
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 0
+    value: Wheel speeds
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 1
+    value: Engine speed
+    notes: "Original: 'Motordrehzahl'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 2
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 3
+    value: Pump motor
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 4
+    value: Valve relay
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 5
+    value: ASC passive button
+    notes: "Original: 'ASC Passivtaster'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 6
+    value: Handbrake switch
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 7
+    value: Injection quantity signal
+    notes: "Original: 'Einspritzmengensignal'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 0
+    value: Wheel speeds
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 1
+    value: Throttle actual value, engine speed
+    notes: "Original: 'Drosselklappen Istwert, Motordrehzahl'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 2
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 3
+    value: Pump motor
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 4
+    value: Valve relay
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 5
+    value: Brake switch
+    notes: "Original: 'Bremsschalter'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 6
+    value: Handbrake switch
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 7
+    value: Clutch switch
+    notes: "Original: 'Kupplungsschalter'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 0
+    value: Wheel speeds
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 1
+    value: Steering angle, engine speed
+    notes: "Original: 'Lenkwinkel, Motordrehzahl'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 2
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 3
+    value: Pump motor
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 4
+    value: Valve relay
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 5
+    value: ASC passive button
+    notes: "Original: 'ASC Passivtaster'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 6
+    value: Handbrake switch
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 7
+    value: Active rear axle
+    notes: "Original: 'Aktive Hinterachse'"
+  - kind: line
+    parent: s_status_dsc3_geschw
+    slot: 0
+    value: Wheel speeds
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 0
+    value: Steering angle, yaw rate
+    notes: "Original: 'Lenkwinkel, Drehrate'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 1
+    value: Pressure, lateral acceleration
+    notes: "Original: 'Druck, Querbeschleunigung'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 2
+    value: Passive button, brake light switch
+    notes: "Original: 'Passivtaster, Bremslichtschalter'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 3
+    value: Terminal 15, speed sensor
+    notes: "Original: 'Klemme 15, Drehzahlfühler'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 0
+    value: DSC passive button
+    notes: "Original: 'DSC-Passivtaster'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 1
+    value: HDC activation button
+    notes: "Original: 'HDC-Aktivtaster'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 2
+    value: Handbrake switch
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 3
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 4
+    value: Inlet valve front left
+    notes: "Original: 'Einlaßventil vorne links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 5
+    value: Outlet valve front left
+    notes: "Original: 'Auslaßventil vorne links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 6
+    value: Inlet valve rear right
+    notes: "Original: 'Einlaßventil hinten rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 7
+    value: Outlet valve rear right
+    notes: "Original: 'Auslaßventil hinten rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 8
+    value: Inlet valve front right
+    notes: "Original: 'Einlaßventil vorne rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 9
+    value: Outlet valve front right
+    notes: "Original: 'Auslaßventil vorne rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 10
+    value: Inlet valve rear left
+    notes: "Original: 'Einlaßventil hinten links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 11
+    value: Outlet valve rear left
+    notes: "Original: 'Auslaßventil hinten links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 12
+    value: Changeover valve front axle
+    notes: "Original: 'Umschaltventil Vorderachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 13
+    value: Changeover valve rear axle
+    notes: "Original: 'Umschaltventil Hinterachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 14
+    value: Pre-charge valve front axle
+    notes: "Original: 'Vorladeventil Vorderachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 15
+    value: Pre-charge valve rear axle
+    notes: "Original: 'Vorladeventil Hinterachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 16
+    value: Pump motor
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 17
+    value: Pre-charge pump
+    notes: "Original: 'Vorladepumpe'"
+  - kind: line
+    parent: s_status_dsc3_can
+    slot: 0
+    value: Engine speed
+    notes: "Original: 'Motordrehzahl'"

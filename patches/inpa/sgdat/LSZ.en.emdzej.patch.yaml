@@ -1,0 +1,5399 @@
+inpax_patch_version: 1
+original:
+  name: LSZ.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 1939fd15976cd560a00548d373ed7eb75d2a005a96a588a846700a71070980ea
+target_encoding: cp1252
+description: |-
+  English translation of LSZ.IPO, the INPA script for the E46 light switch centre (LSZ): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:22.340Z
+patches:
+  - index: 8
+    type: string
+    value: Parking light switch
+    notes: |-
+      usage: ui — ftextout#0 — in function __inpa_startup__
+      Original: 'Schalter Standlicht'
+  - index: 23
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 54
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_main item 7
+      Original: 'Speicher lesen'
+  - index: 55
+    type: string
+    value: "Readable memory range 0000 to FFFF. "
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main item 7
+      Original: 'Lesbarer Speicherbereich 0000 bis FFFF. '
+  - index: 56
+    type: string
+    value: The range 0D61 to 0D98 is locked!
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main item 7
+      Original: 'Der Bereich von 0D61 bis 0D98 ist gesperrt!'
+  - index: 116
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 125
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 128
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 147
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 160
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 163
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 176
+    type: string
+    value: Read information memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 179
+    type: string
+    value: Reading the information memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Informationsspeicher wird gelesen! ... bitte warten'
+  - index: 198
+    type: string
+    value: Read information memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 222
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 225
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 238
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 250
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler_e83
+      Original: 'Fehlerspeicher'
+  - index: 259
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 262
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 281
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_e83 item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 294
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 297
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 310
+    type: string
+    value: Read information memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 313
+    type: string
+    value: Reading the information memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 3
+      Original: 'Der Informationsspeicher wird gelesen! ... bitte warten'
+  - index: 332
+    type: string
+    value: Read information memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_e83 item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 345
+    type: string
+    value: Clear info memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 4
+      Original: 'Infospeicher löschen'
+  - index: 348
+    type: string
+    value: The info memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 4
+      Original: 'Der Infospeicher wurde gelöscht!'
+  - index: 373
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 376
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 389
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_e83 item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 401
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 447
+    type: string
+    value: ECE version
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_status item 2
+      Original: 'ECE-Ausführung'
+  - index: 449
+    type: string
+    value: US version
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_status item 2
+      Original: 'US-Ausführung'
+  - index: 451
+    type: string
+    value: unknown vehicle country variant
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_status item 2
+      Original: 'unbekannte Fahrzeug-Laendervariante'
+  - index: 523
+    type: string
+    value: Read codings
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_code_main
+      Original: 'Codierungen lesen'
+  - index: 548
+    type: string
+    value: Value input block number
+    notes: |-
+      usage: ui — inputint#1 — in menu m_code_main item 3
+      Original: 'Werteeingabe Blocknummer'
+  - index: 549
+    type: string
+    value: Please enter a value between 0 and 16
+    notes: |-
+      usage: ui — inputint#2 — in menu m_code_main item 3
+      Original: 'Bitte einen Wert zwischen 0 und 16 eingeben'
+  - index: 571
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 578
+    type: string
+    value: Select
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 2
+      Original: 'Auswahl'
+  - index: 579
+    type: string
+    value: Please make a selection first!
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 2
+      Original: 'Bitte zunächst Auswahl treffen!'
+  - index: 592
+    type: string
+    value: Clear operating hours counter
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_auswahl_bsz
+      Original: 'Betriebsstundenzähler löschen'
+  - index: 606
+    type: string
+    value: Run self-test
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_test
+      Original: 'Selbsttest ausführen'
+  - index: 615
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 631
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 648
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 658
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 687
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 692
+    type: string
+    value: < F3 >  Coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierdaten'
+  - index: 697
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 702
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 707
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 712
+    type: string
+    value: < F7 >  Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 717
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 722
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 727
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 732
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 737
+    type: string
+    value: <Shift> + < F2 >  Device variant / manufacturer data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F2 >  Gerätevariante / Herstellerdaten'
+  - index: 742
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 757
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 785
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 799
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 819
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 847
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 861
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 876
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 890
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 906
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 923
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 940
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 957
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 974
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 991
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1008
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1025
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1035
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1059
+    type: string
+    value: Read coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main
+      Original: 'Codierdaten auslesen'
+  - index: 1066
+    type: string
+    value: < F1 >  Coding data block 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F1 >  Codierdatenblock 1'
+  - index: 1071
+    type: string
+    value: < F2 >  general coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F2 >  allgemeine Codierdaten'
+  - index: 1076
+    type: string
+    value: < F3 >  Hex dump of coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F3 >  Hexdump der Codierdaten'
+  - index: 1081
+    type: string
+    value: < F4 >  Chassis number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F4 >  Fahrgestellnummer'
+  - index: 1086
+    type: string
+    value: < F5 >  SIA data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F5 >  SIA-Daten'
+  - index: 1091
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1096
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1101
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F10>  Zurück'
+  - index: 1106
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1120
+    type: string
+    value: "Hex dump of coding data:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_hex
+      Original: 'Hexdump der Codierdaten:'
+  - index: 1131
+    type: string
+    value: "block read: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_hex
+      Original: 'ausgelesener Block: '
+  - index: 1136
+    type: string
+    value: "requested block: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_hex
+      Original: 'angeforderter Block: '
+  - index: 1149
+    type: string
+    value: "Read chassis number: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_fg
+      Original: 'Fahrgestellnummer lesen: '
+  - index: 1158
+    type: string
+    value: "chassis number read:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_fg
+      Original: 'ausgelesene Fahrgestellnummer:'
+  - index: 1172
+    type: string
+    value: "Read SIA data: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'SIA-Daten lesen: '
+  - index: 1181
+    type: string
+    value: "chassis number read:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'ausgelesene Fahrgestellnummer:'
+  - index: 1193
+    type: string
+    value: "distance read [100 km]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'ausgelesene Wegstrecke [100 km]:'
+  - index: 1205
+    type: string
+    value: "SI litre counter read:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'ausgelesener SI-Literzaehler:'
+  - index: 1217
+    type: string
+    value: "last oil service at [100 km]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'letzter Ölservice bei [100 km]:'
+  - index: 1229
+    type: string
+    value: "SI time inspection counter [SI days]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'SI-Zeitinspektionszähler [SI-Tage]:'
+  - index: 1243
+    type: string
+    value: "last service was: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'letzter Service war: '
+  - index: 1249
+    type: string
+    value: Oil service
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'Ölservice'
+  - index: 1254
+    type: string
+    value: Inspection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'Inspektion'
+  - index: 1261
+    type: string
+    value: "Read function coding: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Funktionscodierung lesen: '
+  - index: 1272
+    type: string
+    value: "Fault messages: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fehlermeldungen: '
+  - index: 1279
+    type: string
+    value: "Parking light front: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Standlicht vorn: '
+  - index: 1286
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1287
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1290
+    type: string
+    value: "Parking light rear: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Standlicht hinten: '
+  - index: 1297
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1298
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1301
+    type: string
+    value: "Low beam: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Abblendlicht: '
+  - index: 1308
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1309
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1312
+    type: string
+    value: "High beam: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fernlicht: '
+  - index: 1319
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1320
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1323
+    type: string
+    value: "Rear fog light left: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Nebelschlußleuchte links: '
+  - index: 1330
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1331
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1334
+    type: string
+    value: "Rear fog light right: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Nebelschlußleuchte rechts: '
+  - index: 1341
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1342
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1345
+    type: string
+    value: "all brake lights: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'alle Bremslichter: '
+  - index: 1352
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1353
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1356
+    type: string
+    value: "Centre brake light: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Bremslicht mitte: '
+  - index: 1363
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1364
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1367
+    type: string
+    value: "Licence plate light: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Kennzeichenlicht: '
+  - index: 1374
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1375
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1378
+    type: string
+    value: "Brake light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Bremslichtschalter: '
+  - index: 1385
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1386
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1389
+    type: string
+    value: "Trailer: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Anhänger: '
+  - index: 1396
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1397
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1398
+    type: string
+    value: "Driving light check switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Schalter Fahrlichtkontrolle: '
+  - index: 1405
+    type: string
+    value: "Cold monitoring for:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Kaltüberwachung für:'
+  - index: 1412
+    type: string
+    value: "Low beam circuit: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Abblendlichtkreis: '
+  - index: 1419
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1420
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1423
+    type: string
+    value: "High beam circuit: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Fernlichtkreis: '
+  - index: 1430
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1431
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1434
+    type: string
+    value: "Brake light left / right: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Bremslicht links / rechts: '
+  - index: 1441
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1442
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1445
+    type: string
+    value: "Rear fog light: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Nebelschlußlicht: '
+  - index: 1452
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1453
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1456
+    type: string
+    value: "Turn signal front: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Blinker vorn: '
+  - index: 1463
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1464
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1467
+    type: string
+    value: "Turn signal rear: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Blinker hinten: '
+  - index: 1474
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1475
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1478
+    type: string
+    value: "Parking light front: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Standlicht vorn: '
+  - index: 1485
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1486
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1489
+    type: string
+    value: "Parking light rear: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Standlicht hinten: '
+  - index: 1496
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1497
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1500
+    type: string
+    value: "Licence plate light: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Kennzeichenlicht: '
+  - index: 1507
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1508
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1509
+    type: string
+    value: "Cold monitoring period [sec]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Periodendauer der Kaltüberwachung [sec]:'
+  - index: 1523
+    type: string
+    value: Brake light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Bremslichtschalter'
+  - index: 1528
+    type: string
+    value: "Brake light switch fault is reported:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Bremslichtschalterfehler wird gemeldet:'
+  - index: 1537
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 2
+      Original: 'ein '
+  - index: 1538
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 2
+      Original: 'aus '
+  - index: 1539
+    type: string
+    value: "2nd brake light switch is polled:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: '2. Bremslichtschalter wird abgefragt:'
+  - index: 1548
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 2
+      Original: 'ein '
+  - index: 1549
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 2
+      Original: 'aus '
+  - index: 1550
+    type: string
+    value: "Acceleration threshold for BLS monitoring [m/(sec*sec)]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Beschleunigungsschwellwert für BLS-Überwachung [m/(sec*sec)]:'
+  - index: 1562
+    type: string
+    value: "Delay until brake light switch fault message [sec]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Wartezeit bis Bremslichtschalterfehlermeldung [sec]:'
+  - index: 1576
+    type: string
+    value: Limits
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Grenzwerte'
+  - index: 1583
+    type: string
+    value: "Cut-off threshold for side and parking light [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Abschaltschwellwert für Stand- und Parklicht [Volt]: '
+  - index: 1596
+    type: string
+    value: "Cold monitoring period [s]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Periodendauer der Kaltüberwachung [s]: '
+  - index: 1608
+    type: string
+    value: "Debounce count for fault detection [count]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Entprellzahl für Fehlererkennung [Anzahl]: '
+  - index: 1619
+    type: string
+    value: Codings for terminal 58g
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Codierungen zu Klemme 58g'
+  - index: 1626
+    type: string
+    value: "Duty cycle increase term. 58g at minimum dimmer and Ubatt 14 V [%]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Tastverhältniszuwachs Kl58g bei Dimmerstellung minimal und Ubatt 14 Volt [%]: '
+  - index: 1638
+    type: string
+    value: "Duty cycle increase at terminal 58g at maximum dimmer and Ubatt 14 V [%]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Tastverhältniszuwachs an Klemme 58g bei Dimmerstellung maximal und Ubatt 14 Volt [%]: '
+  - index: 1650
+    type: string
+    value: "Dimmer change threshold for I-/K-Bus message [deg]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Schwellwert der Dimmeränderung für I-/K-Bus-Meldung [Grad]: '
+  - index: 1662
+    type: string
+    value: Special functions
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 5
+      Original: 'Sonderfunktionen'
+  - index: 1667
+    type: string
+    value: "dimmed turn signals for faulty parking light:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 5
+      Original: 'gedimmte Blinker für defektes Standlicht:'
+  - index: 1676
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 5
+      Original: 'ein '
+  - index: 1677
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 5
+      Original: 'aus '
+  - index: 1678
+    type: string
+    value: "Clear operating hours counter on replacing faulty lamp:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 5
+      Original: 'Löschung Betriebsstundenzähler bei Ersatz der defekten Lampe:'
+  - index: 1687
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 5
+      Original: 'ein '
+  - index: 1688
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 5
+      Original: 'aus '
+  - index: 1691
+    type: string
+    value: Switching times
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Schaltzeiten'
+  - index: 1696
+    type: string
+    value: "Duration of 'follow-me-home' function [s]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Dauer der ´follow-me-home´-Schaltung [s]:'
+  - index: 1708
+    type: string
+    value: "On time dimmed front turn signals [%]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Einschaltzeit gedimmte Blinker vorn [%]:'
+  - index: 1720
+    type: string
+    value: "On time dimmed brake light [%]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Einschaltzeit gedimmtes Bremslicht [%]:'
+  - index: 1732
+    type: string
+    value: "Dimming period turn signal / brake light [ms]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Periodendauer Dimmung Blinker / Bremslicht [ms]:'
+  - index: 1744
+    type: string
+    value: "On time dimmed low beam [%]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Einschaltzeit gedimmtes Abblendlicht [%]:'
+  - index: 1756
+    type: string
+    value: "Dimming period low beam [ms]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Periodendauer Dimmung Abblendlicht [ms]:'
+  - index: 1768
+    type: string
+    value: "minimum blanking time for parking light [ms]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'minimale Austastzeit für Standlicht [ms]:'
+  - index: 1782
+    type: string
+    value: Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Sonstiges'
+  - index: 1789
+    type: string
+    value: "Double flash pulse (hazard flashing): "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Doppelblinkimpuls (Warnblinken): '
+  - index: 1796
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 7
+      Original: 'ein '
+  - index: 1797
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 7
+      Original: 'aus '
+  - index: 1800
+    type: string
+    value: "Trailer module poll time in stop mode [ms]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Abfragezeit des Anhängermoduls im Stop-Modus [ms]: '
+  - index: 1810
+    type: string
+    value: "K-Bus status telegram cycle time as E38/E39:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Zykluszeit K-Bus-Statustelegramm wie E38/E39:'
+  - index: 1819
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 7
+      Original: 'ein '
+  - index: 1820
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 7
+      Original: 'aus '
+  - index: 1821
+    type: string
+    value: "Read country coding and coding index: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Ländercodierung und Codierindex lesen: '
+  - index: 1833
+    type: string
+    value: "Country variant: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Ländervariante: '
+  - index: 1845
+    type: string
+    value: "Coding index: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Codierindex: '
+  - index: 1857
+    type: string
+    value: "Coding variant: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Codiervariante: '
+  - index: 1868
+    type: string
+    value: Reserved for coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_todo
+      Original: 'Vorhaltung fuer Codierung'
+  - index: 1873
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben
+      Original: 'Speicher lesen'
+  - index: 1890
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Startadresse'
+  - index: 1904
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Daten'
+  - index: 1924
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1936
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1941
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1946
+    type: string
+    value: < F3 >  Read info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Infospeicher lesen'
+  - index: 1951
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1956
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1966
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83
+      Original: 'Fehlerspeicher'
+  - index: 1978
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1983
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1988
+    type: string
+    value: < F3 >  Read info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F3 >  Infospeicher lesen'
+  - index: 1993
+    type: string
+    value: < F4 >  Clear info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F4 >  Infospeicher löschen'
+  - index: 1998
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 2003
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F10>  Zurück'
+  - index: 2013
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 2025
+    type: string
+    value: < F1 >  Read inputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Eingänge lesen'
+  - index: 2030
+    type: string
+    value: < F2 >  Read outputs and LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Ausgänge und LWR lesen'
+  - index: 2035
+    type: string
+    value: < F3 >  Trailer lighting fault messages
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Defektmeldungen Anhänger-Beleuchtung'
+  - index: 2040
+    type: string
+    value: < F4 >  Self-test result
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Ergebnis Selbsttest'
+  - index: 2045
+    type: string
+    value: < F5 >  Read operating hours counter
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Betriebsstundenzähler lesen'
+  - index: 2050
+    type: string
+    value: <Shift> + < F5 >  Clear operating hours counter
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F5 >  Betriebsstundenzähler löschen'
+  - index: 2055
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2060
+    type: string
+    value: <Shift> + < F8>  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8>  Gesamt'
+  - index: 2065
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2070
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Zurück'
+  - index: 2080
+    type: string
+    value: Read input status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in
+      Original: 'Status Eingänge lesen'
+  - index: 2100
+    type: string
+    value: Turn signal / dip switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 2105
+    type: string
+    value: "Turn signal switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Blinkerschalter: '
+  - index: 2110
+    type: string
+    value: Short circuit => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Kurzschluß => -'
+  - index: 2115
+    type: string
+    value: left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'links'
+  - index: 2120
+    type: string
+    value: right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'rechts'
+  - index: 2125
+    type: string
+    value: Rest position
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Ruhelage'
+  - index: 2134
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2135
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2140
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2141
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2146
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2147
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2152
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2153
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2154
+    type: string
+    value: Voltage at switch [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Spannung am Schalter [Volt]'
+  - index: 2168
+    type: string
+    value: "Dip switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Abblendschalter: '
+  - index: 2173
+    type: string
+    value: Short circuit => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Kurzschluß => -'
+  - index: 2178
+    type: string
+    value: High beam
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Fernlicht'
+  - index: 2183
+    type: string
+    value: Headlight flasher
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Lichthupe'
+  - index: 2188
+    type: string
+    value: Rest position
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Ruhelage'
+  - index: 2197
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2198
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2203
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2204
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2209
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2210
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2215
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2216
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2217
+    type: string
+    value: "Voltage at switch [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Spannung am Schalter [Volt]:'
+  - index: 2238
+    type: string
+    value: Light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Lichtschalter'
+  - index: 2243
+    type: string
+    value: "Parking light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Schalter Standlicht: '
+  - index: 2252
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2253
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2254
+    type: string
+    value: "Low beam switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 2263
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2264
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2267
+    type: string
+    value: "Fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 2274
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2275
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2278
+    type: string
+    value: "Rear fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 2285
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2286
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2294
+    type: string
+    value: other switches
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 2
+      Original: 'sonstige Schalter'
+  - index: 2299
+    type: string
+    value: "Brake light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 2
+      Original: 'Schalter Bremslicht: '
+  - index: 2308
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 2
+      Original: 'ein '
+  - index: 2309
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 2
+      Original: 'aus '
+  - index: 2312
+    type: string
+    value: "Hazard light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 2
+      Original: 'Schalter Warnblinklicht: '
+  - index: 2319
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 2
+      Original: 'ein '
+  - index: 2320
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 2
+      Original: 'aus '
+  - index: 2323
+    type: string
+    value: Terminal states and voltages
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Klemmenstati und Spannungen'
+  - index: 2330
+    type: string
+    value: "Terminal R: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Klemme R: '
+  - index: 2337
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 3
+      Original: 'ein '
+  - index: 2338
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 3
+      Original: 'aus '
+  - index: 2341
+    type: string
+    value: "Terminal 15: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Klemme 15: '
+  - index: 2348
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 3
+      Original: 'ein '
+  - index: 2349
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 3
+      Original: 'aus '
+  - index: 2352
+    type: string
+    value: "Battery voltage [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Batteriespannung [Volt]: '
+  - index: 2373
+    type: string
+    value: "Dimmer input voltage [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Eingangsspannung Dimmer [Volt]: '
+  - index: 2385
+    type: string
+    value: "Photocell input voltage: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Eingangsspannung Fotozelle: '
+  - index: 2409
+    type: string
+    value: "Light switch illumination dimming: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Dimmung Lichtschalterbeleuchtung: '
+  - index: 2421
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 4
+      Original: 'ein '
+  - index: 2422
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 4
+      Original: 'aus '
+  - index: 2423
+    type: string
+    value: "Terminal 58g dimming: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Dimmung Klemme 58g: '
+  - index: 2432
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 4
+      Original: 'ein '
+  - index: 2433
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 4
+      Original: 'aus '
+  - index: 2436
+    type: string
+    value: Crash and DWA alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'Crash- und DWA-Alarm'
+  - index: 2441
+    type: string
+    value: Crash hazard flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'Crash-Warnblinken'
+  - index: 2450
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2451
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2452
+    type: string
+    value: DWA hazard flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA-Warnblinken'
+  - index: 2461
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2462
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2463
+    type: string
+    value: DWA low beam flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA-Abblendlicht-Warnblinken'
+  - index: 2472
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2473
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2474
+    type: string
+    value: DWA high beam flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA-Fernlicht-Warnblinken'
+  - index: 2483
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2484
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2485
+    type: string
+    value: Crash sensor active
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'Crash-Sensor aktiv'
+  - index: 2494
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2495
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2496
+    type: string
+    value: DWA has triggered
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA hat ausgelöst'
+  - index: 2505
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2506
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2507
+    type: string
+    value: Read input status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC
+      Original: 'Status Eingänge lesen'
+  - index: 2527
+    type: string
+    value: Turn signal / dip switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 2532
+    type: string
+    value: "Turn signal switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Blinkerschalter: '
+  - index: 2537
+    type: string
+    value: Short circuit => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Kurzschluß => -'
+  - index: 2542
+    type: string
+    value: left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'links'
+  - index: 2547
+    type: string
+    value: right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'rechts'
+  - index: 2552
+    type: string
+    value: Rest position
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Ruhelage'
+  - index: 2561
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2562
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2567
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2568
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2573
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2574
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2579
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2580
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2581
+    type: string
+    value: Voltage at switch [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Spannung am Schalter [Volt]'
+  - index: 2595
+    type: string
+    value: "Dip switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Abblendschalter: '
+  - index: 2600
+    type: string
+    value: Short circuit => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Kurzschluß => -'
+  - index: 2605
+    type: string
+    value: High beam
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Fernlicht'
+  - index: 2610
+    type: string
+    value: Headlight flasher
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Lichthupe'
+  - index: 2615
+    type: string
+    value: Rest position
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Ruhelage'
+  - index: 2624
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2625
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2630
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2631
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2636
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2637
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2642
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2643
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2644
+    type: string
+    value: "Voltage at switch [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Spannung am Schalter [Volt]:'
+  - index: 2667
+    type: string
+    value: Light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Lichtschalter'
+  - index: 2672
+    type: string
+    value: "Parking light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Standlicht: '
+  - index: 2683
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2684
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2687
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2688
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2689
+    type: string
+    value: "Low beam switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 2698
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2699
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2700
+    type: string
+    value: "FLC switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter FLC: '
+  - index: 2709
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2710
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2714
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2715
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2718
+    type: string
+    value: "Fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 2725
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2726
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2729
+    type: string
+    value: "Rear fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 2736
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2737
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2738
+    type: string
+    value: other switches
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'sonstige Schalter'
+  - index: 2743
+    type: string
+    value: "Brake light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Bremslicht: '
+  - index: 2752
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2753
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2756
+    type: string
+    value: "Hazard light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Warnblinklicht: '
+  - index: 2763
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2764
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2772
+    type: string
+    value: Terminal states and voltages
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Klemmenstati und Spannungen'
+  - index: 2779
+    type: string
+    value: "Terminal R: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Klemme R: '
+  - index: 2786
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 2
+      Original: 'ein '
+  - index: 2787
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 2
+      Original: 'aus '
+  - index: 2790
+    type: string
+    value: "Terminal 15: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Klemme 15: '
+  - index: 2797
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 2
+      Original: 'ein '
+  - index: 2798
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 2
+      Original: 'aus '
+  - index: 2801
+    type: string
+    value: "Battery voltage [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Batteriespannung [Volt]: '
+  - index: 2822
+    type: string
+    value: "Dimmer input voltage [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Eingangsspannung Dimmer [Volt]: '
+  - index: 2834
+    type: string
+    value: "Photocell input voltage: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Eingangsspannung Fotozelle: '
+  - index: 2848
+    type: string
+    value: "Light switch illumination dimming: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Dimmung Lichtschalterbeleuchtung: '
+  - index: 2857
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 3
+      Original: 'ein '
+  - index: 2858
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 3
+      Original: 'aus '
+  - index: 2859
+    type: string
+    value: "Terminal 58g dimming: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Dimmung Klemme 58g: '
+  - index: 2868
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 3
+      Original: 'ein '
+  - index: 2869
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 3
+      Original: 'aus '
+  - index: 2877
+    type: string
+    value: Crash and DWA alarm
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'Crash- und DWA-Alarm'
+  - index: 2882
+    type: string
+    value: Crash hazard flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'Crash-Warnblinken'
+  - index: 2891
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2892
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2893
+    type: string
+    value: DWA hazard flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA-Warnblinken'
+  - index: 2902
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2903
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2904
+    type: string
+    value: DWA low beam flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA-Abblendlicht-Warnblinken'
+  - index: 2913
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2914
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2915
+    type: string
+    value: DWA high beam flashing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA-Fernlicht-Warnblinken'
+  - index: 2924
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2925
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2926
+    type: string
+    value: Crash sensor active
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'Crash-Sensor aktiv'
+  - index: 2935
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2936
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2937
+    type: string
+    value: DWA has triggered
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA hat ausgelöst'
+  - index: 2946
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2947
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2948
+    type: string
+    value: Read output/LWR status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 2953
+    type: string
+    value: E46/2,3,C and E46/4 before PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01
+      Original: 'E46/2,3,C und E46/4 vor PU 09.01'
+  - index: 2973
+    type: string
+    value: Outputs front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 2978
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 2983
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 2988
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3151
+    type: string
+    value: Outputs side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 3188
+    type: string
+    value: Centre top
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'Mitte oben'
+  - index: 3197
+    type: string
+    value: Outputs rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 3202
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 3207
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3212
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 3351
+    type: string
+    value: Centre bottom
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'Mitte unten'
+  - index: 3363
+    type: string
+    value: "Load sensors manual LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 3368
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 3384
+    type: string
+    value: "Headlight range control output: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 3391
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E464vPU01 line 2
+      Original: 'ein '
+  - index: 3392
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E464vPU01 line 2
+      Original: 'aus '
+  - index: 3395
+    type: string
+    value: "Load sensors automatic LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 3400
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 3414
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 3429
+    type: string
+    value: "Headlight range control coded incorrectly                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 3434
+    type: string
+    value: The headlight range control is coded incorrectly !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 3440
+    type: string
+    value: Load sensors LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 3445
+    type: string
+    value: Load sensors NOT fitted !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 3450
+    type: string
+    value: Read output/LWR status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unkodiert
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 3455
+    type: string
+    value: ECU not coded / as delivered
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unkodiert
+      Original: 'Steuergerät unkodiert / Auslieferzustand'
+  - index: 3460
+    type: string
+    value: no status display possible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unkodiert
+      Original: 'keine Statusanzeige möglich'
+  - index: 3469
+    type: string
+    value: Read output/LWR status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 3474
+    type: string
+    value: E46/4 after PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01
+      Original: 'E46/4 nach PU 09.01'
+  - index: 3494
+    type: string
+    value: Outputs front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 3499
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 3504
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 3509
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3672
+    type: string
+    value: Outputs side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 3705
+    type: string
+    value: Outputs rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 3710
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 3715
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3720
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 3729
+    type: string
+    value: Centre top
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'Mitte oben'
+  - index: 3898
+    type: string
+    value: Centre bottom
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'Mitte unten'
+  - index: 3910
+    type: string
+    value: "Load sensors manual LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 3915
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 3931
+    type: string
+    value: "Headlight range control output: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 3938
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E464nPU01 line 2
+      Original: 'ein '
+  - index: 3939
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E464nPU01 line 2
+      Original: 'aus '
+  - index: 3942
+    type: string
+    value: "Load sensors automatic LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 3947
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 3961
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 3976
+    type: string
+    value: "Headlight range control coded incorrectly                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 3981
+    type: string
+    value: The headlight range control is coded incorrectly !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 3987
+    type: string
+    value: Load sensors LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 3992
+    type: string
+    value: Load sensors NOT fitted !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 3997
+    type: string
+    value: Read output/LWR status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 4002
+    type: string
+    value: E46/5 before PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01
+      Original: 'E46/5 vor PU 09.01'
+  - index: 4022
+    type: string
+    value: Outputs front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 4027
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 4032
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 4037
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4236
+    type: string
+    value: Outputs side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 4269
+    type: string
+    value: Outputs rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 4274
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 4279
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4284
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 4293
+    type: string
+    value: Centre top
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'Mitte oben'
+  - index: 4408
+    type: string
+    value: Centre bottom
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'Mitte unten'
+  - index: 4425
+    type: string
+    value: "Load sensors manual LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 4430
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 4446
+    type: string
+    value: "Headlight range control output: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 4453
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E465vPU01 line 2
+      Original: 'ein '
+  - index: 4454
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E465vPU01 line 2
+      Original: 'aus '
+  - index: 4457
+    type: string
+    value: "Load sensors automatic LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 4462
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 4476
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 4491
+    type: string
+    value: "Headlight range control coded incorrectly                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 4496
+    type: string
+    value: The headlight range control is coded incorrectly !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 4502
+    type: string
+    value: Load sensors LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 4507
+    type: string
+    value: Load sensors NOT fitted !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 4512
+    type: string
+    value: Read output/LWR status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 4517
+    type: string
+    value: E46/5 after PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01
+      Original: 'E46/5 nach PU 09.01'
+  - index: 4537
+    type: string
+    value: Outputs front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 4542
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 4547
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 4552
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4746
+    type: string
+    value: Outputs side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 4779
+    type: string
+    value: Outputs rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 4784
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 4789
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4794
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 4803
+    type: string
+    value: Centre top
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'Mitte oben'
+  - index: 4920
+    type: string
+    value: Centre bottom
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'Mitte unten'
+  - index: 4937
+    type: string
+    value: "Load sensors manual LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 4942
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 4958
+    type: string
+    value: "Headlight range control output: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 4965
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E465nPU01 line 2
+      Original: 'ein '
+  - index: 4966
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E465nPU01 line 2
+      Original: 'aus '
+  - index: 4969
+    type: string
+    value: "Load sensors automatic LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 4974
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 4988
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 5003
+    type: string
+    value: "Headlight range control coded incorrectly                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 5008
+    type: string
+    value: The headlight range control is coded incorrectly !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 5014
+    type: string
+    value: Load sensors LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 5019
+    type: string
+    value: Load sensors NOT fitted !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 5024
+    type: string
+    value: Read output/LWR status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 5049
+    type: string
+    value: Outputs front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'Ausgänge vorne'
+  - index: 5054
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 5059
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 5064
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 5356
+    type: string
+    value: Outputs side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 5389
+    type: string
+    value: Outputs rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'Ausgänge hinten'
+  - index: 5394
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 5399
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 5404
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 5413
+    type: string
+    value: Centre top
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'Mitte oben'
+  - index: 5530
+    type: string
+    value: Centre bottom
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'Mitte unten'
+  - index: 5547
+    type: string
+    value: "Load sensors manual LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 5552
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 5568
+    type: string
+    value: "Headlight range control output: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 5575
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E85 line 2
+      Original: 'ein '
+  - index: 5576
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E85 line 2
+      Original: 'aus '
+  - index: 5579
+    type: string
+    value: "Load sensors automatic LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 5584
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 5598
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 5613
+    type: string
+    value: "Headlight range control coded incorrectly                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 5618
+    type: string
+    value: The headlight range control is coded incorrectly !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 5624
+    type: string
+    value: Load sensors LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 5629
+    type: string
+    value: Load sensors NOT fitted !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 5634
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83
+      Original: 'Status lesen'
+  - index: 5663
+    type: string
+    value: Outputs front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'Ausgänge vorne'
+  - index: 5668
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 5673
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 5678
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 5944
+    type: string
+    value: Outputs side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 5981
+    type: string
+    value: "BI-XENON FLAP : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'BIXENONKLAPPE : '
+  - index: 5992
+    type: string
+    value: Outputs rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'Ausgänge hinten'
+  - index: 5997
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 6002
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 6007
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 6023
+    type: string
+    value: Centre top
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'Mitte oben'
+  - index: 6243
+    type: string
+    value: Centre bottom
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'Mitte unten'
+  - index: 6266
+    type: string
+    value: US variant without headlight range control
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'US Variante ohne Leuchtweitenregelung'
+  - index: 6275
+    type: string
+    value: ECE variant with manual headlight range control
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'ECE Variante mit manueller Leuchtweitenregelung'
+  - index: 6280
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 6298
+    type: string
+    value: ECE variant with automatic headlight range control
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'ECE Variante mit automatischer Leuchtweitenregelung'
+  - index: 6303
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 6317
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 6331
+    type: string
+    value: Headlight range control coded incorrectly
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Leuchtweitenregelung falsch codiert'
+  - index: 6337
+    type: string
+    value: "Load sensors manual LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 6342
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 6358
+    type: string
+    value: "Headlight range control output: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 6365
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E83 line 2
+      Original: 'ein '
+  - index: 6366
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E83 line 2
+      Original: 'aus '
+  - index: 6369
+    type: string
+    value: "Load sensors automatic LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 6374
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 6388
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 6403
+    type: string
+    value: "Headlight range control coded incorrectly                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 6408
+    type: string
+    value: The headlight range control is coded incorrectly !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 6414
+    type: string
+    value: Load sensors LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 6419
+    type: string
+    value: Load sensors NOT fitted !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 6424
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06
+      Original: 'Status lesen'
+  - index: 6429
+    type: string
+    value: E85 after PU 01.06
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06
+      Original: 'E85 nach PU 01.06'
+  - index: 6449
+    type: string
+    value: Outputs front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'Ausgänge vorne'
+  - index: 6454
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 6459
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 6464
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 7075
+    type: string
+    value: Outputs side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 7108
+    type: string
+    value: Outputs rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'Ausgänge hinten'
+  - index: 7113
+    type: string
+    value: (LK = light chamber)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 7118
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 7123
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 7132
+    type: string
+    value: Centre top
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'Mitte oben'
+  - index: 7303
+    type: string
+    value: Centre bottom
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'Mitte unten'
+  - index: 7320
+    type: string
+    value: "Load sensors manual LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 7325
+    type: string
+    value: "LWR pot input voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 7341
+    type: string
+    value: "Headlight range control output: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 7348
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E85nPU06 line 2
+      Original: 'ein '
+  - index: 7349
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E85nPU06 line 2
+      Original: 'aus '
+  - index: 7352
+    type: string
+    value: "Load sensors automatic LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 7357
+    type: string
+    value: "Front load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 7371
+    type: string
+    value: "Rear load sensor voltage [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 7386
+    type: string
+    value: "Headlight range control coded incorrectly                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 7391
+    type: string
+    value: The headlight range control is coded incorrectly !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 7397
+    type: string
+    value: Load sensors LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 7402
+    type: string
+    value: Load sensors NOT fitted !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 7407
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unbek_var
+      Original: 'Status lesen'
+  - index: 7412
+    type: string
+    value: unknown LSZ variant
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unbek_var
+      Original: 'unbekannte LSZ-Variante'
+  - index: 7421
+    type: string
+    value: unknown LSZ variant
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unbek_var
+      Original: 'unbekannte LSZ-Variante'
+  - index: 7436
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger
+      Original: 'Status lesen'
+  - index: 7462
+    type: string
+    value: faulty outputs trailer module
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'defekte Ausgänge Anhänger-Modul'
+  - index: 7549
+    type: string
+    value: "Trailer module parity bit: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'Paritätsbit Anhängermodul: '
+  - index: 7556
+    type: string
+    value: "ONE  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_haenger line 0
+      Original: 'EINS  '
+  - index: 7557
+    type: string
+    value: "ZERO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_haenger line 0
+      Original: 'NULL  '
+  - index: 7572
+    type: string
+    value: "Rear fog light on ? "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'Nebelschlusslicht eingeschaltet ? '
+  - index: 7579
+    type: string
+    value: "yes   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_haenger line 0
+      Original: 'ja   '
+  - index: 7580
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_haenger line 0
+      Original: 'nein '
+  - index: 7585
+    type: string
+    value: Rear fog light on towing vehicle
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'Nebelschlusslicht am Zugfahrzeug'
+  - index: 7592
+    type: string
+    value: "active    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_haenger line 0
+      Original: 'aktiv    '
+  - index: 7593
+    type: string
+    value: "inactive "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_haenger line 0
+      Original: 'inaktiv '
+  - index: 7597
+    type: string
+    value: "no trailer module fitted!                        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'kein Anhänger-Modul verbaut!                        '
+  - index: 7605
+    type: string
+    value: no trailer connected or all lamps faulty!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'kein Anhänger angeschlossen oder alle Lampen defekt!'
+  - index: 7617
+    type: string
+    value: Read self-test status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest
+      Original: 'Status Selbsttest lesen'
+  - index: 7637
+    type: string
+    value: Turn signal / dip switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 7642
+    type: string
+    value: "Turn signal switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Blinkerschalter: '
+  - index: 7647
+    type: string
+    value: left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'links'
+  - index: 7652
+    type: string
+    value: right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'rechts'
+  - index: 7661
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7662
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7667
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7668
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7671
+    type: string
+    value: "Dip switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Abblendschalter: '
+  - index: 7676
+    type: string
+    value: High beam
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Fernlicht'
+  - index: 7681
+    type: string
+    value: Headlight flasher
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Lichthupe'
+  - index: 7688
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7689
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7694
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7695
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7698
+    type: string
+    value: Light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Lichtschalter'
+  - index: 7703
+    type: string
+    value: "Parking light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Schalter Standlicht: '
+  - index: 7712
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7713
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7714
+    type: string
+    value: "Low beam switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 7723
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7724
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7727
+    type: string
+    value: "Fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 7734
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7735
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7738
+    type: string
+    value: "Rear fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 7745
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7746
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7749
+    type: string
+    value: other switches
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 2
+      Original: 'sonstige Schalter'
+  - index: 7754
+    type: string
+    value: "Brake light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 2
+      Original: 'Schalter Bremslicht: '
+  - index: 7763
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 2
+      Original: 'ein '
+  - index: 7764
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 2
+      Original: 'aus '
+  - index: 7767
+    type: string
+    value: "Hazard light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 2
+      Original: 'Schalter Warnblinklicht: '
+  - index: 7774
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 2
+      Original: 'ein '
+  - index: 7775
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 2
+      Original: 'aus '
+  - index: 7776
+    type: string
+    value: Read operating times status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Status Betriebszeiten lesen'
+  - index: 7789
+    type: string
+    value: Operating times [h]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Betriebszeiten [h]'
+  - index: 7794
+    type: string
+    value: left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'links'
+  - index: 7799
+    type: string
+    value: right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'rechts'
+  - index: 7804
+    type: string
+    value: "Low beam:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Abblendlicht:'
+  - index: 7823
+    type: string
+    value: "Brake light:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Bremslicht:'
+  - index: 7842
+    type: string
+    value: "Parking light rear:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Standlicht hinten:'
+  - index: 7861
+    type: string
+    value: "Turn signal:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Blinker:'
+  - index: 7880
+    type: string
+    value: "Rear fog light:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Nebelschlusslicht:'
+  - index: 7892
+    type: string
+    value: "Fog light relay:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Relais Nebelscheinwerfer:'
+  - index: 7904
+    type: string
+    value: "Total operating time light switch centre:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Gesamtbetriebszeit Lichtschaltzentrum:'
+  - index: 7916
+    type: string
+    value: "Brake light switch operations:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Bremslichtschalterbetätigungen:'
+  - index: 7930
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 7935
+    type: string
+    value: < F2 >  Start activation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F2 >  Start der Ansteuerung'
+  - index: 7940
+    type: string
+    value: < F8 >  Select inputs and / or outputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F8 >  Auswahl der Ein- und / oder Ausgänge'
+  - index: 7945
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 7950
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 8034
+    type: string
+    value: Clear operating hours counter
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_auswahl_bsz
+      Original: 'Löschen Betriebsstundenzähler'
+  - index: 8071
+    type: string
+    value: Self-test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_test2
+      Original: 'Selbsttest'
+  - index: 8087
+    type: string
+    value: Read self-test results
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test
+      Original: 'Ergebnis der Selbsttests lesen'
+  - index: 8107
+    type: string
+    value: Turn signal / dip switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 8112
+    type: string
+    value: "Turn signal switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Blinkerschalter: '
+  - index: 8117
+    type: string
+    value: left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'links'
+  - index: 8122
+    type: string
+    value: right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'rechts'
+  - index: 8131
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8132
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8137
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8138
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8141
+    type: string
+    value: "Dip switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Abblendschalter: '
+  - index: 8146
+    type: string
+    value: High beam
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Fernlicht'
+  - index: 8151
+    type: string
+    value: Headlight flasher
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Lichthupe'
+  - index: 8158
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8159
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8164
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8165
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8168
+    type: string
+    value: Light switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Lichtschalter'
+  - index: 8173
+    type: string
+    value: "Parking light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Schalter Standlicht: '
+  - index: 8182
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8183
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8184
+    type: string
+    value: "Low beam switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 8193
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8194
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8197
+    type: string
+    value: "Fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 8204
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8205
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8208
+    type: string
+    value: "Rear fog light button: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 8215
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8216
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8219
+    type: string
+    value: Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Sonstiges'
+  - index: 8224
+    type: string
+    value: "Brake light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Schalter Bremslicht: '
+  - index: 8233
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8234
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8237
+    type: string
+    value: "Hazard light switch: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Schalter Warnblinklicht: '
+  - index: 8244
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8245
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8246
+    type: string
+    value: "Dimmer potentiometer: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Dimmer Potentiometer: '
+  - index: 8255
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8256
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8259
+    type: string
+    value: "LWR potentiometer: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'LWR-Potentiometer: '
+  - index: 8266
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8267
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8270
+    type: string
+    value: Fault messages front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 3
+      Original: 'Defektmeldungen vorn'
+  - index: 8275
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 3
+      Original: 'in Fahrtrichtung links'
+  - index: 8280
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 3
+      Original: 'in Fahrtrichtung rechts'
+  - index: 8294
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8295
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8305
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8306
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8316
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8317
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8327
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8328
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8338
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8339
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8349
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8350
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8360
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8361
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8371
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8372
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8375
+    type: string
+    value: Fault messages rear
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 4
+      Original: 'Defektmeldungen hinten'
+  - index: 8380
+    type: string
+    value: left in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 4
+      Original: 'in Fahrtrichtung links'
+  - index: 8385
+    type: string
+    value: right in direction of travel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 4
+      Original: 'in Fahrtrichtung rechts'
+  - index: 8399
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8400
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8410
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8411
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8421
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8422
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8432
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8433
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8443
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8444
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8454
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8455
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8465
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8466
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8476
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8477
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8487
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8488
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8489
+    type: string
+    value: Device variant / manufacturer data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller
+      Original: 'Gerätevariante / Herstellerdaten'
+  - index: 8509
+    type: string
+    value: ICT part number main board
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'ICT-Teilenummer Hauptplatine'
+  - index: 8526
+    type: string
+    value: ICT serial number main board
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'ICT-Seriennummer Hauptplatine'
+  - index: 8560
+    type: string
+    value: Device variant
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'Geräte-Variante'
+  - index: 8577
+    type: string
+    value: Device variant number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'Nummer Geräte-Variante'
+  - index: 8594
+    type: string
+    value: GEH serial number complete assembly
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'GEH Seriennummer Komplettbaugruppe'
+  - index: 8611
+    type: string
+    value: GEH index number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'GEH Indexnummer'
+  - index: 8628
+    type: string
+    value: Hex dump manufacturer data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'Hexdump Herstellerdaten'
+  - index: 8661
+    type: string
+    value: "Remaining test time:"
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Restliche Prüfzeit:'
+  - index: 8677
+    type: string
+    value: "Low beam switch      "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Abblendlicht      '
+  - index: 8679
+    type: string
+    value: "Fog light button    "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Taster Nebelscheinwerfer    '
+  - index: 8681
+    type: string
+    value: "Rear fog light button    "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Taster Nebelschlußlicht    '
+  - index: 8683
+    type: string
+    value: "High beam switch           "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Fernlicht           '
+  - index: 8685
+    type: string
+    value: "Headlight flasher switch             "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Lichthupe             '
+  - index: 8687
+    type: string
+    value: "Left turn signal switch      "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Blinker links      '
+  - index: 8689
+    type: string
+    value: "Right turn signal switch       "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Blinker rechts       '
+  - index: 8691
+    type: string
+    value: "Brake light switch             "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Bremslichtschalter             '
+  - index: 8693
+    type: string
+    value: "Hazard light button           "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Taster Warnblinklicht           '
+  - index: 8695
+    type: string
+    value: "Dimmer from stop to stop     "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Dimmer von Anschlag zu Anschlag     '
+  - index: 8697
+    type: string
+    value: "LWR potentiometer from stop to stop     "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'LWR-Potentiometer von Anschlag zu Anschlag     '
+  - index: 8711
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 8713
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 8717
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 8718
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 8719
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 8720
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 8722
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 8745
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 8746
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 8747
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 12
+    value: Manuf.
+    notes: "Original: 'Herst.'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 3
+    value: Read IS
+    notes: "Original: 'IS-lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 3
+    value: Read IS
+    notes: "Original: 'IS-lesen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 4
+    value: Clear IS
+    notes: "Original: 'IS-loeschen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Inputs
+    notes: "Original: 'Eingänge'"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: Outp./LWR
+    notes: "Original: 'Ausg./LWR'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Trailer
+    notes: "Original: 'Anhänger'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Self-test
+    notes: "Original: 'Selbsttest'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Counter
+    notes: "Original: 'Zähler'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 15
+    value: Counter =>0
+    notes: "Original: 'Zähler =>0'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 2
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 4
+    value: Chassis
+    notes: "Original: 'FG-Nr'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_auswahl_bsz
+    slot: 4
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_auswahl_bsz
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_test
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_test
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_code
+    slot: 0
+    value: Fault messages
+    notes: "Original: 'Fehlermeldungen'"
+  - kind: line
+    parent: s_code
+    slot: 1
+    value: Cold monitoring for
+    notes: "Original: 'Kaltüberwachung für'"
+  - kind: line
+    parent: s_code
+    slot: 2
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_code
+    slot: 3
+    value: Limit values
+    notes: "Original: 'Grenzwerte'"
+  - kind: line
+    parent: s_code
+    slot: 4
+    value: Codings for terminal 58g
+    notes: "Original: 'Codierungen zu Klemme 58g'"
+  - kind: line
+    parent: s_code
+    slot: 5
+    value: Special functions
+    notes: "Original: 'Sonderfunktionen'"
+  - kind: line
+    parent: s_code
+    slot: 6
+    value: Switching times
+    notes: "Original: 'Schaltzeiten'"
+  - kind: line
+    parent: s_code
+    slot: 7
+    value: Miscellaneous
+    notes: "Original: 'Sonstiges'"
+  - kind: line
+    parent: s_status_in
+    slot: 0
+    value: Turn signal / dip switch
+    notes: "Original: 'Fahrtrichtungs-Abblendschalter'"
+  - kind: line
+    parent: s_status_in
+    slot: 1
+    value: Light switch
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_in
+    slot: 2
+    value: Other switches
+    notes: "Original: 'Sonstige Schalter'"
+  - kind: line
+    parent: s_status_in
+    slot: 3
+    value: Terminals and voltages
+    notes: "Original: 'Klemmen und Spannungen'"
+  - kind: line
+    parent: s_status_in
+    slot: 5
+    value: Crash and DWA alarm
+    notes: "Original: 'Crash- und DWA-Alarm'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 0
+    value: Turn signal / dip switch
+    notes: "Original: 'Fahrtrichtungs-Abblendschalter'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 1
+    value: Light switch
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 2
+    value: Terminals and voltages
+    notes: "Original: 'Klemmen und Spannungen'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 4
+    value: Crash and DWA alarm
+    notes: "Original: 'Crash- und DWA-Alarm'"
+  - kind: line
+    parent: s_stat_E464vPU01
+    slot: 0
+    value: Outputs front
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E464vPU01
+    slot: 1
+    value: Outputs rear
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E464vPU01
+    slot: 2
+    value: Headlight levelling manual / automatic
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E464nPU01
+    slot: 0
+    value: Outputs front
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E464nPU01
+    slot: 1
+    value: Outputs rear
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E464nPU01
+    slot: 2
+    value: Headlight levelling manual / automatic
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E465vPU01
+    slot: 0
+    value: Outputs front
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E465vPU01
+    slot: 1
+    value: Outputs rear
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E465vPU01
+    slot: 2
+    value: Headlight levelling manual / automatic
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E465nPU01
+    slot: 0
+    value: Outputs front
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E465nPU01
+    slot: 1
+    value: Outputs rear
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E465nPU01
+    slot: 2
+    value: Headlight levelling manual / automatic
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E85
+    slot: 0
+    value: Outputs front
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E85
+    slot: 1
+    value: Outputs rear
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E85
+    slot: 2
+    value: Headlight levelling manual / automatic
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E83
+    slot: 0
+    value: Outputs front
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E83
+    slot: 1
+    value: Outputs rear
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E83
+    slot: 2
+    value: Headlight levelling manual / automatic
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E85nPU06
+    slot: 0
+    value: Outputs front
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E85nPU06
+    slot: 1
+    value: Outputs rear
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E85nPU06
+    slot: 2
+    value: Headlight levelling manual / automatic
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_status_haenger
+    slot: 0
+    value: Faulty outputs trailer module
+    notes: "Original: 'defekte Ausgänge Anhänger-Modul'"
+  - kind: line
+    parent: s_status_selbsttest
+    slot: 0
+    value: Switches operated
+    notes: "Original: 'betätigte Schalter'"
+  - kind: line
+    parent: s_status_selbsttest
+    slot: 1
+    value: Light switch
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_selbsttest
+    slot: 2
+    value: other switches
+    notes: "Original: 'sonstige Schalter'"
+  - kind: line
+    parent: s_steuern
+    slot: 0
+    value: Terminal 15
+    notes: "Original: 'Klemme 15'"
+  - kind: line
+    parent: s_steuern
+    slot: 1
+    value: Terminal R
+    notes: "Original: 'Klemme R'"
+  - kind: line
+    parent: s_steuern
+    slot: 2
+    value: Low beam switch
+    notes: "Original: 'Schalter Abblendlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 3
+    value: Parking light switch
+    notes: "Original: 'Schalter Standlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 4
+    value: Turn signal switch right
+    notes: "Original: 'Schalter Blinker rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 5
+    value: Turn signal switch left
+    notes: "Original: 'Schalter Blinker links'"
+  - kind: line
+    parent: s_steuern
+    slot: 6
+    value: Turn signal off
+    notes: "Original: 'Blinker aus'"
+  - kind: line
+    parent: s_steuern
+    slot: 7
+    value: Rear fog light button
+    notes: "Original: 'Taster Nebelschlußleuchte'"
+  - kind: line
+    parent: s_steuern
+    slot: 8
+    value: Fog light button
+    notes: "Original: 'Taster Nebelscheinwerfer'"
+  - kind: line
+    parent: s_steuern
+    slot: 9
+    value: High beam switch
+    notes: "Original: 'Schalter Fernlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 10
+    value: Headlight flasher switch
+    notes: "Original: 'Schalter Lichthupe'"
+  - kind: line
+    parent: s_steuern
+    slot: 11
+    value: High beam / flasher off
+    notes: "Original: 'Fernlicht / Lichthupe aus'"
+  - kind: line
+    parent: s_steuern
+    slot: 12
+    value: Brake light switch
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_steuern
+    slot: 13
+    value: Hazard warning switch
+    notes: "Original: 'Schalter Warnblinklicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 14
+    value: Parking light left front
+    notes: "Original: 'Standlicht links vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 15
+    value: Fog light relay
+    notes: "Original: 'Relais Nebelscheinwerfer'"
+  - kind: line
+    parent: s_steuern
+    slot: 16
+    value: Low beam left
+    notes: "Original: 'Abblendlicht links'"
+  - kind: line
+    parent: s_steuern
+    slot: 17
+    value: Low beam right
+    notes: "Original: 'Abblendlicht rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 18
+    value: Rear fog light
+    notes: "Original: 'Nebelschlußlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 19
+    value: Brake light left
+    notes: "Original: 'Bremslicht links'"
+  - kind: line
+    parent: s_steuern
+    slot: 20
+    value: Number plate light
+    notes: "Original: 'Kennzeichenlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 21
+    value: Parking light left rear
+    notes: "Original: 'Standlicht links hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 22
+    value: Brake light centre
+    notes: "Original: 'Bremslicht mitte'"
+  - kind: line
+    parent: s_steuern
+    slot: 23
+    value: Parking light right front
+    notes: "Original: 'Standlicht rechts vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 24
+    value: Turn signal right front
+    notes: "Original: 'Blinker rechts vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 25
+    value: Turn signal left rear
+    notes: "Original: 'Blinker links hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 26
+    value: High beam right
+    notes: "Original: 'Fernlicht rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 27
+    value: High beam left
+    notes: "Original: 'Fernlicht links'"
+  - kind: line
+    parent: s_steuern
+    slot: 28
+    value: Brake light right
+    notes: "Original: 'Bremslicht rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 29
+    value: Turn signal right rear
+    notes: "Original: 'Blinker rechts hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 30
+    value: Parking light right rear
+    notes: "Original: 'Standlicht rechts hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 31
+    value: Turn signal left front
+    notes: "Original: 'Blinker links vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 32
+    value: Activate emergency function
+    notes: "Original: 'Notfunktion aktivieren'"
+  - kind: line
+    parent: s_steuern
+    slot: 33
+    value: Activate terminal 58g
+    notes: "Original: 'Klemme 58g aktivieren'"
+  - kind: line
+    parent: s_steuern
+    slot: 34
+    value: Hazard switch search lighting
+    notes: "Original: 'Warnblinkschalter Suchbeleuchtung'"
+  - kind: line
+    parent: s_steuern
+    slot: 35
+    value: Light switch search lighting
+    notes: "Original: 'Lichtschalter Suchbeleuchtung'"
+  - kind: line
+    parent: s_steuern
+    slot: 36
+    value: Rear fog light trailer
+    notes: "Original: 'Nebelschlußlicht Anhänger'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 0
+    value: Low beam left
+    notes: "Original: 'Abblendlicht links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 1
+    value: Low beam right
+    notes: "Original: 'Abblendlicht rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 2
+    value: Brake light left
+    notes: "Original: 'Bremslicht links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 3
+    value: Brake light right
+    notes: "Original: 'Bremslicht rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 4
+    value: Parking light rear left
+    notes: "Original: 'Standlicht hinten links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 5
+    value: Parking light rear right
+    notes: "Original: 'Standlicht hinten rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 6
+    value: Turn signal left
+    notes: "Original: 'Blinker links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 7
+    value: Turn signal right
+    notes: "Original: 'Blinker rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 8
+    value: Rear fog light
+    notes: "Original: 'Nebelschlußlicht'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 9
+    value: Fog light relay
+    notes: "Original: 'Relais Nebelscheinwerfer'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 10
+    value: Brake light switch operations
+    notes: "Original: 'Betätigungen Bremslichtschalter'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 11
+    value: All counters
+    notes: "Original: 'Alle Zähler'"
+  - kind: line
+    parent: s_status_test
+    slot: 0
+    value: Switches operated
+    notes: "Original: 'betätigte Schalter'"
+  - kind: line
+    parent: s_status_test
+    slot: 1
+    value: Light switch
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_test
+    slot: 2
+    value: Miscellaneous
+    notes: "Original: 'Sonstiges'"
+  - kind: line
+    parent: s_status_test
+    slot: 3
+    value: Fault messages front
+    notes: "Original: 'Defekt-Meldungen vorn'"
+  - kind: line
+    parent: s_status_test
+    slot: 4
+    value: Fault messages rear
+    notes: "Original: 'Defekt-Meldungen hinten'"

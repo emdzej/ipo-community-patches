@@ -1,0 +1,2159 @@
+inpax_patch_version: 1
+original:
+  name: IHKA46.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: f1fda7a8eaf1f1ca2acdef4643297cc9ef5e1f76373340d23c87c83665844236
+target_encoding: cp1252
+description: |-
+  Polish translation of IHKA46.IPO, the INPA script for the E46 automatic climate control (IHKA, later version): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:20.917Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 162
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 242
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 251
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 254
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 267
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 280
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 283
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 314
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 317
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 330
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 342
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 391
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_ihka46_ihka46_2_ihka46_3
+      Original: 'Steuern'
+  - index: 403
+    type: string
+    value: Zawor wody
+    notes: |-
+      usage: ui — inputtext#1 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 4
+      Original: 'Wasserventil'
+  - index: 404
+    type: string
+    value: Czas otwarcia (0-100 %)
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 4
+      Original: 'Öffnungszeit (0-100 %)'
+  - index: 410
+    type: string
+    value: Dmuchawa
+    notes: |-
+      usage: ui — inputint#1 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 5
+      Original: 'Gebläse'
+  - index: 411
+    type: string
+    value: Moc (0-100 %)
+    notes: |-
+      usage: ui — inputint#2 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 5
+      Original: 'Leistung (0-100 %)'
+  - index: 421
+    type: string
+    value: Sprezarka klimat.
+    notes: |-
+      usage: ui — inputdigital#1 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 6
+      Original: 'Klimakompressor'
+  - index: 422
+    type: string
+    value: Na pewno anulowac dezaktywacje?
+    notes: |-
+      usage: ui — inputdigital#2 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 6
+      Original: 'Deaktivierung wirklich aufheben?'
+  - index: 423
+    type: string
+    value: tak
+    notes: |-
+      usage: ui — inputdigital#3 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 6
+      Original: 'ja'
+  - index: 424
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — inputdigital#4 — in menu m_steuern_ihka46_ihka46_2_ihka46_3 item 6
+      Original: 'nein'
+  - index: 451
+    type: string
+    value: Test wyswietlacza
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_display_ihka46_ihka46_2_ihka46_3
+      Original: 'Displaytest'
+  - index: 500
+    type: string
+    value: Silniki krokowe
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+      Original: 'Schrittmotoren'
+  - index: 540
+    type: string
+    value: Klapa odszraniania
+    notes: |-
+      usage: ui — inputtext#1 — in menu m_steuern_motoren_ihka46_ihka46_2_ihka46_3 item 4
+      Original: 'Entfrostungsklappe'
+  - index: 541
+    type: string
+    value: Pozycja (0-100 %)
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_steuern_motoren_ihka46_ihka46_2_ihka46_3 item 4
+      Original: 'Position (0-100 %)'
+  - index: 555
+    type: string
+    value: Klapa nawiewu
+    notes: |-
+      usage: ui — inputtext#1 — in menu m_steuern_motoren_ihka46_ihka46_2_ihka46_3 item 5
+      Original: 'Belüftungsklappe'
+  - index: 556
+    type: string
+    value: Pozycja (0-100 %)
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_steuern_motoren_ihka46_ihka46_2_ihka46_3 item 5
+      Original: 'Position (0-100 %)'
+  - index: 570
+    type: string
+    value: Klapa nawiewu na nogi
+    notes: |-
+      usage: ui — inputtext#1 — in menu m_steuern_motoren_ihka46_ihka46_2_ihka46_3 item 6
+      Original: 'Fußraumklappe'
+  - index: 571
+    type: string
+    value: Pozycja (0-100 %)
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_steuern_motoren_ihka46_ihka46_2_ihka46_3 item 6
+      Original: 'Position (0-100 %)'
+  - index: 594
+    type: string
+    value: Wyjscia cyfrowe
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_digital_ihka46_ihka46_2_ihka46_3
+      Original: 'Digitalausgänge'
+  - index: 655
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 671
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 688
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 698
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 722
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 727
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 732
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 737
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 742
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 747
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 752
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 757
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 762
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 767
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 772
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 777
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 782
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 787
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 792
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 806
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 820
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 834
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 848
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 862
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 876
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 890
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 905
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 919
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 935
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 952
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 969
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 986
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 1003
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 1020
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1037
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1054
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1064
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1088
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46
+      Original: 'Codierung'
+  - index: 1104
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46 line 0
+      Original: 'Code'
+  - index: 1123
+    type: string
+    value: Wariant krajowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46 line 1
+      Original: 'Ländervariante'
+  - index: 1142
+    type: string
+    value: Wariant silnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46 line 2
+      Original: 'Motorvariante'
+  - index: 1161
+    type: string
+    value: Cylindry
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46 line 3
+      Original: 'Zylinder'
+  - index: 1180
+    type: string
+    value: Podniesienie obrotow b. jalowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46 line 4
+      Original: 'Leerlaufanhebung'
+  - index: 1207
+    type: string
+    value: Wyposazenie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46 line 5
+      Original: 'Ausstattung'
+  - index: 1251
+    type: string
+    value: Ogolne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46 line 6
+      Original: 'Allgemeines'
+  - index: 1276
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46_2_ihka46_3
+      Original: 'Codierung'
+  - index: 1292
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46_2_ihka46_3 line 0
+      Original: 'Code'
+  - index: 1311
+    type: string
+    value: Blokada sprezarki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_ihka46_2_ihka46_3 line 1
+      Original: 'Kompressorsperre'
+  - index: 1330
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 1347
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Startadresse'
+  - index: 1361
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Anzahl'
+  - index: 1375
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Daten'
+  - index: 1394
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1406
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1411
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1416
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1421
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1426
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1431
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1443
+    type: string
+    value: < F1 >  Wejscia analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Analogeingänge'
+  - index: 1448
+    type: string
+    value: < F2 >  Wielkosci regulatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Reglergrößen'
+  - index: 1453
+    type: string
+    value: < F3 >  Ustawienia panelu sterowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Bedienteileinstellungen'
+  - index: 1458
+    type: string
+    value: < F4 >  Pozycje klap
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Klappenpositionen'
+  - index: 1463
+    type: string
+    value: < F5 >  Status I/O
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  I/O-Status'
+  - index: 1468
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1473
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1478
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Zurück'
+  - index: 1483
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1488
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1493
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 1509
+    type: string
+    value: < F1 >  Test wyswietlacza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Displaytest'
+  - index: 1514
+    type: string
+    value: < F2 >  Silniki krokowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Schrittmotoren'
+  - index: 1519
+    type: string
+    value: < F3 >  Wyjscia cyfrowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Digitalausgänge'
+  - index: 1524
+    type: string
+    value: < F4 >  Zawor wody
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Wasserventil'
+  - index: 1529
+    type: string
+    value: < F5 >  Dmuchawa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F5 >  Gebläse'
+  - index: 1534
+    type: string
+    value: < F6 >  Anuluj dezaktywacje sprezarki klimat.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F6 >  Klimakompressordeaktivierung aufheben'
+  - index: 1539
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1544
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 1549
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1554
+    type: string
+    value: Test wyswietlacza
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display
+      Original: 'Displaytest'
+  - index: 1570
+    type: string
+    value: Wzor testowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: 'Testmuster'
+  - index: 1584
+    type: string
+    value: < F1 >  Wzor testowy 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: '< F1 >  Testmuster 1'
+  - index: 1589
+    type: string
+    value: < F2 >  Wzor testowy 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: '< F2 >  Testmuster 2'
+  - index: 1594
+    type: string
+    value: < F3 >  Wzor testowy 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: '< F3 >  Testmuster 3'
+  - index: 1599
+    type: string
+    value: < F4 >  Wzor testowy 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: '< F4 >  Testmuster 4'
+  - index: 1604
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1609
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: '< F10>  Zurück'
+  - index: 1614
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_display line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1619
+    type: string
+    value: Wyjscia cyfrowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_digital
+      Original: 'Digitalausgänge'
+  - index: 1639
+    type: string
+    value: < F1 >  Ogrzewanie dodatkowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_digital line 0
+      Original: '< F1 >  Zusatzheizung'
+  - index: 1654
+    type: string
+    value: < F2 >  Ogrzewanie tylnej szyby
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_digital line 0
+      Original: '< F2 >  Heckscheibenheizung'
+  - index: 1669
+    type: string
+    value: tylko przy pracujacym silniku
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_digital line 0
+      Original: 'nur wenn Motor läuft'
+  - index: 1674
+    type: string
+    value: < F7 >  Dodatkowa pompa wody
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_digital line 0
+      Original: '< F7 >  Zusatzwasserpumpe'
+  - index: 1689
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_digital line 0
+      Original: '< F10>  Zurück'
+  - index: 1694
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_digital line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1699
+    type: string
+    value: Silniki krokowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3
+      Original: 'Schrittmotoren'
+  - index: 1719
+    type: string
+    value: < F1 >  Kalibracja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F1 >  Eichlauf'
+  - index: 1724
+    type: string
+    value: < F2 >  Pozycja serwisowa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F2 >  Reparaturposition'
+  - index: 1729
+    type: string
+    value: < F3 >  Klapa powietrza swiezego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F3 >  Frischluftklappe'
+  - index: 1734
+    type: string
+    value: < F4 >  Klapa odszraniania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F4 >  Entfrostungsklappe'
+  - index: 1739
+    type: string
+    value: < F5 >  Klapa nawiewu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F5 >  Belüftungsklappe'
+  - index: 1744
+    type: string
+    value: < F6 >  Klapa nawiewu na nogi
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F6 >  Fußraumklappe'
+  - index: 1749
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1754
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '< F10>  Zurück'
+  - index: 1759
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1764
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: 'links'
+  - index: 1769
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_motoren_ihka46_ihka46_2_ihka46_3 line 0
+      Original: 'rechts'
+  - index: 1839
+    type: string
+    value: Wejscia analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_analog_ihka46
+      Original: 'Analogeingänge'
+  - index: 1857
+    type: string
+    value: Czujnik temperatury wnetrza
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 0
+      Original: 'Innenraumtemperaturfühler'
+  - index: 1860
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 0
+      Original: '[Grad C]'
+  - index: 1872
+    type: string
+    value: Czujnik parownika
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 0
+      Original: 'Verdampferfühler'
+  - index: 1875
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 0
+      Original: '[Grad C]'
+  - index: 1889
+    type: string
+    value: Czujnik cisnienia
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 1
+      Original: 'Drucksensor'
+  - index: 1904
+    type: string
+    value: Napiecie sterowania dmuchawy
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 1
+      Original: 'Gebläsesteuerspannung'
+  - index: 1907
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 1
+      Original: '[Volt]'
+  - index: 1921
+    type: string
+    value: Czujnik wymiennika ciepla
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 2
+      Original: 'Wärmetauscherfühler'
+  - index: 1924
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 2
+      Original: '[Grad C]'
+  - index: 1936
+    type: string
+    value: Zacisk 15
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 2
+      Original: 'Klemme 15'
+  - index: 1939
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 2
+      Original: '[Volt]'
+  - index: 1953
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 3
+      Original: 'Klemme 30'
+  - index: 1956
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 3
+      Original: '[Volt]'
+  - index: 1968
+    type: string
+    value: Zacisk 30g
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 3
+      Original: 'Klemme 30g'
+  - index: 1971
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 3
+      Original: '[Volt]'
+  - index: 1985
+    type: string
+    value: Grzanie AUC
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 4
+      Original: 'AUC Heizung'
+  - index: 1988
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 4
+      Original: '[Volt]'
+  - index: 2000
+    type: string
+    value: Czujnik AUC
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 4
+      Original: 'AUC Sensor'
+  - index: 2003
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46 line 4
+      Original: '[Volt]'
+  - index: 2013
+    type: string
+    value: Wejscia analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_analog_ihka46_2_ihka46_3
+      Original: 'Analogeingänge'
+  - index: 2031
+    type: string
+    value: Czujnik temperatury wnetrza
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 0
+      Original: 'Innenraumtemperaturfühler'
+  - index: 2034
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 0
+      Original: '[Grad C]'
+  - index: 2046
+    type: string
+    value: Czujnik parownika
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 0
+      Original: 'Verdampferfühler'
+  - index: 2049
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 0
+      Original: '[Grad C]'
+  - index: 2063
+    type: string
+    value: Czujnik cisnienia
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 1
+      Original: 'Drucksensor'
+  - index: 2078
+    type: string
+    value: Czujnik naslonecznienia
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 1
+      Original: 'Solarsensor'
+  - index: 2095
+    type: string
+    value: Napiecie sterowania dmuchawy
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 2
+      Original: 'Gebläsesteuerspannung'
+  - index: 2098
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 2
+      Original: '[Volt]'
+  - index: 2112
+    type: string
+    value: Czujnik wymiennika ciepla
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 3
+      Original: 'Wärmetauscherfühler'
+  - index: 2115
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 3
+      Original: '[Grad C]'
+  - index: 2127
+    type: string
+    value: Zacisk 15
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 3
+      Original: 'Klemme 15'
+  - index: 2130
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 3
+      Original: '[Volt]'
+  - index: 2144
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 4
+      Original: 'Klemme 30'
+  - index: 2147
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 4
+      Original: '[Volt]'
+  - index: 2159
+    type: string
+    value: Zacisk 30g
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 4
+      Original: 'Klemme 30g'
+  - index: 2162
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 4
+      Original: '[Volt]'
+  - index: 2176
+    type: string
+    value: Grzanie AUC
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 5
+      Original: 'AUC Heizung'
+  - index: 2179
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 5
+      Original: '[Volt]'
+  - index: 2191
+    type: string
+    value: Czujnik AUC
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 5
+      Original: 'AUC Sensor'
+  - index: 2194
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_ihka46_2_ihka46_3 line 5
+      Original: '[Volt]'
+  - index: 2204
+    type: string
+    value: Wielkosci regulatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_regler_ihka46_ihka46_2_ihka46_3
+      Original: 'Reglergrößen'
+  - index: 2222
+    type: string
+    value: Czujnik temperatury wnetrza
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 0
+      Original: 'Innenraumtemperaturfühler'
+  - index: 2225
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '[Grad C]'
+  - index: 2237
+    type: string
+    value: Czujnik temperatury zewnetrznej
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 0
+      Original: 'Außentemperaturfühler'
+  - index: 2240
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 0
+      Original: '[Grad C]'
+  - index: 2254
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 1
+      Original: '[Grad C]'
+  - index: 2257
+    type: string
+    value: Wartosc zadana
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 1
+      Original: 'Sollwert'
+  - index: 2269
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 1
+      Original: '[Grad C]'
+  - index: 2272
+    type: string
+    value: skorygowana wartosc zadana
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 1
+      Original: 'korrigierter Sollwert'
+  - index: 2286
+    type: string
+    value: Dmuchawa
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 2
+      Original: 'Gebläse'
+  - index: 2303
+    type: string
+    value: Wielkosc prowadzaca
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 3
+      Original: 'Führungsgröße'
+  - index: 2318
+    type: string
+    value: Wielkosc nastawcza
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 3
+      Original: 'Stellgröße'
+  - index: 2335
+    type: string
+    value: Obroty silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 4
+      Original: 'Motordrehzahl'
+  - index: 2338
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 4
+      Original: '[1/min]'
+  - index: 2350
+    type: string
+    value: Predkosc pojazdu
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 4
+      Original: 'Fahrzeuggeschwindigkeit'
+  - index: 2367
+    type: string
+    value: Czujnik wymiennika ciepla
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 5
+      Original: 'Wärmetauscherfühler'
+  - index: 2370
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 5
+      Original: '[Grad C]'
+  - index: 2382
+    type: string
+    value: Temperatura zadana wymiennika
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 5
+      Original: 'Wärmetauschersolltemperatur'
+  - index: 2385
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 5
+      Original: '[Grad C]'
+  - index: 2399
+    type: string
+    value: Wielkosc nastawcza wymiennika
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 6
+      Original: 'Stellgröße Wärmetauscher'
+  - index: 2414
+    type: string
+    value: Zawor wody
+    notes: |-
+      usage: ui — text#2 — in screen s_regler_ihka46_ihka46_2_ihka46_3 line 6
+      Original: 'Wasserventil'
+  - index: 2427
+    type: string
+    value: Ustawienia panelu sterowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_bteil_ihka46_ihka46_2
+      Original: 'Bedienteileinstellungen'
+  - index: 2445
+    type: string
+    value: Gora
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Oben'
+  - index: 2454
+    type: string
+    value: Srodek
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Mitte'
+  - index: 2463
+    type: string
+    value: Dol
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Unten'
+  - index: 2472
+    type: string
+    value: Odszranianie
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Defrost'
+  - index: 2490
+    type: string
+    value: Ogrzewanie
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Heckscheiben-'
+  - index: 2493
+    type: string
+    value: tylnej szyby
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'heizung'
+  - index: 2500
+    type: string
+    value: Temperatura
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Temperatur'
+  - index: 2513
+    type: string
+    value: Dmuchawa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Gebläse'
+  - index: 2590
+    type: string
+    value: Recyrkulacja
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_ihka46_2 line 0
+      Original: 'Umluft'
+  - index: 2597
+    type: string
+    value: Ustawienia panelu sterowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_bteil_ihka46_3
+      Original: 'Bedienteileinstellungen'
+  - index: 2615
+    type: string
+    value: Gora
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Oben'
+  - index: 2624
+    type: string
+    value: Srodek
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Mitte'
+  - index: 2633
+    type: string
+    value: Dol
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Unten'
+  - index: 2642
+    type: string
+    value: Odszranianie
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Defrost'
+  - index: 2660
+    type: string
+    value: Ogrzewanie
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Heckscheiben-'
+  - index: 2663
+    type: string
+    value: tylnej szyby
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_3 line 0
+      Original: 'heizung'
+  - index: 2714
+    type: string
+    value: Temperatura
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Temperatur'
+  - index: 2727
+    type: string
+    value: Dmuchawa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Gebläse'
+  - index: 2760
+    type: string
+    value: Recyrkulacja
+    notes: |-
+      usage: ui — text#2 — in screen s_bteil_ihka46_3 line 0
+      Original: 'Umluft'
+  - index: 2767
+    type: string
+    value: Pozycje klap
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_klappen_pos_ihka46_ihka46_2_ihka46_3
+      Original: 'Klappenpositionen'
+  - index: 2785
+    type: string
+    value: Klapa powietrza swiezego lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_klappen_pos_ihka46_ihka46_2_ihka46_3 line 0
+      Original: 'Frischluftklappe links'
+  - index: 2800
+    type: string
+    value: Klapa powietrza swiezego prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_klappen_pos_ihka46_ihka46_2_ihka46_3 line 0
+      Original: 'Frischluftklappe rechts'
+  - index: 2817
+    type: string
+    value: Klapa odszraniania
+    notes: |-
+      usage: ui — text#2 — in screen s_klappen_pos_ihka46_ihka46_2_ihka46_3 line 1
+      Original: 'Entfrostungsklappe'
+  - index: 2834
+    type: string
+    value: Klapa nawiewu
+    notes: |-
+      usage: ui — text#2 — in screen s_klappen_pos_ihka46_ihka46_2_ihka46_3 line 2
+      Original: 'Belüftungsklappe'
+  - index: 2851
+    type: string
+    value: Klapa nawiewu na nogi
+    notes: |-
+      usage: ui — text#2 — in screen s_klappen_pos_ihka46_ihka46_2_ihka46_3 line 3
+      Original: 'Fußraumklappe'
+  - index: 2864
+    type: string
+    value: Status I/O
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_eingaenge_ihka46
+      Original: 'I/O-Status'
+  - index: 2882
+    type: string
+    value: Zawor wody
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46 line 0
+      Original: 'Wasserventil'
+  - index: 2887
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46 line 0
+      Original: ' EIN  '
+  - index: 2888
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46 line 0
+      Original: ' AUS  '
+  - index: 2893
+    type: string
+    value: Dodatkowa pompa wody
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46 line 1
+      Original: 'Zusatzwasserpumpe'
+  - index: 2898
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46 line 1
+      Original: ' EIN  '
+  - index: 2899
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46 line 1
+      Original: ' AUS  '
+  - index: 2904
+    type: string
+    value: Ogrzewanie dodatkowe
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46 line 2
+      Original: 'Zusatzheizung'
+  - index: 2909
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46 line 2
+      Original: ' EIN  '
+  - index: 2910
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46 line 2
+      Original: ' AUS  '
+  - index: 2915
+    type: string
+    value: Przekaznik ogrzewania tylnej szyby
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46 line 3
+      Original: 'Relais Heckscheibenheizung'
+  - index: 2916
+    type: string
+    value: tylko przy pracujacym silniku
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_eingaenge_ihka46 line 3
+      Original: 'nur wenn Motor läuft'
+  - index: 2925
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46 line 3
+      Original: ' EIN  '
+  - index: 2926
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46 line 3
+      Original: ' AUS  '
+  - index: 2927
+    type: string
+    value: Status I/O
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_eingaenge_ihka46_2_ihka46_3
+      Original: 'I/O-Status'
+  - index: 2945
+    type: string
+    value: Zawor wody
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46_2_ihka46_3 line 0
+      Original: 'Wasserventil'
+  - index: 2950
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46_2_ihka46_3 line 0
+      Original: ' EIN  '
+  - index: 2951
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46_2_ihka46_3 line 0
+      Original: ' AUS  '
+  - index: 2956
+    type: string
+    value: Dodatkowa pompa wody
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46_2_ihka46_3 line 1
+      Original: 'Zusatzwasserpumpe'
+  - index: 2961
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46_2_ihka46_3 line 1
+      Original: ' EIN  '
+  - index: 2962
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46_2_ihka46_3 line 1
+      Original: ' AUS  '
+  - index: 2967
+    type: string
+    value: Ogrzewanie dodatkowe
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46_2_ihka46_3 line 2
+      Original: 'Zusatzheizung'
+  - index: 2972
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46_2_ihka46_3 line 2
+      Original: ' EIN  '
+  - index: 2973
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46_2_ihka46_3 line 2
+      Original: ' AUS  '
+  - index: 2978
+    type: string
+    value: Przekaznik ogrzewania tylnej szyby
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46_2_ihka46_3 line 3
+      Original: 'Relais Heckscheibenheizung'
+  - index: 2979
+    type: string
+    value: tylko przy pracujacym silniku
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_eingaenge_ihka46_2_ihka46_3 line 3
+      Original: 'nur wenn Motor läuft'
+  - index: 2988
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46_2_ihka46_3 line 3
+      Original: ' EIN  '
+  - index: 2989
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46_2_ihka46_3 line 3
+      Original: ' AUS  '
+  - index: 2994
+    type: string
+    value: Gotowosc klimatyzacji
+    notes: |-
+      usage: ui — text#2 — in screen s_eingaenge_ihka46_2_ihka46_3 line 4
+      Original: 'Klimabereitschaft'
+  - index: 2999
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_eingaenge_ihka46_2_ihka46_3 line 4
+      Original: ' EIN  '
+  - index: 3000
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eingaenge_ihka46_2_ihka46_3 line 4
+      Original: ' AUS  '
+  - index: 3003
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 3011
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3013
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3017
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3018
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 3019
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 3020
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 3022
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3029
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 3054
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 3055
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 3056
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 3057
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 3058
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 3059
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Analog.
+    notes: "Original: 'Analog'"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: Regulator
+    notes: "Original: 'Regler'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Panel
+    notes: "Original: 'Bedien'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Klapy
+    notes: "Original: 'Klappen'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Stat. I/O
+    notes: "Original: 'I/O-Stat'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 1
+    value: Wyswietl.
+    notes: "Original: 'Display'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 2
+    value: Silniki
+    notes: "Original: 'Motoren'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 3
+    value: Wyj.cyfr.
+    notes: "Original: 'Dig.Aus'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 4
+    value: Zawor wody
+    notes: "Original: 'W-Ventil'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 5
+    value: Dmuchawa
+    notes: "Original: 'Gebläse'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 6
+    value: Spr.akt.
+    notes: "Original: 'Komp.akt'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_ihka46_ihka46_2_ihka46_3
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 1
+    value: Wzor 1
+    notes: "Original: 'Muster 1'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 2
+    value: Wzor 2
+    notes: "Original: 'Muster 2'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 3
+    value: Wzor 3
+    notes: "Original: 'Muster 3'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 4
+    value: Wzor 4
+    notes: "Original: 'Muster 4'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_display_ihka46_ihka46_2_ihka46_3
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 1
+    value: Kalibr.
+    notes: "Original: 'Eichlauf'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 2
+    value: Poz.serw.
+    notes: "Original: 'Rep.Pos'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 3
+    value: Sw.powiet.
+    notes: "Original: 'Frischl.'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 4
+    value: Odmraz.
+    notes: "Original: 'Entfrost'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 5
+    value: Nawiew
+    notes: "Original: 'Belüft'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 6
+    value: Nogi
+    notes: "Original: 'Fußraum'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_motoren_ihka46_ihka46_2_ihka46_3
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_digital_ihka46_ihka46_2_ihka46_3
+    slot: 1
+    value: Dogrzew.
+    notes: "Original: 'Zuheizer'"
+  - kind: menu_item
+    parent: m_steuern_digital_ihka46_ihka46_2_ihka46_3
+    slot: 2
+    value: Szyba tyl
+    notes: "Original: 'Hecks.'"
+  - kind: menu_item
+    parent: m_steuern_digital_ihka46_ihka46_2_ihka46_3
+    slot: 7
+    value: Pompa
+    notes: "Original: 'Pumpe'"
+  - kind: menu_item
+    parent: m_steuern_digital_ihka46_ihka46_2_ihka46_3
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_digital_ihka46_ihka46_2_ihka46_3
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_code_ihka46
+    slot: 0
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: line
+    parent: s_code_ihka46
+    slot: 1
+    value: Wariant krajowy
+    notes: "Original: 'Ländervariante'"
+  - kind: line
+    parent: s_code_ihka46
+    slot: 2
+    value: Wariant silnika
+    notes: "Original: 'Motorvariante'"
+  - kind: line
+    parent: s_code_ihka46
+    slot: 3
+    value: Cylindry
+    notes: "Original: 'Zylinder'"
+  - kind: line
+    parent: s_code_ihka46
+    slot: 4
+    value: Podniesienie obrotow b. jal.
+    notes: "Original: 'Leerlaufanhebung'"
+  - kind: line
+    parent: s_code_ihka46
+    slot: 5
+    value: Wyposazenie
+    notes: "Original: 'Ausstattung'"
+  - kind: line
+    parent: s_code_ihka46
+    slot: 6
+    value: Ogolne
+    notes: "Original: 'Allgemeines'"
+  - kind: line
+    parent: s_code_ihka46_2_ihka46_3
+    slot: 0
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: line
+    parent: s_code_ihka46_2_ihka46_3
+    slot: 1
+    value: Blokada sprezarki
+    notes: "Original: 'Kompressorsperre'"
+  - kind: line
+    parent: s_analog_ihka46
+    slot: 0
+    value: Czujnik temp. wnetrza, czujnik parownika
+    notes: "Original: 'Innenraumtemperaturfühler, Verdampferfühler'"
+  - kind: line
+    parent: s_analog_ihka46
+    slot: 1
+    value: Czujnik cisnienia, napiecie sterowania dmuchawy
+    notes: "Original: 'Drucksensor, Gebläsesteuerspannung'"
+  - kind: line
+    parent: s_analog_ihka46
+    slot: 2
+    value: Czujnik nagrzewnicy, zacisk 15
+    notes: "Original: 'Wärmetauscherfühler, Klemme 15'"
+  - kind: line
+    parent: s_analog_ihka46
+    slot: 3
+    value: Zacisk 30
+    notes: "Original: 'Klemme 30'"
+  - kind: line
+    parent: s_analog_ihka46_2_ihka46_3
+    slot: 0
+    value: Czujnik temp. wnetrza, czujnik parownika
+    notes: "Original: 'Innenraumtemperaturfühler, Verdampferfühler'"
+  - kind: line
+    parent: s_analog_ihka46_2_ihka46_3
+    slot: 1
+    value: Czujnik cisnienia, czujnik naslonecznienia
+    notes: "Original: 'Drucksensor, Solarsensor'"
+  - kind: line
+    parent: s_analog_ihka46_2_ihka46_3
+    slot: 2
+    value: Napiecie sterowania dmuchawy
+    notes: "Original: 'Gebläsesteuerspannung'"
+  - kind: line
+    parent: s_analog_ihka46_2_ihka46_3
+    slot: 3
+    value: Czujnik nagrzewnicy, zacisk 15
+    notes: "Original: 'Wärmetauscherfühler, Klemme 15'"
+  - kind: line
+    parent: s_analog_ihka46_2_ihka46_3
+    slot: 4
+    value: Zacisk 30
+    notes: "Original: 'Klemme 30'"
+  - kind: line
+    parent: s_regler_ihka46_ihka46_2_ihka46_3
+    slot: 0
+    value: Czujnik temp. wnetrza, czujnik temp. zewn.
+    notes: "Original: 'Innenraumtemperaturfühler, Außentemperaturfühler'"
+  - kind: line
+    parent: s_regler_ihka46_ihka46_2_ihka46_3
+    slot: 1
+    value: Wartosc zadana, skorygowana wartosc zadana
+    notes: "Original: 'Sollwert, korrigierter Sollwert'"
+  - kind: line
+    parent: s_regler_ihka46_ihka46_2_ihka46_3
+    slot: 2
+    value: Dmuchawa
+    notes: "Original: 'Gebläse'"
+  - kind: line
+    parent: s_regler_ihka46_ihka46_2_ihka46_3
+    slot: 3
+    value: Wielkosc prowadzaca, wielkosc nastawcza
+    notes: "Original: 'Führungsgröße, Stellgröße'"
+  - kind: line
+    parent: s_regler_ihka46_ihka46_2_ihka46_3
+    slot: 4
+    value: Obroty silnika, predkosc pojazdu
+    notes: "Original: 'Motordrehzahl, Fahrzeuggeschwindigkeit'"
+  - kind: line
+    parent: s_regler_ihka46_ihka46_2_ihka46_3
+    slot: 5
+    value: Czujnik nagrzewnicy, temp. zadana nagrzewnicy
+    notes: "Original: 'Wärmetauscherfühler, Wärmetauschersolltemperatur'"
+  - kind: line
+    parent: s_regler_ihka46_ihka46_2_ihka46_3
+    slot: 6
+    value: Wielkosc nastawcza nagrzewnicy, zawor wody
+    notes: "Original: 'Stellgröße Wärmetauscher, Wasserventil'"
+  - kind: line
+    parent: s_bteil_ihka46_ihka46_2
+    slot: 0
+    value: Ustawienia panelu obslugi
+    notes: "Original: 'Bedienteileinstellungen'"
+  - kind: line
+    parent: s_bteil_ihka46_3
+    slot: 0
+    value: Ustawienia panelu obslugi
+    notes: "Original: 'Bedienteileinstellungen'"
+  - kind: line
+    parent: s_klappen_pos_ihka46_ihka46_2_ihka46_3
+    slot: 0
+    value: Klapa swiezego powietrza
+    notes: "Original: 'Frischluftklappe'"
+  - kind: line
+    parent: s_klappen_pos_ihka46_ihka46_2_ihka46_3
+    slot: 1
+    value: Klapa odmrazania
+    notes: "Original: 'Entfrostungsklappe'"
+  - kind: line
+    parent: s_klappen_pos_ihka46_ihka46_2_ihka46_3
+    slot: 2
+    value: Klapa nawiewu
+    notes: "Original: 'Belüftungsklappe'"
+  - kind: line
+    parent: s_klappen_pos_ihka46_ihka46_2_ihka46_3
+    slot: 3
+    value: Klapa nawiewu na nogi
+    notes: "Original: 'Fußraumklappe'"
+  - kind: line
+    parent: s_eingaenge_ihka46
+    slot: 0
+    value: Zawor wody
+    notes: "Original: 'Wasserventil'"
+  - kind: line
+    parent: s_eingaenge_ihka46
+    slot: 1
+    value: Dodatkowa pompa wody
+    notes: "Original: 'Zusatzwasserpumpe'"
+  - kind: line
+    parent: s_eingaenge_ihka46
+    slot: 2
+    value: Ogrzewanie dodatkowe
+    notes: "Original: 'Zusatzheizung'"
+  - kind: line
+    parent: s_eingaenge_ihka46
+    slot: 3
+    value: Ogrzewanie szyby tylnej
+    notes: "Original: 'Heckscheibenheizung'"
+  - kind: line
+    parent: s_eingaenge_ihka46_2_ihka46_3
+    slot: 0
+    value: Zawor wody
+    notes: "Original: 'Wasserventil'"
+  - kind: line
+    parent: s_eingaenge_ihka46_2_ihka46_3
+    slot: 1
+    value: Dodatkowa pompa wody
+    notes: "Original: 'Zusatzwasserpumpe'"
+  - kind: line
+    parent: s_eingaenge_ihka46_2_ihka46_3
+    slot: 2
+    value: Ogrzewanie dodatkowe
+    notes: "Original: 'Zusatzheizung'"
+  - kind: line
+    parent: s_eingaenge_ihka46_2_ihka46_3
+    slot: 3
+    value: Ogrzewanie szyby tylnej
+    notes: "Original: 'Heckscheibenheizung'"
+  - kind: line
+    parent: s_eingaenge_ihka46_2_ihka46_3
+    slot: 4
+    value: Gotowosc klimatyzacji
+    notes: "Original: 'Klimabereitschaft'"

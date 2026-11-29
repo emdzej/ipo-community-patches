@@ -1,0 +1,1452 @@
+inpax_patch_version: 1
+original:
+  name: DDE22.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: a419bb2e8846badd5f56857fb63bcb32e9948bfe4c12c056df518958889192fe
+target_encoding: cp1252
+description: |-
+  English translation of DDE22.IPO, the INPA script for the Bosch DDE 2.2 diesel ECU (M51 engines; E46 menu entry): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:03.963Z
+patches:
+  - index: 28
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — userboxopen#5 — in function ansteuerung
+      Original: 'Steuern'
+  - index: 30
+    type: string
+    value: "  activated"
+    notes: |-
+      usage: ui — userboxopen#6 — in function ansteuerung
+      Original: '  angesteuert'
+  - index: 31
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 98
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 107
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 110
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 123
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 136
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 139
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 152
+    type: string
+    value: Read shadow memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 155
+    type: string
+    value: Reading the shadow memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 168
+    type: string
+    value: Read shadow memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 181
+    type: string
+    value: Quick read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 4
+      Original: 'Fehlerspeicher Quick lesen'
+  - index: 187
+    type: string
+    value: Number of faults
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: 'Fehleranzahl'
+  - index: 194
+    type: string
+    value: " faults"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: ' Fehler'
+  - index: 200
+    type: string
+    value: Operating hours counter
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: 'Betriebsstundenzähler'
+  - index: 209
+    type: string
+    value: current
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: 'aktuell'
+  - index: 216
+    type: string
+    value: " [hours]"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: ' [Stunden]'
+  - index: 225
+    type: string
+    value: at the last fault memory clear
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: 'beim letzten Fehlerspeicher löschen'
+  - index: 232
+    type: string
+    value: " [hours]"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: ' [Stunden]'
+  - index: 257
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 260
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 273
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 285
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 319
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 333
+    type: string
+    value: Activate 1
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_1
+      Original: 'Steuern 1'
+  - index: 341
+    type: string
+    value: Injection timing valve
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_1 item 2
+      Original: 'Ventil Spritzbeginn'
+  - index: 345
+    type: string
+    value: EGR actuator
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_1 item 3
+      Original: 'AGR-Steller'
+  - index: 349
+    type: string
+    value: Glow plug relay
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_1 item 4
+      Original: 'Vorglührelais'
+  - index: 353
+    type: string
+    value: Diagnostic lamp
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_1 item 5
+      Original: 'Diagnoseanzeige'
+  - index: 357
+    type: string
+    value: Glow indicator
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_1 item 6
+      Original: 'Vorglühanzeige'
+  - index: 361
+    type: string
+    value: A/C compressor relay
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_1 item 7
+      Original: 'Relais Klimakompressor'
+  - index: 369
+    type: string
+    value: Activate 2
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_2
+      Original: 'Steuern 2'
+  - index: 373
+    type: string
+    value: Pre-supply pump
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_2 item 1
+      Original: 'Vorförderpumpe'
+  - index: 377
+    type: string
+    value: Engine mount
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_2 item 2
+      Original: 'Motorlager'
+  - index: 381
+    type: string
+    value: Cruise control main switch indicator
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_2 item 3
+      Original: 'Anzeige FGR-Hauptschalter'
+  - index: 389
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher
+      Original: 'Speicher lesen'
+  - index: 450
+    type: string
+    value: Program trim values
+    notes: |-
+      usage: ui — inputtext#1 — in menu m_speicher item 7
+      Original: 'Abgleichwerte programmieren'
+  - index: 451
+    type: string
+    value: Trim value
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_speicher item 7
+      Original: 'Abgleichwert'
+  - index: 485
+    type: string
+    value: Write trim values
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_speicher item 7
+      Original: 'Abgleichwerte schreiben'
+  - index: 488
+    type: string
+    value: "Count:      "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_speicher item 7
+      Original: 'Anzahl:      '
+  - index: 494
+    type: string
+    value: "Target:        "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_speicher item 7
+      Original: 'Soll:        '
+  - index: 500
+    type: string
+    value: "Actual without PZ :"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_speicher item 7
+      Original: 'Ist ohne PZ :'
+  - index: 506
+    type: string
+    value: "Result:    "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_speicher item 7
+      Original: 'Ergebnis:    '
+  - index: 541
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 557
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 572
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 592
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 597
+    type: string
+    value: < F3 >  Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 602
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 607
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 612
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 617
+    type: string
+    value: < F7 >  Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 622
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 627
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 632
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 637
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 642
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 657
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 685
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 699
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 713
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 741
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 755
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 770
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 784
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 800
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 815
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 830
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 845
+    type: string
+    value: Variant no.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Varianten Nr'
+  - index: 860
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus Index'
+  - index: 875
+    type: string
+    value: Data version
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Datenstand'
+  - index: 890
+    type: string
+    value: Coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierdaten'
+  - index: 902
+    type: string
+    value: ISN for EWS
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'ISN fuer EWS'
+  - index: 920
+    type: string
+    value: "Trim value:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Abgleichwert:'
+  - index: 934
+    type: string
+    value: "Trim flag:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Abgleichflag:'
+  - index: 948
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 960
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 965
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 970
+    type: string
+    value: < F3 >  Read shadow memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Shadowspeicher lesen'
+  - index: 975
+    type: string
+    value: < F4 >  Quick read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F4 >  Fehlerspeicher Quick lesen'
+  - index: 980
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 985
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 995
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1007
+    type: string
+    value: < F1 >  Read status digital values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Status Digitalwerte lesen'
+  - index: 1012
+    type: string
+    value: < F2 >  Status analog values 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Status Analogwerte 1'
+  - index: 1017
+    type: string
+    value: < F2 >  Status analog values 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Status Analogwerte 2'
+  - index: 1022
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1027
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1032
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Ende'
+  - index: 1037
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1047
+    type: string
+    value: Digital values 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_digital
+      Original: 'Digitalwerte 1'
+  - index: 1066
+    type: string
+    value: Input air conditioning
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 0
+      Original: 'Eingang Klimaanlage'
+  - index: 1070
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 0
+      Original: ' EIN  '
+  - index: 1071
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 0
+      Original: ' AUS  '
+  - index: 1074
+    type: string
+    value: Input A/C compressor
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 0
+      Original: 'Eingang Klimakompressor'
+  - index: 1078
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 0
+      Original: ' EIN  '
+  - index: 1079
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 0
+      Original: ' AUS  '
+  - index: 1084
+    type: string
+    value: Input gear position
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 1
+      Original: 'Eingang Fahrstufe'
+  - index: 1092
+    type: string
+    value: Cruise control main switch
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 1
+      Original: 'FGR-Hauptschalter'
+  - index: 1096
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 1
+      Original: ' EIN  '
+  - index: 1097
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 1
+      Original: ' AUS  '
+  - index: 1102
+    type: string
+    value: On +
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 2
+      Original: 'Ein +'
+  - index: 1106
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 2
+      Original: ' EIN  '
+  - index: 1107
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 2
+      Original: ' AUS  '
+  - index: 1110
+    type: string
+    value: "Cruise control cut-off "
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 2
+      Original: 'FGR-Abschaltung '
+  - index: 1114
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 2
+      Original: ' EIN  '
+  - index: 1115
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 2
+      Original: ' AUS  '
+  - index: 1118
+    type: string
+    value: Cruise control resume
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 2
+      Original: 'FGR-Wiederaufnahme'
+  - index: 1122
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 2
+      Original: ' EIN  '
+  - index: 1123
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 2
+      Original: ' AUS  '
+  - index: 1128
+    type: string
+    value: Input brake light switch
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 3
+      Original: 'Eingang Bremslichtschalter'
+  - index: 1132
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 3
+      Original: ' EIN  '
+  - index: 1133
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 3
+      Original: ' AUS  '
+  - index: 1136
+    type: string
+    value: Input brake test switch
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 3
+      Original: 'Eingang Bremstestschalter'
+  - index: 1140
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 3
+      Original: ' EIN  '
+  - index: 1141
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 3
+      Original: ' AUS  '
+  - index: 1146
+    type: string
+    value: Input pedal sensor
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 4
+      Original: 'Eingang Pedalwertgeber'
+  - index: 1150
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 4
+      Original: ' EIN  '
+  - index: 1151
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 4
+      Original: ' AUS  '
+  - index: 1154
+    type: string
+    value: Input diagnosis glow control unit
+    notes: |-
+      usage: ui — text#2 — in screen s_digital line 4
+      Original: 'Eingang Diagnose Glühzeitsteuergerät'
+  - index: 1158
+    type: string
+    value: " ON  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_digital line 4
+      Original: ' EIN  '
+  - index: 1159
+    type: string
+    value: " OFF  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_digital line 4
+      Original: ' AUS  '
+  - index: 1160
+    type: string
+    value: Analog values 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_analog1
+      Original: 'Analogwerte 1'
+  - index: 1174
+    type: string
+    value: Engine speed
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 0
+      Original: 'Motordrehzahl'
+  - index: 1191
+    type: string
+    value: Vehicle speed
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 0
+      Original: 'Fahrzeuggeschwindigkeit'
+  - index: 1211
+    type: string
+    value: Injection start target
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 1
+      Original: 'Spritzbeginn Soll'
+  - index: 1214
+    type: string
+    value: "[deg CA]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 1
+      Original: '[Grad KW]'
+  - index: 1228
+    type: string
+    value: Injection start actual
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 1
+      Original: 'Spritzbeginn Ist'
+  - index: 1231
+    type: string
+    value: "[deg CA]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 1
+      Original: '[Grad KW]'
+  - index: 1247
+    type: string
+    value: Current quantity
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 2
+      Original: 'Aktuelle Menge'
+  - index: 1250
+    type: string
+    value: "[mg/stroke]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 2
+      Original: '[mg/Hub]'
+  - index: 1264
+    type: string
+    value: Boost pressure
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 2
+      Original: 'Ladedruck'
+  - index: 1302
+    type: string
+    value: Control sleeve travel target
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 4
+      Original: 'Schieberweg Soll'
+  - index: 1319
+    type: string
+    value: Control sleeve travel actual
+    notes: |-
+      usage: ui — text#2 — in screen s_analog1 line 4
+      Original: 'Schieberweg Ist'
+  - index: 1334
+    type: string
+    value: Analog values 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_analog2
+      Original: 'Analogwerte 2'
+  - index: 1348
+    type: string
+    value: Battery voltage
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 0
+      Original: 'Batteriespannung'
+  - index: 1351
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 0
+      Original: '[Volt]'
+  - index: 1365
+    type: string
+    value: Air mass
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 0
+      Original: 'Luftmasse'
+  - index: 1384
+    type: string
+    value: Oil temperature
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 1
+      Original: 'Oeltemperatur'
+  - index: 1387
+    type: string
+    value: "[deg C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 1
+      Original: '[Grad C]'
+  - index: 1401
+    type: string
+    value: Coolant temperature
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 1
+      Original: 'Kühlmitteltemperatur'
+  - index: 1404
+    type: string
+    value: "[deg C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 1
+      Original: '[Grad C]'
+  - index: 1420
+    type: string
+    value: Fuel temperature
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 2
+      Original: 'Kraftstofftemperatur'
+  - index: 1423
+    type: string
+    value: "[deg C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 2
+      Original: '[Grad C]'
+  - index: 1437
+    type: string
+    value: Atmospheric pressure
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 2
+      Original: 'Atmosphärendruck'
+  - index: 1456
+    type: string
+    value: Target idle speed
+    notes: |-
+      usage: ui — text#2 — in screen s_analog2 line 3
+      Original: 'Soll-LL-Drehzahl'
+  - index: 1471
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Steuern'
+  - index: 1483
+    type: string
+    value: < F1 >  Activate 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Steuern 1'
+  - index: 1488
+    type: string
+    value: < F2 >  Activate 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Steuern 2'
+  - index: 1493
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1498
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 1508
+    type: string
+    value: Activate 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1
+      Original: 'Steuern 1'
+  - index: 1525
+    type: string
+    value: < F2 >  Injection timing valve
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F2 >  Ventil Spritzbeginn'
+  - index: 1530
+    type: string
+    value: < F3 >  EGR actuator
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F3 >  AGR-Steller'
+  - index: 1535
+    type: string
+    value: < F4 >  Glow plug relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F4 >  Vorglührelais'
+  - index: 1540
+    type: string
+    value: < F5 >  Diagnostic lamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F5 >  Diagnoselampe'
+  - index: 1545
+    type: string
+    value: < F6 >  Glow plug lamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F6 >  Vorglühlampe'
+  - index: 1550
+    type: string
+    value: < F7 >  A/C compressor relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F7 >  Relais Klimakompressor'
+  - index: 1555
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1560
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_1 line 0
+      Original: '< F10>  Zurück'
+  - index: 1570
+    type: string
+    value: Activate 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_2
+      Original: 'Steuern 2'
+  - index: 1582
+    type: string
+    value: < F1 >  Pre-supply pump
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_2 line 0
+      Original: '< F1 >  Vorförderpumpe'
+  - index: 1587
+    type: string
+    value: < F2 >  Engine mount
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_2 line 0
+      Original: '< F2 >  Motorlager'
+  - index: 1592
+    type: string
+    value: < F3 >  Cruise control main switch display
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_2 line 0
+      Original: '< F3 >  Anzeige FGR-Hauptschalter'
+  - index: 1597
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_2 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1602
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_2 line 0
+      Original: '< F10>  Zurück'
+  - index: 1612
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 1624
+    type: string
+    value: < F1 >  Read ROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F1 >  ROM lesen'
+  - index: 1629
+    type: string
+    value: < F2 >  Read RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F2 >  RAM lesen'
+  - index: 1634
+    type: string
+    value: < F6 >  Read EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F6 >  EEPROM lesen'
+  - index: 1639
+    type: string
+    value: < F7 >  Write calibration
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F7 >  Abgleich schreiben'
+  - index: 1644
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1649
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F10>  Zurück'
+  - index: 1659
+    type: string
+    value: Read ROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom
+      Original: 'ROM lesen'
+  - index: 1679
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Startadresse'
+  - index: 1693
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Anzahl'
+  - index: 1707
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Daten'
+  - index: 1726
+    type: string
+    value: Read RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram
+      Original: 'RAM lesen'
+  - index: 1738
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram line 0
+      Original: 'Startadresse'
+  - index: 1752
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram line 0
+      Original: 'Anzahl'
+  - index: 1766
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram line 0
+      Original: 'Daten'
+  - index: 1793
+    type: string
+    value: Read EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom
+      Original: 'EEPROM lesen'
+  - index: 1805
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom line 0
+      Original: 'Startadresse'
+  - index: 1819
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom line 0
+      Original: 'Anzahl'
+  - index: 1833
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom line 0
+      Original: 'Daten'
+  - index: 1874
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1876
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1877
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1878
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1879
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1880
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1882
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1905
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1906
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1907
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1908
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1909
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1910
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Activate 1
+    notes: "Original: 'Steuern 1'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Activate 2
+    notes: "Original: 'Steuern 2'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_1
+    slot: 3
+    value: EGR
+    notes: "Original: 'AGR'"
+  - kind: menu_item
+    parent: m_steuern_1
+    slot: 4
+    value: Glow rel.
+    notes: "Original: 'VG-Rel'"
+  - kind: menu_item
+    parent: m_steuern_1
+    slot: 5
+    value: Diag lamp
+    notes: "Original: 'Dia-Lampe'"
+  - kind: menu_item
+    parent: m_steuern_1
+    slot: 6
+    value: Glow lamp
+    notes: "Original: 'VG-Lampe'"
+  - kind: menu_item
+    parent: m_steuern_1
+    slot: 7
+    value: A/C rel.
+    notes: "Original: 'Rel.-K'"
+  - kind: menu_item
+    parent: m_steuern_1
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_1
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_2
+    slot: 1
+    value: Fuel pump
+    notes: "Original: 'EKP'"
+  - kind: menu_item
+    parent: m_steuern_2
+    slot: 2
+    value: MOUNT
+    notes: "Original: 'LAGER'"
+  - kind: menu_item
+    parent: m_steuern_2
+    slot: 3
+    value: Cruise
+    notes: "Original: 'FGR'"
+  - kind: menu_item
+    parent: m_steuern_2
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_2
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 7
+    value: Calibr.
+    notes: "Original: 'Abgleich'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_digital
+    slot: 0
+    value: Input A/C, A/C compressor
+    notes: "Original: 'Eingang Klimaanlage, Klimakompressor'"
+  - kind: line
+    parent: s_digital
+    slot: 1
+    value: Input gear position, cruise control main switch
+    notes: "Original: 'Eingang Fahrstufe, FGR-Hauptschalter'"
+  - kind: line
+    parent: s_digital
+    slot: 2
+    value: Input gear position, cruise control main switch
+    notes: "Original: 'Eingang Fahrstufe, FGR-Hauptschalter'"
+  - kind: line
+    parent: s_digital
+    slot: 3
+    value: Input brake light switch, input brake test switch
+    notes: "Original: 'Eingang Bremslichtschalter, Eingang Bremstestschalter'"
+  - kind: line
+    parent: s_digital
+    slot: 4
+    value: Input PWG, input glow plug ECU diagnosis
+    notes: "Original: 'Eingang PWG, Eingang Diagnose Glühzeitsteuergerät'"
+  - kind: line
+    parent: s_analog1
+    slot: 0
+    value: Engine speed, vehicle speed
+    notes: "Original: 'Motordrehzahl, Fahrzeuggeschwindigkeit'"
+  - kind: line
+    parent: s_analog1
+    slot: 1
+    value: Injection start target, injection start actual
+    notes: "Original: 'Spritzbeginn Soll, Spritzbeginn Ist'"
+  - kind: line
+    parent: s_analog1
+    slot: 2
+    value: Current quantity, boost pressure
+    notes: "Original: 'Aktuelle Menge, Ladedruck'"
+  - kind: line
+    parent: s_analog1
+    slot: 4
+    value: Control sleeve travel target, control sleeve travel actual
+    notes: "Original: 'Schieberweg Soll, Schieberweg Ist'"
+  - kind: line
+    parent: s_analog2
+    slot: 0
+    value: Battery voltage, air mass
+    notes: "Original: 'Batteriespannung, Luftmasse'"
+  - kind: line
+    parent: s_analog2
+    slot: 1
+    value: Oil temperature, coolant temperature
+    notes: "Original: 'Oeltemperatur, Kühlmitteltemperatur'"
+  - kind: line
+    parent: s_analog2
+    slot: 2
+    value: Fuel temperature atmospheric pressure
+    notes: "Original: 'Kraftstofftemperatur Atmosphärendruck'"
+  - kind: line
+    parent: s_analog2
+    slot: 3
+    value: Target idle speed
+    notes: "Original: 'Soll-LL-Drehzahl'"

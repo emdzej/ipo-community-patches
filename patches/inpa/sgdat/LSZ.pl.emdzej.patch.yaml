@@ -1,0 +1,5538 @@
+inpax_patch_version: 1
+original:
+  name: LSZ.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 1939fd15976cd560a00548d373ed7eb75d2a005a96a588a846700a71070980ea
+target_encoding: cp1252
+description: |-
+  Polish translation of LSZ.IPO, the INPA script for the E46 light switch centre (LSZ): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:22.340Z
+patches:
+  - index: 8
+    type: string
+    value: Wlacznik swiatel postojowych
+    notes: |-
+      usage: ui — ftextout#0 — in function __inpa_startup__
+      Original: 'Schalter Standlicht'
+  - index: 23
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 54
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_main item 7
+      Original: 'Speicher lesen'
+  - index: 55
+    type: string
+    value: "Dostepny zakres pamieci 0000 do FFFF. "
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main item 7
+      Original: 'Lesbarer Speicherbereich 0000 bis FFFF. '
+  - index: 56
+    type: string
+    value: Zakres od 0D61 do 0D98 jest zablokowany!
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main item 7
+      Original: 'Der Bereich von 0D61 bis 0D98 ist gesperrt!'
+  - index: 116
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 125
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 128
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 147
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 160
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 163
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 176
+    type: string
+    value: Odczyt pamieci informacyjnej
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 179
+    type: string
+    value: Odczyt pamieci informacyjnej ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Informationsspeicher wird gelesen! ... bitte warten'
+  - index: 198
+    type: string
+    value: Odczyt pamieci informacyjnej
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 222
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 225
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 238
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 250
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler_e83
+      Original: 'Fehlerspeicher'
+  - index: 259
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 262
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 281
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_e83 item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 294
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 297
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 310
+    type: string
+    value: Odczyt pamieci informacyjnej
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 313
+    type: string
+    value: Odczyt pamieci informacyjnej ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 3
+      Original: 'Der Informationsspeicher wird gelesen! ... bitte warten'
+  - index: 332
+    type: string
+    value: Odczyt pamieci informacyjnej
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_e83 item 3
+      Original: 'Informationsspeicher lesen'
+  - index: 345
+    type: string
+    value: Kasowanie pamieci info
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 4
+      Original: 'Infospeicher löschen'
+  - index: 348
+    type: string
+    value: Pamiec info zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 4
+      Original: 'Der Infospeicher wurde gelöscht!'
+  - index: 373
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_e83 item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 376
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_e83 item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 389
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_e83 item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 401
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 447
+    type: string
+    value: Wersja ECE
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_status item 2
+      Original: 'ECE-Ausführung'
+  - index: 449
+    type: string
+    value: Wersja US
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_status item 2
+      Original: 'US-Ausführung'
+  - index: 451
+    type: string
+    value: nieznany wariant krajowy pojazdu
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_status item 2
+      Original: 'unbekannte Fahrzeug-Laendervariante'
+  - index: 523
+    type: string
+    value: Odczyt kodowania
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_code_main
+      Original: 'Codierungen lesen'
+  - index: 548
+    type: string
+    value: Wprowadz numer bloku
+    notes: |-
+      usage: ui — inputint#1 — in menu m_code_main item 3
+      Original: 'Werteeingabe Blocknummer'
+  - index: 549
+    type: string
+    value: Prosze podac wartosc od 0 do 16
+    notes: |-
+      usage: ui — inputint#2 — in menu m_code_main item 3
+      Original: 'Bitte einen Wert zwischen 0 und 16 eingeben'
+  - index: 571
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 578
+    type: string
+    value: Wybor
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 2
+      Original: 'Auswahl'
+  - index: 579
+    type: string
+    value: Prosze najpierw dokonac wyboru!
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 2
+      Original: 'Bitte zunächst Auswahl treffen!'
+  - index: 592
+    type: string
+    value: Kasowanie licznika godzin pracy
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_auswahl_bsz
+      Original: 'Betriebsstundenzähler löschen'
+  - index: 606
+    type: string
+    value: Wykonaj autotest
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_test
+      Original: 'Selbsttest ausführen'
+  - index: 615
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 631
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 648
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 658
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 682
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 687
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 692
+    type: string
+    value: < F3 >  Dane kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierdaten'
+  - index: 697
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 702
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 707
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 712
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 717
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 722
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 727
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 732
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 737
+    type: string
+    value: <Shift> + < F2 >  Wariant urzadzenia / dane producenta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F2 >  Gerätevariante / Herstellerdaten'
+  - index: 742
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 747
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 752
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 757
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 771
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 785
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 799
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 819
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 833
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 847
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 861
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 876
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 890
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 906
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 923
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 940
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 957
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 974
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 991
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1008
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1025
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1035
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1059
+    type: string
+    value: Odczyt danych kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main
+      Original: 'Codierdaten auslesen'
+  - index: 1066
+    type: string
+    value: < F1 >  Blok danych kodowania 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F1 >  Codierdatenblock 1'
+  - index: 1071
+    type: string
+    value: < F2 >  ogolne dane kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F2 >  allgemeine Codierdaten'
+  - index: 1076
+    type: string
+    value: < F3 >  Zrzut hex danych kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F3 >  Hexdump der Codierdaten'
+  - index: 1081
+    type: string
+    value: < F4 >  Numer nadwozia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F4 >  Fahrgestellnummer'
+  - index: 1086
+    type: string
+    value: < F5 >  Dane SIA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F5 >  SIA-Daten'
+  - index: 1091
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1096
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1101
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '< F10>  Zurück'
+  - index: 1106
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1111
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1120
+    type: string
+    value: "Zrzut hex danych kodowania:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_hex
+      Original: 'Hexdump der Codierdaten:'
+  - index: 1131
+    type: string
+    value: "odczytany blok: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_hex
+      Original: 'ausgelesener Block: '
+  - index: 1136
+    type: string
+    value: "zadany blok: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_hex
+      Original: 'angeforderter Block: '
+  - index: 1149
+    type: string
+    value: "Odczyt numeru nadwozia: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_fg
+      Original: 'Fahrgestellnummer lesen: '
+  - index: 1158
+    type: string
+    value: "odczytany numer nadwozia:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_fg
+      Original: 'ausgelesene Fahrgestellnummer:'
+  - index: 1172
+    type: string
+    value: "Odczyt danych SIA: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'SIA-Daten lesen: '
+  - index: 1181
+    type: string
+    value: "odczytany numer nadwozia:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'ausgelesene Fahrgestellnummer:'
+  - index: 1193
+    type: string
+    value: "odczytany przebieg [100 km]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'ausgelesene Wegstrecke [100 km]:'
+  - index: 1205
+    type: string
+    value: "odczytany licznik litrow SI:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'ausgelesener SI-Literzaehler:'
+  - index: 1217
+    type: string
+    value: "ostatni serwis oleju przy [100 km]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'letzter Ölservice bei [100 km]:'
+  - index: 1229
+    type: string
+    value: "licznik przegladu czasowego SI [dni SI]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'SI-Zeitinspektionszähler [SI-Tage]:'
+  - index: 1243
+    type: string
+    value: "ostatni serwis: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'letzter Service war: '
+  - index: 1249
+    type: string
+    value: Wymiana oleju
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'Ölservice'
+  - index: 1254
+    type: string
+    value: Przeglad
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_sia
+      Original: 'Inspektion'
+  - index: 1261
+    type: string
+    value: "Odczyt kodowania funkcji: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Funktionscodierung lesen: '
+  - index: 1272
+    type: string
+    value: "Komunikaty bledow: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fehlermeldungen: '
+  - index: 1279
+    type: string
+    value: "Swiatla postojowe przod: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Standlicht vorn: '
+  - index: 1286
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1287
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1290
+    type: string
+    value: "Swiatla postojowe tyl: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Standlicht hinten: '
+  - index: 1297
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1298
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1301
+    type: string
+    value: "Swiatla mijania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Abblendlicht: '
+  - index: 1308
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1309
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1312
+    type: string
+    value: "Swiatla drogowe: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fernlicht: '
+  - index: 1319
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1320
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1323
+    type: string
+    value: "Tylne swiatlo przeciwmgielne lewe: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Nebelschlußleuchte links: '
+  - index: 1330
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1331
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1334
+    type: string
+    value: "Tylne swiatlo przeciwmgielne prawe: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Nebelschlußleuchte rechts: '
+  - index: 1341
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1342
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1345
+    type: string
+    value: "wszystkie swiatla stopu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'alle Bremslichter: '
+  - index: 1352
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1353
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1356
+    type: string
+    value: "Srodkowe swiatlo stopu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Bremslicht mitte: '
+  - index: 1363
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1364
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1367
+    type: string
+    value: "Oswietlenie tablicy rej.: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Kennzeichenlicht: '
+  - index: 1374
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1375
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1378
+    type: string
+    value: "Wlacznik swiatel stopu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Bremslichtschalter: '
+  - index: 1385
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1386
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1389
+    type: string
+    value: "Przyczepa: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Anhänger: '
+  - index: 1396
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 0
+      Original: 'ein '
+  - index: 1397
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 0
+      Original: 'aus '
+  - index: 1398
+    type: string
+    value: "Wlacznik kontroli swiatel jazdy: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Schalter Fahrlichtkontrolle: '
+  - index: 1405
+    type: string
+    value: "Kontrola na zimno dla:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Kaltüberwachung für:'
+  - index: 1412
+    type: string
+    value: "Obwod swiatel mijania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Abblendlichtkreis: '
+  - index: 1419
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1420
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1423
+    type: string
+    value: "Obwod swiatel drogowych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Fernlichtkreis: '
+  - index: 1430
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1431
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1434
+    type: string
+    value: "Swiatlo stopu lewe / prawe: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Bremslicht links / rechts: '
+  - index: 1441
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1442
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1445
+    type: string
+    value: "Tylne swiatlo przeciwmgielne: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Nebelschlußlicht: '
+  - index: 1452
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1453
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1456
+    type: string
+    value: "Kierunkowskaz przod: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Blinker vorn: '
+  - index: 1463
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1464
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1467
+    type: string
+    value: "Kierunkowskaz tyl: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Blinker hinten: '
+  - index: 1474
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1475
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1478
+    type: string
+    value: "Swiatla postojowe przod: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Standlicht vorn: '
+  - index: 1485
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1486
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1489
+    type: string
+    value: "Swiatla postojowe tyl: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Standlicht hinten: '
+  - index: 1496
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1497
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1500
+    type: string
+    value: "Oswietlenie tablicy rej.: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Kennzeichenlicht: '
+  - index: 1507
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 1
+      Original: 'ein '
+  - index: 1508
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 1
+      Original: 'aus '
+  - index: 1509
+    type: string
+    value: "Okres kontroli na zimno [s]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Periodendauer der Kaltüberwachung [sec]:'
+  - index: 1523
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Bremslichtschalter'
+  - index: 1528
+    type: string
+    value: "Blad wlacznika swiatel stopu zglaszany:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Bremslichtschalterfehler wird gemeldet:'
+  - index: 1537
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 2
+      Original: 'ein '
+  - index: 1538
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 2
+      Original: 'aus '
+  - index: 1539
+    type: string
+    value: "2. wlacznik swiatel stopu odpytywany:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: '2. Bremslichtschalter wird abgefragt:'
+  - index: 1548
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 2
+      Original: 'ein '
+  - index: 1549
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 2
+      Original: 'aus '
+  - index: 1550
+    type: string
+    value: "Prog przyspieszenia dla kontroli BLS [m/(s*s)]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Beschleunigungsschwellwert für BLS-Überwachung [m/(sec*sec)]:'
+  - index: 1562
+    type: string
+    value: "Czas do zgloszenia bledu wlacznika stopu [s]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Wartezeit bis Bremslichtschalterfehlermeldung [sec]:'
+  - index: 1576
+    type: string
+    value: Wartosci graniczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Grenzwerte'
+  - index: 1583
+    type: string
+    value: "Prog wylaczenia swiatel postojowych i parkingowych [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Abschaltschwellwert für Stand- und Parklicht [Volt]: '
+  - index: 1596
+    type: string
+    value: "Okres kontroli na zimno [s]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Periodendauer der Kaltüberwachung [s]: '
+  - index: 1608
+    type: string
+    value: "Licznik filtrowania dla wykrycia bledu [liczba]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Entprellzahl für Fehlererkennung [Anzahl]: '
+  - index: 1619
+    type: string
+    value: Kodowanie zacisku 58g
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Codierungen zu Klemme 58g'
+  - index: 1626
+    type: string
+    value: "Przyrost wypelnienia zac. 58g przy min. sciemniaczu i Ubatt 14 V [%]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Tastverhältniszuwachs Kl58g bei Dimmerstellung minimal und Ubatt 14 Volt [%]: '
+  - index: 1638
+    type: string
+    value: "Przyrost wypelnienia na zacisku 58g przy max. sciemniaczu i Ubatt 14 V [%]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Tastverhältniszuwachs an Klemme 58g bei Dimmerstellung maximal und Ubatt 14 Volt [%]: '
+  - index: 1650
+    type: string
+    value: "Prog zmiany sciemniacza dla komunikatu I-/K-Bus [st.]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Schwellwert der Dimmeränderung für I-/K-Bus-Meldung [Grad]: '
+  - index: 1662
+    type: string
+    value: Funkcje specjalne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 5
+      Original: 'Sonderfunktionen'
+  - index: 1667
+    type: string
+    value: "przyciemnione kierunkowskazy przy uszkodzonym swietle postojowym:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 5
+      Original: 'gedimmte Blinker für defektes Standlicht:'
+  - index: 1676
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 5
+      Original: 'ein '
+  - index: 1677
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 5
+      Original: 'aus '
+  - index: 1678
+    type: string
+    value: "Kasowanie licznika godzin pracy po wymianie uszkodzonej zarowki:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 5
+      Original: 'Löschung Betriebsstundenzähler bei Ersatz der defekten Lampe:'
+  - index: 1687
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 5
+      Original: 'ein '
+  - index: 1688
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 5
+      Original: 'aus '
+  - index: 1691
+    type: string
+    value: Czasy przelaczania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Schaltzeiten'
+  - index: 1696
+    type: string
+    value: "Czas funkcji 'follow-me-home' [s]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Dauer der ´follow-me-home´-Schaltung [s]:'
+  - index: 1708
+    type: string
+    value: "Czas wlaczenia przyciemnionych kierunkowskazow przod [%]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Einschaltzeit gedimmte Blinker vorn [%]:'
+  - index: 1720
+    type: string
+    value: "Czas wlaczenia przyciemnionego swiatla stopu [%]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Einschaltzeit gedimmtes Bremslicht [%]:'
+  - index: 1732
+    type: string
+    value: "Okres przyciemniania kierunkowskaz / stop [ms]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Periodendauer Dimmung Blinker / Bremslicht [ms]:'
+  - index: 1744
+    type: string
+    value: "Czas wlaczenia przyciemnionych swiatel mijania [%]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Einschaltzeit gedimmtes Abblendlicht [%]:'
+  - index: 1756
+    type: string
+    value: "Okres przyciemniania swiatel mijania [ms]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Periodendauer Dimmung Abblendlicht [ms]:'
+  - index: 1768
+    type: string
+    value: "minimalny czas wygaszenia swiatel postojowych [ms]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'minimale Austastzeit für Standlicht [ms]:'
+  - index: 1782
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Sonstiges'
+  - index: 1789
+    type: string
+    value: "Podwojny impuls migania (awaryjne): "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Doppelblinkimpuls (Warnblinken): '
+  - index: 1796
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 7
+      Original: 'ein '
+  - index: 1797
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 7
+      Original: 'aus '
+  - index: 1800
+    type: string
+    value: "Czas odpytywania modulu przyczepy w trybie stop [ms]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Abfragezeit des Anhängermoduls im Stop-Modus [ms]: '
+  - index: 1810
+    type: string
+    value: "Czas cyklu telegramu statusu K-Bus jak E38/E39:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Zykluszeit K-Bus-Statustelegramm wie E38/E39:'
+  - index: 1819
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_code line 7
+      Original: 'ein '
+  - index: 1820
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_code line 7
+      Original: 'aus '
+  - index: 1821
+    type: string
+    value: "Odczyt kodowania krajowego i indeksu kodowania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Ländercodierung und Codierindex lesen: '
+  - index: 1833
+    type: string
+    value: "Wariant krajowy: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Ländervariante: '
+  - index: 1845
+    type: string
+    value: "Indeks kodowania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Codierindex: '
+  - index: 1857
+    type: string
+    value: "Wariant kodowania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_block_1
+      Original: 'Codiervariante: '
+  - index: 1868
+    type: string
+    value: Rezerwa dla kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_todo
+      Original: 'Vorhaltung fuer Codierung'
+  - index: 1873
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben
+      Original: 'Speicher lesen'
+  - index: 1890
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Startadresse'
+  - index: 1904
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Daten'
+  - index: 1924
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1936
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1941
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1946
+    type: string
+    value: < F3 >  Odczyt pamieci info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Infospeicher lesen'
+  - index: 1951
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1956
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1961
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1966
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83
+      Original: 'Fehlerspeicher'
+  - index: 1978
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1983
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1988
+    type: string
+    value: < F3 >  Odczyt pamieci info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F3 >  Infospeicher lesen'
+  - index: 1993
+    type: string
+    value: < F4 >  Kasowanie pamieci info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F4 >  Infospeicher löschen'
+  - index: 1998
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 2003
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '< F10>  Zurück'
+  - index: 2008
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler_e83 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2013
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 2025
+    type: string
+    value: < F1 >  Odczyt wejsc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Eingänge lesen'
+  - index: 2030
+    type: string
+    value: < F2 >  Odczyt wyjsc i LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Ausgänge und LWR lesen'
+  - index: 2035
+    type: string
+    value: < F3 >  Usterki oswietlenia przyczepy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Defektmeldungen Anhänger-Beleuchtung'
+  - index: 2040
+    type: string
+    value: < F4 >  Wynik autotestu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Ergebnis Selbsttest'
+  - index: 2045
+    type: string
+    value: < F5 >  Odczyt licznika godzin pracy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Betriebsstundenzähler lesen'
+  - index: 2050
+    type: string
+    value: <Shift> + < F5 >  Kasowanie licznika godzin pracy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F5 >  Betriebsstundenzähler löschen'
+  - index: 2055
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2060
+    type: string
+    value: <Shift> + < F8>  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8>  Gesamt'
+  - index: 2065
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2070
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Zurück'
+  - index: 2075
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2080
+    type: string
+    value: Odczyt statusu wejsc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in
+      Original: 'Status Eingänge lesen'
+  - index: 2100
+    type: string
+    value: Przelacznik kierunkowskazow / swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 2105
+    type: string
+    value: "Przelacznik kierunkowskazow: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Blinkerschalter: '
+  - index: 2110
+    type: string
+    value: Zwarcie => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Kurzschluß => -'
+  - index: 2115
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'links'
+  - index: 2120
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'rechts'
+  - index: 2125
+    type: string
+    value: Pozycja spoczynkowa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Ruhelage'
+  - index: 2134
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2135
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2140
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2141
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2146
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2147
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2152
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2153
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2154
+    type: string
+    value: Napiecie na przelaczniku [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Spannung am Schalter [Volt]'
+  - index: 2168
+    type: string
+    value: "Przelacznik swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Abblendschalter: '
+  - index: 2173
+    type: string
+    value: Zwarcie => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Kurzschluß => -'
+  - index: 2178
+    type: string
+    value: Swiatla drogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Fernlicht'
+  - index: 2183
+    type: string
+    value: Sygnal swietlny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Lichthupe'
+  - index: 2188
+    type: string
+    value: Pozycja spoczynkowa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Ruhelage'
+  - index: 2197
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2198
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2203
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2204
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2209
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2210
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2215
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 0
+      Original: 'ein '
+  - index: 2216
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 0
+      Original: 'aus '
+  - index: 2217
+    type: string
+    value: "Napiecie na przelaczniku [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 0
+      Original: 'Spannung am Schalter [Volt]:'
+  - index: 2238
+    type: string
+    value: Wlacznik swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Lichtschalter'
+  - index: 2243
+    type: string
+    value: "Wlacznik swiatel postojowych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Schalter Standlicht: '
+  - index: 2252
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2253
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2254
+    type: string
+    value: "Wlacznik swiatel mijania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 2263
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2264
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2267
+    type: string
+    value: "Przycisk swiatel przeciwmgielnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 2274
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2275
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2278
+    type: string
+    value: "Przycisk tylnego swiatla przeciwmgielnego: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 2285
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 1
+      Original: 'ein '
+  - index: 2286
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 1
+      Original: 'aus '
+  - index: 2294
+    type: string
+    value: inne przelaczniki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 2
+      Original: 'sonstige Schalter'
+  - index: 2299
+    type: string
+    value: "Wlacznik swiatel stopu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 2
+      Original: 'Schalter Bremslicht: '
+  - index: 2308
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 2
+      Original: 'ein '
+  - index: 2309
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 2
+      Original: 'aus '
+  - index: 2312
+    type: string
+    value: "Wlacznik swiatel awaryjnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 2
+      Original: 'Schalter Warnblinklicht: '
+  - index: 2319
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 2
+      Original: 'ein '
+  - index: 2320
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 2
+      Original: 'aus '
+  - index: 2323
+    type: string
+    value: Stany zaciskow i napiecia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Klemmenstati und Spannungen'
+  - index: 2330
+    type: string
+    value: "Zacisk R: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Klemme R: '
+  - index: 2337
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 3
+      Original: 'ein '
+  - index: 2338
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 3
+      Original: 'aus '
+  - index: 2341
+    type: string
+    value: "Zacisk 15: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Klemme 15: '
+  - index: 2348
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 3
+      Original: 'ein '
+  - index: 2349
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 3
+      Original: 'aus '
+  - index: 2352
+    type: string
+    value: "Napiecie akumulatora [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 3
+      Original: 'Batteriespannung [Volt]: '
+  - index: 2366
+    type: string
+    value: Sciemniacz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Dimmer'
+  - index: 2373
+    type: string
+    value: "Napiecie wejsciowe sciemniacza [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Eingangsspannung Dimmer [Volt]: '
+  - index: 2385
+    type: string
+    value: "Napiecie wejsciowe fotokomorki: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Eingangsspannung Fotozelle: '
+  - index: 2409
+    type: string
+    value: "Przyciemnianie podswietlenia wlacznika: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Dimmung Lichtschalterbeleuchtung: '
+  - index: 2421
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 4
+      Original: 'ein '
+  - index: 2422
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 4
+      Original: 'aus '
+  - index: 2423
+    type: string
+    value: "Przyciemnianie zacisku 58g: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 4
+      Original: 'Dimmung Klemme 58g: '
+  - index: 2432
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 4
+      Original: 'ein '
+  - index: 2433
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 4
+      Original: 'aus '
+  - index: 2436
+    type: string
+    value: Alarm zderzenia i DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'Crash- und DWA-Alarm'
+  - index: 2441
+    type: string
+    value: Swiatla awaryjne po zderzeniu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'Crash-Warnblinken'
+  - index: 2450
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2451
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2452
+    type: string
+    value: Swiatla awaryjne DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA-Warnblinken'
+  - index: 2461
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2462
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2463
+    type: string
+    value: Miganie swiatel mijania DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA-Abblendlicht-Warnblinken'
+  - index: 2472
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2473
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2474
+    type: string
+    value: Miganie swiatel drogowych DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA-Fernlicht-Warnblinken'
+  - index: 2483
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2484
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2485
+    type: string
+    value: Czujnik zderzenia aktywny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'Crash-Sensor aktiv'
+  - index: 2494
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2495
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2496
+    type: string
+    value: DWA wyzwolony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in line 5
+      Original: 'DWA hat ausgelöst'
+  - index: 2505
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in line 5
+      Original: 'ein '
+  - index: 2506
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in line 5
+      Original: 'aus '
+  - index: 2507
+    type: string
+    value: Odczyt statusu wejsc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC
+      Original: 'Status Eingänge lesen'
+  - index: 2527
+    type: string
+    value: Przelacznik kierunkowskazow / swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 2532
+    type: string
+    value: "Przelacznik kierunkowskazow: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Blinkerschalter: '
+  - index: 2537
+    type: string
+    value: Zwarcie => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Kurzschluß => -'
+  - index: 2542
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'links'
+  - index: 2547
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'rechts'
+  - index: 2552
+    type: string
+    value: Pozycja spoczynkowa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Ruhelage'
+  - index: 2561
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2562
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2567
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2568
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2573
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2574
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2579
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2580
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2581
+    type: string
+    value: Napiecie na przelaczniku [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Spannung am Schalter [Volt]'
+  - index: 2595
+    type: string
+    value: "Przelacznik swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Abblendschalter: '
+  - index: 2600
+    type: string
+    value: Zwarcie => -
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Kurzschluß => -'
+  - index: 2605
+    type: string
+    value: Swiatla drogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Fernlicht'
+  - index: 2610
+    type: string
+    value: Sygnal swietlny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Lichthupe'
+  - index: 2615
+    type: string
+    value: Pozycja spoczynkowa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Ruhelage'
+  - index: 2624
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2625
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2630
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2631
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2636
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2637
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2642
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 0
+      Original: 'ein '
+  - index: 2643
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 0
+      Original: 'aus '
+  - index: 2644
+    type: string
+    value: "Napiecie na przelaczniku [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 0
+      Original: 'Spannung am Schalter [Volt]:'
+  - index: 2667
+    type: string
+    value: Wlacznik swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Lichtschalter'
+  - index: 2672
+    type: string
+    value: "Wlacznik swiatel postojowych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Standlicht: '
+  - index: 2683
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2684
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2687
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2688
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2689
+    type: string
+    value: "Wlacznik swiatel mijania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 2698
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2699
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2700
+    type: string
+    value: "Wlacznik FLC: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter FLC: '
+  - index: 2709
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2710
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2714
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2715
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2718
+    type: string
+    value: "Przycisk swiatel przeciwmgielnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 2725
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2726
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2729
+    type: string
+    value: "Przycisk tylnego swiatla przeciwmgielnego: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 2736
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2737
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2738
+    type: string
+    value: inne przelaczniki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'sonstige Schalter'
+  - index: 2743
+    type: string
+    value: "Wlacznik swiatel stopu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Bremslicht: '
+  - index: 2752
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2753
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2756
+    type: string
+    value: "Wlacznik swiatel awaryjnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 1
+      Original: 'Schalter Warnblinklicht: '
+  - index: 2763
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 1
+      Original: 'ein '
+  - index: 2764
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 1
+      Original: 'aus '
+  - index: 2772
+    type: string
+    value: Stany zaciskow i napiecia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Klemmenstati und Spannungen'
+  - index: 2779
+    type: string
+    value: "Zacisk R: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Klemme R: '
+  - index: 2786
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 2
+      Original: 'ein '
+  - index: 2787
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 2
+      Original: 'aus '
+  - index: 2790
+    type: string
+    value: "Zacisk 15: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Klemme 15: '
+  - index: 2797
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 2
+      Original: 'ein '
+  - index: 2798
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 2
+      Original: 'aus '
+  - index: 2801
+    type: string
+    value: "Napiecie akumulatora [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 2
+      Original: 'Batteriespannung [Volt]: '
+  - index: 2815
+    type: string
+    value: Sciemniacz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Dimmer'
+  - index: 2822
+    type: string
+    value: "Napiecie wejsciowe sciemniacza [V]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Eingangsspannung Dimmer [Volt]: '
+  - index: 2834
+    type: string
+    value: "Napiecie wejsciowe fotokomorki: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Eingangsspannung Fotozelle: '
+  - index: 2848
+    type: string
+    value: "Przyciemnianie podswietlenia wlacznika: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Dimmung Lichtschalterbeleuchtung: '
+  - index: 2857
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 3
+      Original: 'ein '
+  - index: 2858
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 3
+      Original: 'aus '
+  - index: 2859
+    type: string
+    value: "Przyciemnianie zacisku 58g: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 3
+      Original: 'Dimmung Klemme 58g: '
+  - index: 2868
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 3
+      Original: 'ein '
+  - index: 2869
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 3
+      Original: 'aus '
+  - index: 2877
+    type: string
+    value: Alarm zderzenia i DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'Crash- und DWA-Alarm'
+  - index: 2882
+    type: string
+    value: Swiatla awaryjne po zderzeniu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'Crash-Warnblinken'
+  - index: 2891
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2892
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2893
+    type: string
+    value: Swiatla awaryjne DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA-Warnblinken'
+  - index: 2902
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2903
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2904
+    type: string
+    value: Miganie swiatel mijania DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA-Abblendlicht-Warnblinken'
+  - index: 2913
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2914
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2915
+    type: string
+    value: Miganie swiatel drogowych DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA-Fernlicht-Warnblinken'
+  - index: 2924
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2925
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2926
+    type: string
+    value: Czujnik zderzenia aktywny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'Crash-Sensor aktiv'
+  - index: 2935
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2936
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2937
+    type: string
+    value: DWA wyzwolony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_in_FLC line 4
+      Original: 'DWA hat ausgelöst'
+  - index: 2946
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_in_FLC line 4
+      Original: 'ein '
+  - index: 2947
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_in_FLC line 4
+      Original: 'aus '
+  - index: 2948
+    type: string
+    value: Odczyt statusu wyjsc/LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 2953
+    type: string
+    value: E46/2,3,C i E46/4 przed PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01
+      Original: 'E46/2,3,C und E46/4 vor PU 09.01'
+  - index: 2973
+    type: string
+    value: Wyjscia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 2978
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 2983
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 2988
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3151
+    type: string
+    value: Wyjscia boczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 3188
+    type: string
+    value: Srodek gora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'Mitte oben'
+  - index: 3197
+    type: string
+    value: Wyjscia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 3202
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 3207
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3212
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 3351
+    type: string
+    value: Srodek dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 1
+      Original: 'Mitte unten'
+  - index: 3363
+    type: string
+    value: "Czujniki obciazenia reczna LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 3368
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 3384
+    type: string
+    value: "Wyjscie regulacji zasiegu swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 3391
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E464vPU01 line 2
+      Original: 'ein '
+  - index: 3392
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E464vPU01 line 2
+      Original: 'aus '
+  - index: 3395
+    type: string
+    value: "Czujniki obciazenia automatyczna LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 3400
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 3414
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 3429
+    type: string
+    value: "Regulacja zasiegu swiatel zle zakodowana                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 3434
+    type: string
+    value: Regulacja zasiegu swiatel jest zle zakodowana !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 3440
+    type: string
+    value: Czujniki obciazenia LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 3445
+    type: string
+    value: Czujniki obciazenia NIE zamontowane !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464vPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 3450
+    type: string
+    value: Odczyt statusu wyjsc/LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unkodiert
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 3455
+    type: string
+    value: Sterownik niezakodowany / stan fabryczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unkodiert
+      Original: 'Steuergerät unkodiert / Auslieferzustand'
+  - index: 3460
+    type: string
+    value: wyswietlenie statusu niemozliwe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unkodiert
+      Original: 'keine Statusanzeige möglich'
+  - index: 3469
+    type: string
+    value: Odczyt statusu wyjsc/LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 3474
+    type: string
+    value: E46/4 po PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01
+      Original: 'E46/4 nach PU 09.01'
+  - index: 3494
+    type: string
+    value: Wyjscia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 3499
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 3504
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 3509
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3672
+    type: string
+    value: Wyjscia boczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 3705
+    type: string
+    value: Wyjscia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 3710
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 3715
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 3720
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 3729
+    type: string
+    value: Srodek gora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'Mitte oben'
+  - index: 3898
+    type: string
+    value: Srodek dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 1
+      Original: 'Mitte unten'
+  - index: 3910
+    type: string
+    value: "Czujniki obciazenia reczna LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 3915
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 3931
+    type: string
+    value: "Wyjscie regulacji zasiegu swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 3938
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E464nPU01 line 2
+      Original: 'ein '
+  - index: 3939
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E464nPU01 line 2
+      Original: 'aus '
+  - index: 3942
+    type: string
+    value: "Czujniki obciazenia automatyczna LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 3947
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 3961
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 3976
+    type: string
+    value: "Regulacja zasiegu swiatel zle zakodowana                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 3981
+    type: string
+    value: Regulacja zasiegu swiatel jest zle zakodowana !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 3987
+    type: string
+    value: Czujniki obciazenia LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 3992
+    type: string
+    value: Czujniki obciazenia NIE zamontowane !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E464nPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 3997
+    type: string
+    value: Odczyt statusu wyjsc/LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 4002
+    type: string
+    value: E46/5 przed PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01
+      Original: 'E46/5 vor PU 09.01'
+  - index: 4022
+    type: string
+    value: Wyjscia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 4027
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 4032
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 4037
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4236
+    type: string
+    value: Wyjscia boczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 4269
+    type: string
+    value: Wyjscia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 4274
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 4279
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4284
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 4293
+    type: string
+    value: Srodek gora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'Mitte oben'
+  - index: 4408
+    type: string
+    value: Srodek dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 1
+      Original: 'Mitte unten'
+  - index: 4425
+    type: string
+    value: "Czujniki obciazenia reczna LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 4430
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 4446
+    type: string
+    value: "Wyjscie regulacji zasiegu swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 4453
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E465vPU01 line 2
+      Original: 'ein '
+  - index: 4454
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E465vPU01 line 2
+      Original: 'aus '
+  - index: 4457
+    type: string
+    value: "Czujniki obciazenia automatyczna LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 4462
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 4476
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 4491
+    type: string
+    value: "Regulacja zasiegu swiatel zle zakodowana                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 4496
+    type: string
+    value: Regulacja zasiegu swiatel jest zle zakodowana !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 4502
+    type: string
+    value: Czujniki obciazenia LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 4507
+    type: string
+    value: Czujniki obciazenia NIE zamontowane !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465vPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 4512
+    type: string
+    value: Odczyt statusu wyjsc/LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 4517
+    type: string
+    value: E46/5 po PU 09.01
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01
+      Original: 'E46/5 nach PU 09.01'
+  - index: 4537
+    type: string
+    value: Wyjscia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'Ausgänge vorne'
+  - index: 4542
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 4547
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 4552
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4746
+    type: string
+    value: Wyjscia boczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 4779
+    type: string
+    value: Wyjscia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'Ausgänge hinten'
+  - index: 4784
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 4789
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 4794
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 4803
+    type: string
+    value: Srodek gora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'Mitte oben'
+  - index: 4920
+    type: string
+    value: Srodek dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 1
+      Original: 'Mitte unten'
+  - index: 4937
+    type: string
+    value: "Czujniki obciazenia reczna LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 4942
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 4958
+    type: string
+    value: "Wyjscie regulacji zasiegu swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 4965
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E465nPU01 line 2
+      Original: 'ein '
+  - index: 4966
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E465nPU01 line 2
+      Original: 'aus '
+  - index: 4969
+    type: string
+    value: "Czujniki obciazenia automatyczna LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 4974
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 4988
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 5003
+    type: string
+    value: "Regulacja zasiegu swiatel zle zakodowana                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 5008
+    type: string
+    value: Regulacja zasiegu swiatel jest zle zakodowana !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 5014
+    type: string
+    value: Czujniki obciazenia LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 5019
+    type: string
+    value: Czujniki obciazenia NIE zamontowane !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E465nPU01 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 5024
+    type: string
+    value: Odczyt statusu wyjsc/LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85
+      Original: 'Status Ausgänge/LWR lesen'
+  - index: 5049
+    type: string
+    value: Wyjscia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'Ausgänge vorne'
+  - index: 5054
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 5059
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 5064
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 5356
+    type: string
+    value: Wyjscia boczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 5389
+    type: string
+    value: Wyjscia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'Ausgänge hinten'
+  - index: 5394
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 5399
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 5404
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 5413
+    type: string
+    value: Srodek gora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'Mitte oben'
+  - index: 5530
+    type: string
+    value: Srodek dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 1
+      Original: 'Mitte unten'
+  - index: 5547
+    type: string
+    value: "Czujniki obciazenia reczna LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 5552
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 5568
+    type: string
+    value: "Wyjscie regulacji zasiegu swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 5575
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E85 line 2
+      Original: 'ein '
+  - index: 5576
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E85 line 2
+      Original: 'aus '
+  - index: 5579
+    type: string
+    value: "Czujniki obciazenia automatyczna LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 5584
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 5598
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 5613
+    type: string
+    value: "Regulacja zasiegu swiatel zle zakodowana                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 5618
+    type: string
+    value: Regulacja zasiegu swiatel jest zle zakodowana !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 5624
+    type: string
+    value: Czujniki obciazenia LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 5629
+    type: string
+    value: Czujniki obciazenia NIE zamontowane !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 5634
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83
+      Original: 'Status lesen'
+  - index: 5663
+    type: string
+    value: Wyjscia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'Ausgänge vorne'
+  - index: 5668
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 5673
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 5678
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 5944
+    type: string
+    value: Wyjscia boczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 5981
+    type: string
+    value: "KLAPKA BIXENON : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 0
+      Original: 'BIXENONKLAPPE : '
+  - index: 5992
+    type: string
+    value: Wyjscia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'Ausgänge hinten'
+  - index: 5997
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 6002
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 6007
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 6023
+    type: string
+    value: Srodek gora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'Mitte oben'
+  - index: 6243
+    type: string
+    value: Srodek dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 1
+      Original: 'Mitte unten'
+  - index: 6266
+    type: string
+    value: Wariant US bez regulacji zasiegu swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'US Variante ohne Leuchtweitenregelung'
+  - index: 6275
+    type: string
+    value: Wariant ECE z reczna regulacja zasiegu swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'ECE Variante mit manueller Leuchtweitenregelung'
+  - index: 6280
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 6298
+    type: string
+    value: Wariant ECE z automatyczna regulacja zasiegu swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'ECE Variante mit automatischer Leuchtweitenregelung'
+  - index: 6303
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 6317
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 6331
+    type: string
+    value: Regulacja zasiegu swiatel zle zakodowana
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Leuchtweitenregelung falsch codiert'
+  - index: 6337
+    type: string
+    value: "Czujniki obciazenia reczna LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 6342
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 6358
+    type: string
+    value: "Wyjscie regulacji zasiegu swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 6365
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E83 line 2
+      Original: 'ein '
+  - index: 6366
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E83 line 2
+      Original: 'aus '
+  - index: 6369
+    type: string
+    value: "Czujniki obciazenia automatyczna LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 6374
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 6388
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 6403
+    type: string
+    value: "Regulacja zasiegu swiatel zle zakodowana                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 6408
+    type: string
+    value: Regulacja zasiegu swiatel jest zle zakodowana !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 6414
+    type: string
+    value: Czujniki obciazenia LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 6419
+    type: string
+    value: Czujniki obciazenia NIE zamontowane !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E83 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 6424
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06
+      Original: 'Status lesen'
+  - index: 6429
+    type: string
+    value: E85 po PU 01.06
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06
+      Original: 'E85 nach PU 01.06'
+  - index: 6449
+    type: string
+    value: Wyjscia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'Ausgänge vorne'
+  - index: 6454
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: '(LK = Leuchtkammer)'
+  - index: 6459
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'in Fahrtrichtung links'
+  - index: 6464
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'in Fahrtrichtung rechts'
+  - index: 7075
+    type: string
+    value: Wyjscia boczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 0
+      Original: 'Ausgänge seitlich'
+  - index: 7108
+    type: string
+    value: Wyjscia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'Ausgänge hinten'
+  - index: 7113
+    type: string
+    value: (LK = komora lampy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: '(LK = Leuchtkammer)'
+  - index: 7118
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'in Fahrtrichtung rechts'
+  - index: 7123
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'in Fahrtrichtung links'
+  - index: 7132
+    type: string
+    value: Srodek gora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'Mitte oben'
+  - index: 7303
+    type: string
+    value: Srodek dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 1
+      Original: 'Mitte unten'
+  - index: 7320
+    type: string
+    value: "Czujniki obciazenia reczna LWR    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren manuelle LWR    '
+  - index: 7325
+    type: string
+    value: "Napiecie wejsciowe pot. LWR [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Eingangsspannung LWR-Poti [Volt]:'
+  - index: 7341
+    type: string
+    value: "Wyjscie regulacji zasiegu swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Ausgang Leuchtweitenregulierung: '
+  - index: 7348
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_stat_E85nPU06 line 2
+      Original: 'ein '
+  - index: 7349
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_stat_E85nPU06 line 2
+      Original: 'aus '
+  - index: 7352
+    type: string
+    value: "Czujniki obciazenia automatyczna LWR        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren automatische LWR        '
+  - index: 7357
+    type: string
+    value: "Napiecie czujnika obciazenia przod [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Spannung am Beladungssensor vorn [Volt]:'
+  - index: 7371
+    type: string
+    value: "Napiecie czujnika obciazenia tyl [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Spannung am Beladungssensor hinten [Volt]:'
+  - index: 7386
+    type: string
+    value: "Regulacja zasiegu swiatel zle zakodowana                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Leuchtweitenregulierung falsch codiert                '
+  - index: 7391
+    type: string
+    value: Regulacja zasiegu swiatel jest zle zakodowana !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Die Leuchtweitenregulierung ist falsch codiert !'
+  - index: 7397
+    type: string
+    value: Czujniki obciazenia LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren LWR'
+  - index: 7402
+    type: string
+    value: Czujniki obciazenia NIE zamontowane !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_E85nPU06 line 2
+      Original: 'Beladungssensoren NICHT verbaut !'
+  - index: 7407
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unbek_var
+      Original: 'Status lesen'
+  - index: 7412
+    type: string
+    value: nieznany wariant LSZ
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unbek_var
+      Original: 'unbekannte LSZ-Variante'
+  - index: 7421
+    type: string
+    value: nieznany wariant LSZ
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stat_unbek_var
+      Original: 'unbekannte LSZ-Variante'
+  - index: 7436
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger
+      Original: 'Status lesen'
+  - index: 7462
+    type: string
+    value: uszkodzone wyjscia modulu przyczepy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'defekte Ausgänge Anhänger-Modul'
+  - index: 7549
+    type: string
+    value: "Bit parzystosci modulu przyczepy: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'Paritätsbit Anhängermodul: '
+  - index: 7556
+    type: string
+    value: "JEDEN  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_haenger line 0
+      Original: 'EINS  '
+  - index: 7557
+    type: string
+    value: "ZERO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_haenger line 0
+      Original: 'NULL  '
+  - index: 7572
+    type: string
+    value: "Tylne swiatlo przeciwmgielne wl. ? "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'Nebelschlusslicht eingeschaltet ? '
+  - index: 7579
+    type: string
+    value: "tak   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_haenger line 0
+      Original: 'ja   '
+  - index: 7580
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_haenger line 0
+      Original: 'nein '
+  - index: 7585
+    type: string
+    value: Tylne swiatlo przeciwmgielne w pojezdzie ciagnacym
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'Nebelschlusslicht am Zugfahrzeug'
+  - index: 7592
+    type: string
+    value: "aktywny    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_haenger line 0
+      Original: 'aktiv    '
+  - index: 7593
+    type: string
+    value: "nieaktywny "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_haenger line 0
+      Original: 'inaktiv '
+  - index: 7597
+    type: string
+    value: "brak modulu przyczepy!                        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'kein Anhänger-Modul verbaut!                        '
+  - index: 7605
+    type: string
+    value: brak przyczepy lub wszystkie zarowki uszkodzone!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_haenger line 0
+      Original: 'kein Anhänger angeschlossen oder alle Lampen defekt!'
+  - index: 7617
+    type: string
+    value: Odczyt statusu autotestu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest
+      Original: 'Status Selbsttest lesen'
+  - index: 7637
+    type: string
+    value: Przelacznik kierunkowskazow / swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 7642
+    type: string
+    value: "Przelacznik kierunkowskazow: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Blinkerschalter: '
+  - index: 7647
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'links'
+  - index: 7652
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'rechts'
+  - index: 7661
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7662
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7667
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7668
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7671
+    type: string
+    value: "Przelacznik swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Abblendschalter: '
+  - index: 7676
+    type: string
+    value: Swiatla drogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Fernlicht'
+  - index: 7681
+    type: string
+    value: Sygnal swietlny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 0
+      Original: 'Lichthupe'
+  - index: 7688
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7689
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7694
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 0
+      Original: 'ein '
+  - index: 7695
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 0
+      Original: 'aus '
+  - index: 7698
+    type: string
+    value: Wlacznik swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Lichtschalter'
+  - index: 7703
+    type: string
+    value: "Wlacznik swiatel postojowych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Schalter Standlicht: '
+  - index: 7712
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7713
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7714
+    type: string
+    value: "Wlacznik swiatel mijania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 7723
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7724
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7727
+    type: string
+    value: "Przycisk swiatel przeciwmgielnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 7734
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7735
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7738
+    type: string
+    value: "Przycisk tylnego swiatla przeciwmgielnego: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 7745
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 1
+      Original: 'ein '
+  - index: 7746
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 1
+      Original: 'aus '
+  - index: 7749
+    type: string
+    value: inne przelaczniki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 2
+      Original: 'sonstige Schalter'
+  - index: 7754
+    type: string
+    value: "Wlacznik swiatel stopu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 2
+      Original: 'Schalter Bremslicht: '
+  - index: 7763
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 2
+      Original: 'ein '
+  - index: 7764
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 2
+      Original: 'aus '
+  - index: 7767
+    type: string
+    value: "Wlacznik swiatel awaryjnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_selbsttest line 2
+      Original: 'Schalter Warnblinklicht: '
+  - index: 7774
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_selbsttest line 2
+      Original: 'ein '
+  - index: 7775
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_selbsttest line 2
+      Original: 'aus '
+  - index: 7776
+    type: string
+    value: Odczyt statusu czasow pracy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Status Betriebszeiten lesen'
+  - index: 7789
+    type: string
+    value: Czasy pracy [h]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Betriebszeiten [h]'
+  - index: 7794
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'links'
+  - index: 7799
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'rechts'
+  - index: 7804
+    type: string
+    value: "Swiatla mijania:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Abblendlicht:'
+  - index: 7823
+    type: string
+    value: "Swiatlo stopu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Bremslicht:'
+  - index: 7842
+    type: string
+    value: "Swiatla postojowe tyl:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Standlicht hinten:'
+  - index: 7861
+    type: string
+    value: "Kierunkowskaz:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Blinker:'
+  - index: 7880
+    type: string
+    value: "Tylne swiatlo przeciwmgielne:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Nebelschlusslicht:'
+  - index: 7892
+    type: string
+    value: "Przekaznik swiatel przeciwmgielnych:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Relais Nebelscheinwerfer:'
+  - index: 7904
+    type: string
+    value: "Calkowity czas pracy modulu swiatel:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Gesamtbetriebszeit Lichtschaltzentrum:'
+  - index: 7916
+    type: string
+    value: "Liczba uzyc wlacznika swiatel stopu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bsz
+      Original: 'Bremslichtschalterbetätigungen:'
+  - index: 7930
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 7935
+    type: string
+    value: < F2 >  Start sterowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F2 >  Start der Ansteuerung'
+  - index: 7940
+    type: string
+    value: < F8 >  Wybor wejsc i / lub wyjsc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F8 >  Auswahl der Ein- und / oder Ausgänge'
+  - index: 7945
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 7950
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 7955
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F10>  Exit'
+  - index: 8034
+    type: string
+    value: Kasowanie licznika godzin pracy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_auswahl_bsz
+      Original: 'Löschen Betriebsstundenzähler'
+  - index: 8071
+    type: string
+    value: Autotest
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_test2
+      Original: 'Selbsttest'
+  - index: 8087
+    type: string
+    value: Odczyt wynikow autotestu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test
+      Original: 'Ergebnis der Selbsttests lesen'
+  - index: 8107
+    type: string
+    value: Przelacznik kierunkowskazow / swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Fahrtrichtungs-Abblendschalter'
+  - index: 8112
+    type: string
+    value: "Przelacznik kierunkowskazow: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Blinkerschalter: '
+  - index: 8117
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'links'
+  - index: 8122
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'rechts'
+  - index: 8131
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8132
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8137
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8138
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8141
+    type: string
+    value: "Przelacznik swiatel: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Abblendschalter: '
+  - index: 8146
+    type: string
+    value: Swiatla drogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Fernlicht'
+  - index: 8151
+    type: string
+    value: Sygnal swietlny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 0
+      Original: 'Lichthupe'
+  - index: 8158
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8159
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8164
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 0
+      Original: 'ein '
+  - index: 8165
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 0
+      Original: 'aus '
+  - index: 8168
+    type: string
+    value: Wlacznik swiatel
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Lichtschalter'
+  - index: 8173
+    type: string
+    value: "Wlacznik swiatel postojowych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Schalter Standlicht: '
+  - index: 8182
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8183
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8184
+    type: string
+    value: "Wlacznik swiatel mijania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Schalter Abblendlicht: '
+  - index: 8193
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8194
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8197
+    type: string
+    value: "Przycisk swiatel przeciwmgielnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Taster Nebelscheinwerfer: '
+  - index: 8204
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8205
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8208
+    type: string
+    value: "Przycisk tylnego swiatla przeciwmgielnego: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 1
+      Original: 'Taster Nebelschlußlicht: '
+  - index: 8215
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 1
+      Original: 'ein '
+  - index: 8216
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 1
+      Original: 'aus '
+  - index: 8219
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Sonstiges'
+  - index: 8224
+    type: string
+    value: "Wlacznik swiatel stopu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Schalter Bremslicht: '
+  - index: 8233
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8234
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8237
+    type: string
+    value: "Wlacznik swiatel awaryjnych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Schalter Warnblinklicht: '
+  - index: 8244
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8245
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8246
+    type: string
+    value: "Potencjometr sciemniacza: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'Dimmer Potentiometer: '
+  - index: 8255
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8256
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8259
+    type: string
+    value: "Potencjometr LWR: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 2
+      Original: 'LWR-Potentiometer: '
+  - index: 8266
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 2
+      Original: 'ein '
+  - index: 8267
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 2
+      Original: 'aus '
+  - index: 8270
+    type: string
+    value: Usterki przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 3
+      Original: 'Defektmeldungen vorn'
+  - index: 8275
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 3
+      Original: 'in Fahrtrichtung links'
+  - index: 8280
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 3
+      Original: 'in Fahrtrichtung rechts'
+  - index: 8294
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8295
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8305
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8306
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8316
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8317
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8327
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8328
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8338
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8339
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8349
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8350
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8360
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8361
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8371
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 3
+      Original: 'ein '
+  - index: 8372
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 3
+      Original: 'aus '
+  - index: 8375
+    type: string
+    value: Usterki tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 4
+      Original: 'Defektmeldungen hinten'
+  - index: 8380
+    type: string
+    value: lewa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 4
+      Original: 'in Fahrtrichtung links'
+  - index: 8385
+    type: string
+    value: prawa w kierunku jazdy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_test line 4
+      Original: 'in Fahrtrichtung rechts'
+  - index: 8399
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8400
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8410
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8411
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8421
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8422
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8432
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8433
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8443
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8444
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8454
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8455
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8465
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8466
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8476
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8477
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8487
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_test line 4
+      Original: 'ein '
+  - index: 8488
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_test line 4
+      Original: 'aus '
+  - index: 8489
+    type: string
+    value: Wariant urzadzenia / dane producenta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller
+      Original: 'Gerätevariante / Herstellerdaten'
+  - index: 8509
+    type: string
+    value: Numer czesci ICT plyty glownej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'ICT-Teilenummer Hauptplatine'
+  - index: 8526
+    type: string
+    value: Numer seryjny ICT plyty glownej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'ICT-Seriennummer Hauptplatine'
+  - index: 8560
+    type: string
+    value: Wariant urzadzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'Geräte-Variante'
+  - index: 8577
+    type: string
+    value: Numer wariantu urzadzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'Nummer Geräte-Variante'
+  - index: 8594
+    type: string
+    value: Numer seryjny GEH calego zespolu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'GEH Seriennummer Komplettbaugruppe'
+  - index: 8611
+    type: string
+    value: Numer indeksu GEH
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'GEH Indexnummer'
+  - index: 8628
+    type: string
+    value: Zrzut hex danych producenta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hersteller line 0
+      Original: 'Hexdump Herstellerdaten'
+  - index: 8661
+    type: string
+    value: "Pozostaly czas testu:"
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Restliche Prüfzeit:'
+  - index: 8677
+    type: string
+    value: "Wlacznik swiatel mijania      "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Abblendlicht      '
+  - index: 8679
+    type: string
+    value: "Przycisk swiatel przeciwmgielnych    "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Taster Nebelscheinwerfer    '
+  - index: 8681
+    type: string
+    value: "Przycisk tylnego swiatla przeciwmgielnego    "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Taster Nebelschlußlicht    '
+  - index: 8683
+    type: string
+    value: "Wlacznik swiatel drogowych           "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Fernlicht           '
+  - index: 8685
+    type: string
+    value: "Wlacznik sygnalu swietlnego             "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Lichthupe             '
+  - index: 8687
+    type: string
+    value: "Wlacznik kierunkowskazu lewego      "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Blinker links      '
+  - index: 8689
+    type: string
+    value: "Wlacznik kierunkowskazu prawego       "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Schalter Blinker rechts       '
+  - index: 8691
+    type: string
+    value: "Wylacznik swiatel stopu             "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Bremslichtschalter             '
+  - index: 8693
+    type: string
+    value: "Przycisk swiatel awaryjnych           "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Taster Warnblinklicht           '
+  - index: 8695
+    type: string
+    value: "Sciemniacz od oporu do oporu     "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'Dimmer von Anschlag zu Anschlag     '
+  - index: 8697
+    type: string
+    value: "Potencjometr LWR od oporu do oporu     "
+    notes: |-
+      usage: ui — ftextout#0 — in statemachine TEST_ROUTINE state 0
+      Original: 'LWR-Potentiometer von Anschlag zu Anschlag     '
+  - index: 8703
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 8711
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 8713
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 8717
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 8718
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 8719
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 8720
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 8722
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 8745
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 8746
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 8747
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 12
+    value: Produc.
+    notes: "Original: 'Herst.'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 3
+    value: Odczyt IS
+    notes: "Original: 'IS-lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 3
+    value: Odczyt IS
+    notes: "Original: 'IS-lesen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 4
+    value: Kasuj IS
+    notes: "Original: 'IS-loeschen'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler_e83
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Wejscia
+    notes: "Original: 'Eingänge'"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: Wyj./LWR
+    notes: "Original: 'Ausg./LWR'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Przyczepa
+    notes: "Original: 'Anhänger'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Autotest
+    notes: "Original: 'Selbsttest'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Licznik
+    notes: "Original: 'Zähler'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 15
+    value: Licznik =>0
+    notes: "Original: 'Zähler =>0'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 1
+    value: Blok 1
+    notes: "Original: 'Block 1'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 2
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 3
+    value: Kod-Hex
+    notes: "Original: 'Cod-Hex'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 4
+    value: Nr nadw.
+    notes: "Original: 'FG-Nr'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_code_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_auswahl_bsz
+    slot: 4
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_auswahl_bsz
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_auswahl_bsz
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_test
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_test
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_test
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_code
+    slot: 0
+    value: Komunikaty bledow
+    notes: "Original: 'Fehlermeldungen'"
+  - kind: line
+    parent: s_code
+    slot: 1
+    value: Kontrola na zimno dla
+    notes: "Original: 'Kaltüberwachung für'"
+  - kind: line
+    parent: s_code
+    slot: 2
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_code
+    slot: 3
+    value: Wartosci graniczne
+    notes: "Original: 'Grenzwerte'"
+  - kind: line
+    parent: s_code
+    slot: 4
+    value: Kodowania zacisku 58g
+    notes: "Original: 'Codierungen zu Klemme 58g'"
+  - kind: line
+    parent: s_code
+    slot: 5
+    value: Funkcje specjalne
+    notes: "Original: 'Sonderfunktionen'"
+  - kind: line
+    parent: s_code
+    slot: 6
+    value: Czasy przelaczania
+    notes: "Original: 'Schaltzeiten'"
+  - kind: line
+    parent: s_code
+    slot: 7
+    value: Inne
+    notes: "Original: 'Sonstiges'"
+  - kind: line
+    parent: s_status_in
+    slot: 0
+    value: Przelacznik kierunkowskazow / swiatel
+    notes: "Original: 'Fahrtrichtungs-Abblendschalter'"
+  - kind: line
+    parent: s_status_in
+    slot: 1
+    value: Wlacznik swiatel
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_in
+    slot: 2
+    value: Inne przelaczniki
+    notes: "Original: 'Sonstige Schalter'"
+  - kind: line
+    parent: s_status_in
+    slot: 3
+    value: Zaciski i napiecia
+    notes: "Original: 'Klemmen und Spannungen'"
+  - kind: line
+    parent: s_status_in
+    slot: 4
+    value: Sciemniacz
+    notes: "Original: 'Dimmer'"
+  - kind: line
+    parent: s_status_in
+    slot: 5
+    value: Alarm crash i DWA
+    notes: "Original: 'Crash- und DWA-Alarm'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 0
+    value: Przelacznik kierunkowskazow / swiatel
+    notes: "Original: 'Fahrtrichtungs-Abblendschalter'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 1
+    value: Wlacznik swiatel
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 2
+    value: Zaciski i napiecia
+    notes: "Original: 'Klemmen und Spannungen'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 3
+    value: Sciemniacz
+    notes: "Original: 'Dimmer'"
+  - kind: line
+    parent: s_status_in_FLC
+    slot: 4
+    value: Alarm crash i DWA
+    notes: "Original: 'Crash- und DWA-Alarm'"
+  - kind: line
+    parent: s_stat_E464vPU01
+    slot: 0
+    value: Wyjscia przod
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E464vPU01
+    slot: 1
+    value: Wyjscia tyl
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E464vPU01
+    slot: 2
+    value: Regulacja reflektorow reczna / automatyczna
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E464nPU01
+    slot: 0
+    value: Wyjscia przod
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E464nPU01
+    slot: 1
+    value: Wyjscia tyl
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E464nPU01
+    slot: 2
+    value: Regulacja reflektorow reczna / automatyczna
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E465vPU01
+    slot: 0
+    value: Wyjscia przod
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E465vPU01
+    slot: 1
+    value: Wyjscia tyl
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E465vPU01
+    slot: 2
+    value: Regulacja reflektorow reczna / automatyczna
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E465nPU01
+    slot: 0
+    value: Wyjscia przod
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E465nPU01
+    slot: 1
+    value: Wyjscia tyl
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E465nPU01
+    slot: 2
+    value: Regulacja reflektorow reczna / automatyczna
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E85
+    slot: 0
+    value: Wyjscia przod
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E85
+    slot: 1
+    value: Wyjscia tyl
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E85
+    slot: 2
+    value: Regulacja reflektorow reczna / automatyczna
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E83
+    slot: 0
+    value: Wyjscia przod
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E83
+    slot: 1
+    value: Wyjscia tyl
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E83
+    slot: 2
+    value: Regulacja reflektorow reczna / automatyczna
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_stat_E85nPU06
+    slot: 0
+    value: Wyjscia przod
+    notes: "Original: 'Ausgänge vorne'"
+  - kind: line
+    parent: s_stat_E85nPU06
+    slot: 1
+    value: Wyjscia tyl
+    notes: "Original: 'Ausgänge hinten'"
+  - kind: line
+    parent: s_stat_E85nPU06
+    slot: 2
+    value: Regulacja reflektorow reczna / automatyczna
+    notes: "Original: 'LWR manuell / automatisch'"
+  - kind: line
+    parent: s_status_haenger
+    slot: 0
+    value: Uszkodzone wyjscia modulu przyczepy
+    notes: "Original: 'defekte Ausgänge Anhänger-Modul'"
+  - kind: line
+    parent: s_status_selbsttest
+    slot: 0
+    value: Uruchomione przelaczniki
+    notes: "Original: 'betätigte Schalter'"
+  - kind: line
+    parent: s_status_selbsttest
+    slot: 1
+    value: Wlacznik swiatel
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_selbsttest
+    slot: 2
+    value: inne przelaczniki
+    notes: "Original: 'sonstige Schalter'"
+  - kind: line
+    parent: s_steuern
+    slot: 0
+    value: Zacisk 15
+    notes: "Original: 'Klemme 15'"
+  - kind: line
+    parent: s_steuern
+    slot: 1
+    value: Zacisk R
+    notes: "Original: 'Klemme R'"
+  - kind: line
+    parent: s_steuern
+    slot: 2
+    value: Przelacznik swiatel mijania
+    notes: "Original: 'Schalter Abblendlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 3
+    value: Przelacznik swiatel postojowych
+    notes: "Original: 'Schalter Standlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 4
+    value: Przelacznik kierunkowskazu prawy
+    notes: "Original: 'Schalter Blinker rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 5
+    value: Przelacznik kierunkowskazu lewy
+    notes: "Original: 'Schalter Blinker links'"
+  - kind: line
+    parent: s_steuern
+    slot: 6
+    value: Kierunkowskaz wyl.
+    notes: "Original: 'Blinker aus'"
+  - kind: line
+    parent: s_steuern
+    slot: 7
+    value: Przycisk tylnego swiatla przeciwmgl.
+    notes: "Original: 'Taster Nebelschlußleuchte'"
+  - kind: line
+    parent: s_steuern
+    slot: 8
+    value: Przycisk swiatel przeciwmgl.
+    notes: "Original: 'Taster Nebelscheinwerfer'"
+  - kind: line
+    parent: s_steuern
+    slot: 9
+    value: Przelacznik swiatel drogowych
+    notes: "Original: 'Schalter Fernlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 10
+    value: Przelacznik sygnalu swietlnego
+    notes: "Original: 'Schalter Lichthupe'"
+  - kind: line
+    parent: s_steuern
+    slot: 11
+    value: Swiatla drogowe / sygnal swietlny wyl.
+    notes: "Original: 'Fernlicht / Lichthupe aus'"
+  - kind: line
+    parent: s_steuern
+    slot: 12
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_steuern
+    slot: 13
+    value: Przelacznik swiatel awaryjnych
+    notes: "Original: 'Schalter Warnblinklicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 14
+    value: Swiatlo postojowe lewe przod
+    notes: "Original: 'Standlicht links vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 15
+    value: Przekaznik swiatel przeciwmgl.
+    notes: "Original: 'Relais Nebelscheinwerfer'"
+  - kind: line
+    parent: s_steuern
+    slot: 16
+    value: Swiatlo mijania lewe
+    notes: "Original: 'Abblendlicht links'"
+  - kind: line
+    parent: s_steuern
+    slot: 17
+    value: Swiatlo mijania prawe
+    notes: "Original: 'Abblendlicht rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 18
+    value: Tylne swiatlo przeciwmgielne
+    notes: "Original: 'Nebelschlußlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 19
+    value: Swiatlo stopu lewe
+    notes: "Original: 'Bremslicht links'"
+  - kind: line
+    parent: s_steuern
+    slot: 20
+    value: Oswietlenie tablicy rej.
+    notes: "Original: 'Kennzeichenlicht'"
+  - kind: line
+    parent: s_steuern
+    slot: 21
+    value: Swiatlo postojowe lewe tyl
+    notes: "Original: 'Standlicht links hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 22
+    value: Swiatlo stopu srodkowe
+    notes: "Original: 'Bremslicht mitte'"
+  - kind: line
+    parent: s_steuern
+    slot: 23
+    value: Swiatlo postojowe prawe przod
+    notes: "Original: 'Standlicht rechts vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 24
+    value: Kierunkowskaz prawy przod
+    notes: "Original: 'Blinker rechts vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 25
+    value: Kierunkowskaz lewy tyl
+    notes: "Original: 'Blinker links hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 26
+    value: Swiatlo drogowe prawe
+    notes: "Original: 'Fernlicht rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 27
+    value: Swiatlo drogowe lewe
+    notes: "Original: 'Fernlicht links'"
+  - kind: line
+    parent: s_steuern
+    slot: 28
+    value: Swiatlo stopu prawe
+    notes: "Original: 'Bremslicht rechts'"
+  - kind: line
+    parent: s_steuern
+    slot: 29
+    value: Kierunkowskaz prawy tyl
+    notes: "Original: 'Blinker rechts hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 30
+    value: Swiatlo postojowe prawe tyl
+    notes: "Original: 'Standlicht rechts hinten'"
+  - kind: line
+    parent: s_steuern
+    slot: 31
+    value: Kierunkowskaz lewy przod
+    notes: "Original: 'Blinker links vorn'"
+  - kind: line
+    parent: s_steuern
+    slot: 32
+    value: Aktywuj funkcje awaryjna
+    notes: "Original: 'Notfunktion aktivieren'"
+  - kind: line
+    parent: s_steuern
+    slot: 33
+    value: Aktywuj zacisk 58g
+    notes: "Original: 'Klemme 58g aktivieren'"
+  - kind: line
+    parent: s_steuern
+    slot: 34
+    value: Przelacznik awaryjnych - podswietlenie
+    notes: "Original: 'Warnblinkschalter Suchbeleuchtung'"
+  - kind: line
+    parent: s_steuern
+    slot: 35
+    value: Wlacznik swiatel - podswietlenie
+    notes: "Original: 'Lichtschalter Suchbeleuchtung'"
+  - kind: line
+    parent: s_steuern
+    slot: 36
+    value: Tylne swiatlo przeciwmgl. przyczepy
+    notes: "Original: 'Nebelschlußlicht Anhänger'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 0
+    value: Swiatlo mijania lewe
+    notes: "Original: 'Abblendlicht links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 1
+    value: Swiatlo mijania prawe
+    notes: "Original: 'Abblendlicht rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 2
+    value: Swiatlo stopu lewe
+    notes: "Original: 'Bremslicht links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 3
+    value: Swiatlo stopu prawe
+    notes: "Original: 'Bremslicht rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 4
+    value: Swiatlo postojowe tyl lewe
+    notes: "Original: 'Standlicht hinten links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 5
+    value: Swiatlo postojowe tyl prawe
+    notes: "Original: 'Standlicht hinten rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 6
+    value: Kierunkowskaz lewy
+    notes: "Original: 'Blinker links'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 7
+    value: Kierunkowskaz prawy
+    notes: "Original: 'Blinker rechts'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 8
+    value: Tylne swiatlo przeciwmgielne
+    notes: "Original: 'Nebelschlußlicht'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 9
+    value: Przekaznik swiatel przeciwmgl.
+    notes: "Original: 'Relais Nebelscheinwerfer'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 10
+    value: Uruchomienia wlacznika swiatel stopu
+    notes: "Original: 'Betätigungen Bremslichtschalter'"
+  - kind: line
+    parent: s_auswahl_bsz
+    slot: 11
+    value: Wszystkie liczniki
+    notes: "Original: 'Alle Zähler'"
+  - kind: line
+    parent: s_status_test
+    slot: 0
+    value: Uruchomione przelaczniki
+    notes: "Original: 'betätigte Schalter'"
+  - kind: line
+    parent: s_status_test
+    slot: 1
+    value: Wlacznik swiatel
+    notes: "Original: 'Lichtschalter'"
+  - kind: line
+    parent: s_status_test
+    slot: 2
+    value: Inne
+    notes: "Original: 'Sonstiges'"
+  - kind: line
+    parent: s_status_test
+    slot: 3
+    value: Komunikaty usterek przod
+    notes: "Original: 'Defekt-Meldungen vorn'"
+  - kind: line
+    parent: s_status_test
+    slot: 4
+    value: Komunikaty usterek tyl
+    notes: "Original: 'Defekt-Meldungen hinten'"

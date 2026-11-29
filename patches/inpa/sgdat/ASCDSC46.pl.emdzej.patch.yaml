@@ -1,0 +1,1815 @@
+inpax_patch_version: 1
+original:
+  name: ASCDSC46.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 123273f2adb7e41eb301322c5af9b41c05487338025e6f8f063449bfb88ffb59
+target_encoding: cp1252
+description: |-
+  Polish translation of ASCDSC46.IPO, the INPA script for the ASC / DSC brake control module (E46): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:14.434Z
+patches:
+  - index: 11
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 82
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 91
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 94
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 107
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 120
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 123
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 154
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 157
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 170
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 182
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_asc
+      Original: 'Steuern'
+  - index: 205
+    type: string
+    value: Sterowanie trwa!   -  Przerwij F10
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_asc item 2
+      Original: 'Ansteuerung läuft!   -  Abbruch F10'
+  - index: 215
+    type: string
+    value: Symulacja regulacji ABS
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_asc item 3
+      Original: 'ABS-Regelungssimulation'
+  - index: 217
+    type: string
+    value: Symulacja trwa ok. 12 sekund!
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_asc item 3
+      Original: 'Die Simulation dauert ca 12 Sekunden!'
+  - index: 220
+    type: string
+    value: Pedal hamulca musi byc wcisniety ok. 80%!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_asc item 3
+      Original: 'Das Bremspedal muß ca 80% gedrückt sein!'
+  - index: 232
+    type: string
+    value: "Blad: wylacznik swiatel stopu"
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern_asc item 3
+      Original: 'Fehler: Bremslichtschalter'
+  - index: 233
+    type: string
+    value: Pedal hamulca musi byc wcisniety ok. 80%!
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern_asc item 3
+      Original: 'Das Bremspedal muß ca 80% gedrückt sein!'
+  - index: 265
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_dsc
+      Original: 'Steuern'
+  - index: 288
+    type: string
+    value: Sterowanie trwa!   -  Przerwij F10
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_dsc item 2
+      Original: 'Ansteuerung läuft!   -  Abbruch F10'
+  - index: 298
+    type: string
+    value: Symulacja regulacji ABS
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_dsc item 3
+      Original: 'ABS-Regelungssimulation'
+  - index: 300
+    type: string
+    value: Symulacja trwa ok. 12 sekund!
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_dsc item 3
+      Original: 'Die Simulation dauert ca 12 Sekunden!'
+  - index: 303
+    type: string
+    value: Pedal hamulca musi byc wcisniety ok. 80%!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_dsc item 3
+      Original: 'Das Bremspedal muß ca 80% gedrückt sein!'
+  - index: 315
+    type: string
+    value: "Blad: wylacznik swiatel stopu"
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern_dsc item 3
+      Original: 'Fehler: Bremslichtschalter'
+  - index: 316
+    type: string
+    value: Pedal hamulca musi byc wcisniety ok. 80%!
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern_dsc item 3
+      Original: 'Das Bremspedal muß ca 80% gedrückt sein!'
+  - index: 352
+    type: string
+    value: System ostrzegania o cisnieniu opon (RDW)
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_rdw_dsc
+      Original: 'Reifen-Druck-Warnsystem (RDW)'
+  - index: 369
+    type: string
+    value: RDW reset
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_rdw_dsc item 2
+      Original: 'RDW Reset'
+  - index: 372
+    type: string
+    value: wszystkie wartosci RDW zostaly wyzerowane!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_rdw_dsc item 2
+      Original: 'alle RDW Werte wurden auf Null gesetzt!'
+  - index: 390
+    type: string
+    value: Przelacz RDW EOL na pasywny
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_rdw_dsc item 3
+      Original: 'RDW EOL passiv schalten'
+  - index: 393
+    type: string
+    value: RDW przelaczono na pasywny!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_rdw_dsc item 3
+      Original: 'Das RDW wurde passiv geschaltet!'
+  - index: 407
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 423
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 440
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 469
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 474
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 479
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 484
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 489
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 495
+    type: string
+    value: < F7 >  System ostrz. o cisnieniu opon (tylko Motorsport !)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Reifen-Druck-Warnsystem (nur Motorsport !)'
+  - index: 500
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 505
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 510
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 515
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 520
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 525
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 530
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 535
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 549
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 563
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 577
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 591
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 605
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 619
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 633
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 648
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 662
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 678
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 695
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 712
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 729
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 746
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 763
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 780
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 797
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 826
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 838
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 843
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 848
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 853
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 858
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 863
+    type: string
+    value: System ostrzegania o cisnieniu opon (RDW)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rdw_dsc
+      Original: 'Reifen-Druck-Warnsystem (RDW)'
+  - index: 868
+    type: string
+    value: po wlaczeniu zaplonu prosze czekac 17 s (dane musza zostac wczytane)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rdw_dsc
+      Original: 'nach Zuendung-Ein, bitte 17 sec warten (Daten muessen geladen werden)'
+  - index: 875
+    type: string
+    value: < F1 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rdw_dsc line 0
+      Original: '< F1 >  Status lesen'
+  - index: 880
+    type: string
+    value: < F2 >  RDW reset
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rdw_dsc line 0
+      Original: '< F2 >  RDW Reset'
+  - index: 885
+    type: string
+    value: < F3 >  Przelacz RDW EOL (End Of Line) na pasywny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rdw_dsc line 0
+      Original: '< F3 >  RDW EOL (End Of Line) passiv schalten'
+  - index: 890
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rdw_dsc line 0
+      Original: '< F10>  Zurück'
+  - index: 895
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rdw_dsc line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 900
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc
+      Original: 'Status lesen'
+  - index: 916
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 925
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc line 0
+      Original: 'vorne links'
+  - index: 940
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc line 0
+      Original: 'vorne rechts'
+  - index: 955
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc line 0
+      Original: 'hinten links'
+  - index: 970
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc line 0
+      Original: 'hinten rechts'
+  - index: 983
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc line 1
+      Original: 'Bremslichtschalter'
+  - index: 992
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc line 1
+      Original: 'ein   '
+  - index: 993
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc line 1
+      Original: 'aus   '
+  - index: 996
+    type: string
+    value: Program ASC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc line 2
+      Original: 'ASC Programm'
+  - index: 1005
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc line 2
+      Original: 'ein   '
+  - index: 1006
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc line 2
+      Original: 'aus   '
+  - index: 1007
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc
+      Original: 'Status lesen'
+  - index: 1023
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1032
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc line 0
+      Original: 'vorne links'
+  - index: 1047
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc line 0
+      Original: 'vorne rechts'
+  - index: 1062
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc line 0
+      Original: 'hinten links'
+  - index: 1077
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc line 0
+      Original: 'hinten rechts'
+  - index: 1090
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc line 1
+      Original: 'Bremslichtschalter'
+  - index: 1099
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc line 1
+      Original: 'ein   '
+  - index: 1100
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc line 1
+      Original: 'aus   '
+  - index: 1103
+    type: string
+    value: Program ASC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc line 2
+      Original: 'ASC Programm'
+  - index: 1112
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc line 2
+      Original: 'ein   '
+  - index: 1113
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc line 2
+      Original: 'aus   '
+  - index: 1116
+    type: string
+    value: Wylacznik hamulca recznego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc line 3
+      Original: 'Handbremsschalter'
+  - index: 1125
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc line 3
+      Original: 'ein   '
+  - index: 1126
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc line 3
+      Original: 'aus   '
+  - index: 1129
+    type: string
+    value: Czujnik plynu hamulcowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc line 4
+      Original: 'Bremsfluessigkeitsschalter'
+  - index: 1138
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc line 4
+      Original: 'ein   '
+  - index: 1139
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc line 4
+      Original: 'aus   '
+  - index: 1142
+    type: string
+    value: Czujniki cisnienia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc line 5
+      Original: 'Drucksensoren'
+  - index: 1155
+    type: string
+    value: Os przednia
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc line 5
+      Original: 'Vorderachse'
+  - index: 1170
+    type: string
+    value: Os tylna
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc line 5
+      Original: 'Hinterachse'
+  - index: 1182
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_asc
+      Original: 'Ansteuern'
+  - index: 1187
+    type: string
+    value: < F1 >  Lista zaworow test krotki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_asc
+      Original: '< F1 >  Auswahlliste Ventile Kurztest'
+  - index: 1192
+    type: string
+    value: < F2 >  Lista zaworow test ciagly
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_asc
+      Original: '< F2 >  Auswahlliste Ventile Dauertest'
+  - index: 1197
+    type: string
+    value: < F3 >  Symulacja regulacji ABS
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_asc
+      Original: '< F3 >  ABS-Regelungssimulation'
+  - index: 1202
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_asc
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1207
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_asc
+      Original: '< F10>  Zurück'
+  - index: 1212
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_asc
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1224
+    type: string
+    value: "Pozostaly czas  "
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_steuern_asc
+      Original: 'Restlaufzeit  '
+  - index: 1225
+    type: string
+    value: " s  "
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_steuern_asc
+      Original: ' sec  '
+  - index: 1254
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_dsc
+      Original: 'Ansteuern'
+  - index: 1259
+    type: string
+    value: < F1 >  Lista zaworow test krotki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_dsc
+      Original: '< F1 >  Auswahlliste Ventile Kurztest'
+  - index: 1264
+    type: string
+    value: < F2 >  Lista zaworow test ciagly
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_dsc
+      Original: '< F2 >  Auswahlliste Ventile Dauertest'
+  - index: 1269
+    type: string
+    value: < F3 >  Symulacja regulacji ABS
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_dsc
+      Original: '< F3 >  ABS-Regelungssimulation'
+  - index: 1274
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_dsc
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1279
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_dsc
+      Original: '< F10>  Zurück'
+  - index: 1284
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_dsc
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1296
+    type: string
+    value: "Pozostaly czas  "
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_steuern_dsc
+      Original: 'Restlaufzeit  '
+  - index: 1297
+    type: string
+    value: " s  "
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_steuern_dsc
+      Original: ' sec  '
+  - index: 1333
+    type: string
+    value: Odczyt statusu RDW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc
+      Original: 'Status lesen RDW'
+  - index: 1349
+    type: string
+    value: Przebieg
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 0
+      Original: 'km-Stand'
+  - index: 1366
+    type: string
+    value: Licznik uczenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 0
+      Original: 'Lernzaehlerstand'
+  - index: 1385
+    type: string
+    value: Prog cisnienia zgrubny 15-75 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 1
+      Original: 'Druckschwelle grob 15-75 km/h'
+  - index: 1394
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 1
+      Original: 'gelernt   '
+  - index: 1395
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 1
+      Original: 'noch nicht gelernt   '
+  - index: 1398
+    type: string
+    value: Prog cisnienia zgrubny 75-120 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 2
+      Original: 'Druckschwelle grob 75-120 km/h'
+  - index: 1407
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 2
+      Original: 'gelernt   '
+  - index: 1408
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 2
+      Original: 'noch nicht gelernt   '
+  - index: 1411
+    type: string
+    value: Prog cisnienia zgrubny 120-165 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 3
+      Original: 'Druckschwelle grob 120-165 km/h'
+  - index: 1420
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 3
+      Original: 'gelernt   '
+  - index: 1421
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 3
+      Original: 'noch nicht gelernt   '
+  - index: 1424
+    type: string
+    value: Prog cisnienia zgrubny 165-210 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 4
+      Original: 'Druckschwelle grob 165-210 km/h'
+  - index: 1433
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 4
+      Original: 'gelernt   '
+  - index: 1434
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 4
+      Original: 'noch nicht gelernt   '
+  - index: 1437
+    type: string
+    value: Prog cisnienia zgrubny 210-245 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 5
+      Original: 'Druckschwelle grob 210-245 km/h'
+  - index: 1446
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 5
+      Original: 'gelernt   '
+  - index: 1447
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 5
+      Original: 'noch nicht gelernt   '
+  - index: 1450
+    type: string
+    value: Prog cisnienia zgrubny 245-280 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 6
+      Original: 'Druckschwelle grob 245-280 km/h'
+  - index: 1459
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 6
+      Original: 'gelernt   '
+  - index: 1460
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 6
+      Original: 'noch nicht gelernt   '
+  - index: 1463
+    type: string
+    value: Prog cisnienia dokladny 15-75 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 7
+      Original: 'Druckschwelle fein 15-75 km/h'
+  - index: 1472
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 7
+      Original: 'gelernt   '
+  - index: 1473
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 7
+      Original: 'noch nicht gelernt   '
+  - index: 1476
+    type: string
+    value: Prog cisnienia dokladny 75-120 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 8
+      Original: 'Druckschwelle fein 75-120 km/h'
+  - index: 1485
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 8
+      Original: 'gelernt   '
+  - index: 1486
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 8
+      Original: 'noch nicht gelernt   '
+  - index: 1489
+    type: string
+    value: Prog cisnienia dokladny 120-165 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 9
+      Original: 'Druckschwelle fein 120-165 km/h'
+  - index: 1498
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 9
+      Original: 'gelernt   '
+  - index: 1499
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 9
+      Original: 'noch nicht gelernt   '
+  - index: 1502
+    type: string
+    value: Prog cisnienia dokladny 165-210 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 10
+      Original: 'Druckschwelle fein 165-210 km/h'
+  - index: 1511
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 10
+      Original: 'gelernt   '
+  - index: 1512
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 10
+      Original: 'noch nicht gelernt   '
+  - index: 1515
+    type: string
+    value: Prog cisnienia dokladny 210-245 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 11
+      Original: 'Druckschwelle fein 210-245 km/h'
+  - index: 1524
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 11
+      Original: 'gelernt   '
+  - index: 1525
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 11
+      Original: 'noch nicht gelernt   '
+  - index: 1528
+    type: string
+    value: Prog cisnienia dokladny 245-280 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 12
+      Original: 'Druckschwelle fein 245-280 km/h'
+  - index: 1537
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 12
+      Original: 'gelernt   '
+  - index: 1538
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 12
+      Original: 'noch nicht gelernt   '
+  - index: 1541
+    type: string
+    value: Kompensacja momentu_1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 13
+      Original: 'Momentenkompensation_1'
+  - index: 1550
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 13
+      Original: 'gelernt   '
+  - index: 1551
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 13
+      Original: 'noch nicht gelernt   '
+  - index: 1554
+    type: string
+    value: Kompensacja momentu_2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 14
+      Original: 'Momentenkompensation_2'
+  - index: 1563
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 14
+      Original: 'gelernt   '
+  - index: 1564
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 14
+      Original: 'noch nicht gelernt   '
+  - index: 1567
+    type: string
+    value: Kompensacja momentu_3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 15
+      Original: 'Momentenkompensation_3'
+  - index: 1576
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 15
+      Original: 'gelernt   '
+  - index: 1577
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 15
+      Original: 'noch nicht gelernt   '
+  - index: 1580
+    type: string
+    value: Kompensacja momentu_4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 16
+      Original: 'Momentenkompensation_4'
+  - index: 1589
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 16
+      Original: 'gelernt   '
+  - index: 1590
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 16
+      Original: 'noch nicht gelernt   '
+  - index: 1593
+    type: string
+    value: Kompensacja momentu_5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 17
+      Original: 'Momentenkompensation_5'
+  - index: 1602
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 17
+      Original: 'gelernt   '
+  - index: 1603
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 17
+      Original: 'noch nicht gelernt   '
+  - index: 1606
+    type: string
+    value: Kompensacja momentu_6
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 18
+      Original: 'Momentenkompensation_6'
+  - index: 1615
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 18
+      Original: 'gelernt   '
+  - index: 1616
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 18
+      Original: 'noch nicht gelernt   '
+  - index: 1619
+    type: string
+    value: Kompensacja zakretu prawo 50% 75-120 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 19
+      Original: 'Kurvenkompensation rechts 50% 75-120 km/h'
+  - index: 1628
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 19
+      Original: 'gelernt   '
+  - index: 1629
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 19
+      Original: 'noch nicht gelernt   '
+  - index: 1632
+    type: string
+    value: Kompensacja zakretu prawo 75-120 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 20
+      Original: 'Kurvenkompensation rechts 75-120 km/h'
+  - index: 1641
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 20
+      Original: 'gelernt   '
+  - index: 1642
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 20
+      Original: 'noch nicht gelernt   '
+  - index: 1645
+    type: string
+    value: Kompensacja zakretu lewo 50% 75-120 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 21
+      Original: 'Kurvenkompensation links 50% 75-120 km/h'
+  - index: 1654
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 21
+      Original: 'gelernt   '
+  - index: 1655
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 21
+      Original: 'noch nicht gelernt   '
+  - index: 1658
+    type: string
+    value: Kompensacja zakretu lewo 75-120 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 22
+      Original: 'Kurvenkompensation links 75-120 km/h'
+  - index: 1667
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 22
+      Original: 'gelernt   '
+  - index: 1668
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 22
+      Original: 'noch nicht gelernt   '
+  - index: 1671
+    type: string
+    value: Kompensacja zakretu prawo 50% 15-75 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 23
+      Original: 'Kurvenkompensation rechts 50% 15-75 km/h'
+  - index: 1680
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 23
+      Original: 'gelernt   '
+  - index: 1681
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 23
+      Original: 'noch nicht gelernt   '
+  - index: 1684
+    type: string
+    value: Kompensacja zakretu prawo 15-75 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 24
+      Original: 'Kurvenkompensation rechts 15-75 km/h'
+  - index: 1693
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 24
+      Original: 'gelernt   '
+  - index: 1694
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 24
+      Original: 'noch nicht gelernt   '
+  - index: 1697
+    type: string
+    value: Kompensacja zakretu lewo 50% 15-75 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 25
+      Original: 'Kurvenkompensation links 50% 15-75 km/h'
+  - index: 1706
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 25
+      Original: 'gelernt   '
+  - index: 1707
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 25
+      Original: 'noch nicht gelernt   '
+  - index: 1710
+    type: string
+    value: Kompensacja zakretu lewo 15-75 km/h
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 26
+      Original: 'Kurvenkompensation links 15-75 km/h'
+  - index: 1719
+    type: string
+    value: "nauczony   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 26
+      Original: 'gelernt   '
+  - index: 1720
+    type: string
+    value: "jeszcze nie nauczony   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 26
+      Original: 'noch nicht gelernt   '
+  - index: 1723
+    type: string
+    value: Ostrzezenie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_rdw_dsc line 27
+      Original: 'Warnung'
+  - index: 1732
+    type: string
+    value: "aktualnie   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_rdw_dsc line 27
+      Original: 'aktuell   '
+  - index: 1733
+    type: string
+    value: "nieaktualne   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_rdw_dsc line 27
+      Original: 'nicht aktuell   '
+  - index: 1736
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 1744
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1746
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1749
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1750
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1751
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1752
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1754
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1759
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 1782
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1783
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1784
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1785
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1786
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1787
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_asc
+    slot: 1
+    value: Test krot.
+    notes: "Original: 'Kurztest'"
+  - kind: menu_item
+    parent: m_steuern_asc
+    slot: 2
+    value: Test ciag.
+    notes: "Original: 'Dauertest'"
+  - kind: menu_item
+    parent: m_steuern_asc
+    slot: 3
+    value: Symul.ABS
+    notes: "Original: 'ABS-Sim'"
+  - kind: menu_item
+    parent: m_steuern_asc
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_asc
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_asc
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_dsc
+    slot: 1
+    value: Test krot.
+    notes: "Original: 'Kurztest'"
+  - kind: menu_item
+    parent: m_steuern_dsc
+    slot: 2
+    value: Test ciag.
+    notes: "Original: 'Dauertest'"
+  - kind: menu_item
+    parent: m_steuern_dsc
+    slot: 3
+    value: Symul.ABS
+    notes: "Original: 'ABS-Sim'"
+  - kind: menu_item
+    parent: m_steuern_dsc
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_dsc
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_dsc
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_rdw_dsc
+    slot: 2
+    value: Reset RDW
+    notes: "Original: 'RDW Reset'"
+  - kind: menu_item
+    parent: m_rdw_dsc
+    slot: 3
+    value: RDW pasyw.
+    notes: "Original: 'RDW Passiv'"
+  - kind: menu_item
+    parent: m_rdw_dsc
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_rdw_dsc
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_status_asc
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_asc
+    slot: 1
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_asc
+    slot: 2
+    value: Program ASC
+    notes: "Original: 'ASC Programm'"
+  - kind: line
+    parent: s_status_dsc
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_dsc
+    slot: 1
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_dsc
+    slot: 2
+    value: Program ASC
+    notes: "Original: 'ASC Programm'"
+  - kind: line
+    parent: s_status_dsc
+    slot: 3
+    value: Wylacznik hamulca recznego
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_dsc
+    slot: 4
+    value: Czujnik plynu hamulcowego
+    notes: "Original: 'Bremsfluessigkeitsschalter'"
+  - kind: line
+    parent: s_status_dsc
+    slot: 5
+    value: Czujniki cisnienia
+    notes: "Original: 'Drucksensoren'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 0
+    value: Zawor wlotowy przedni lewy
+    notes: "Original: 'Einlaßventil vorne links'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 1
+    value: Zawor wlotowy przedni prawy
+    notes: "Original: 'Einlaßventil vorne rechts'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 2
+    value: Zawor wlotowy tylny lewy
+    notes: "Original: 'Einlaßventil hinten links'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 3
+    value: Zawor wlotowy tylny prawy
+    notes: "Original: 'Einlaßventil hinten rechts'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 4
+    value: Zawor wylotowy przedni lewy
+    notes: "Original: 'Auslaßventil vorne links'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 5
+    value: Zawor wylotowy przedni prawy
+    notes: "Original: 'Auslaßventil vorne rechts'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 6
+    value: Zawor wylotowy tylny lewy
+    notes: "Original: 'Auslaßventil hinten links'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 7
+    value: Zawor wylotowy tylny prawy
+    notes: "Original: 'Auslaßventil hinten rechts'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 8
+    value: Zawor specjalny ASC tylna os
+    notes: "Original: 'ASC Sonderventil Hinterachse'"
+  - kind: line
+    parent: s_steuern_asc
+    slot: 9
+    value: Pompa powrotna
+    notes: "Original: 'Rueckfoerderpumpe'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 0
+    value: Zawor wlotowy przedni lewy
+    notes: "Original: 'Einlaßventil vorne links'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 1
+    value: Zawor wlotowy przedni prawy
+    notes: "Original: 'Einlaßventil vorne rechts'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 2
+    value: Zawor wlotowy tylny lewy
+    notes: "Original: 'Einlaßventil hinten links'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 3
+    value: Zawor wlotowy tylny prawy
+    notes: "Original: 'Einlaßventil hinten rechts'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 4
+    value: Zawor wylotowy przedni lewy
+    notes: "Original: 'Auslaßventil vorne links'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 5
+    value: Zawor wylotowy przedni prawy
+    notes: "Original: 'Auslaßventil vorne rechts'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 6
+    value: Zawor wylotowy tylny lewy
+    notes: "Original: 'Auslaßventil hinten links'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 7
+    value: Zawor wylotowy tylny prawy
+    notes: "Original: 'Auslaßventil hinten rechts'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 8
+    value: Zawor specjalny ASC/DSC przednia os
+    notes: "Original: 'ASC/DSC Sonderventil Vorderachse'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 9
+    value: Zawor specjalny ASC/DSC tylna os
+    notes: "Original: 'ASC/DSC Sonderventil Hinterachse'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 10
+    value: Zawor przelaczajacy DSC przednia os
+    notes: "Original: 'DSC Umschaltventil Vorderachse'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 11
+    value: Zawor przelaczajacy DSC tylna os
+    notes: "Original: 'DSC Umschaltventil Hinterachse'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 12
+    value: Pompa wstepnego ladowania
+    notes: "Original: 'Vorladepumpe'"
+  - kind: line
+    parent: s_steuern_dsc
+    slot: 13
+    value: Pompa powrotna
+    notes: "Original: 'Rueckfoerderpumpe'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 1
+    value: Prog cisnienia zgrubny 15-75 km/h
+    notes: "Original: 'Druckschwelle grob 15-75 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 2
+    value: Prog cisnienia zgrubny 75-120 km/h
+    notes: "Original: 'Druckschwelle grob 75-120 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 3
+    value: Prog cisnienia zgrubny 120-165 km/h
+    notes: "Original: 'Druckschwelle grob 120-165 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 4
+    value: Prog cisnienia zgrubny 165-210 km/h
+    notes: "Original: 'Druckschwelle grob 165-210 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 5
+    value: Prog cisnienia zgrubny 210-245 km/h
+    notes: "Original: 'Druckschwelle grob 210-245 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 6
+    value: Prog cisnienia zgrubny 245-280 km/h
+    notes: "Original: 'Druckschwelle grob 245-280 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 7
+    value: Prog cisnienia dokladny 15-75 km/h
+    notes: "Original: 'Druckschwelle fein 15-75 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 8
+    value: Prog cisnienia dokladny 75-120 km/h
+    notes: "Original: 'Druckschwelle fein 75-120 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 9
+    value: Prog cisnienia dokladny 120-165 km/h
+    notes: "Original: 'Druckschwelle fein 120-165 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 10
+    value: Prog cisnienia dokladny 165-210 km/h
+    notes: "Original: 'Druckschwelle fein 165-210 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 11
+    value: Prog cisnienia dokladny 210-245 km/h
+    notes: "Original: 'Druckschwelle fein 210-245 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 12
+    value: Prog cisnienia dokladny 245-280 km/h
+    notes: "Original: 'Druckschwelle fein 245-280 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 13
+    value: Kompensacja momentu_1
+    notes: "Original: 'Momentenkompensation_1'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 14
+    value: Kompensacja momentu_2
+    notes: "Original: 'Momentenkompensation_2'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 15
+    value: Kompensacja momentu_3
+    notes: "Original: 'Momentenkompensation_3'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 16
+    value: Kompensacja momentu_4
+    notes: "Original: 'Momentenkompensation_4'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 17
+    value: Kompensacja momentu_5
+    notes: "Original: 'Momentenkompensation_5'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 18
+    value: Kompensacja momentu_6
+    notes: "Original: 'Momentenkompensation_6'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 19
+    value: Kompensacja zakretu prawo 50% 75-120 km/h
+    notes: "Original: 'Kurvenkompensation rechts 50% 75-120 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 20
+    value: Kompensacja zakretu prawo 75-120 km/h
+    notes: "Original: 'Kurvenkompensation rechts 75-120 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 21
+    value: Kompensacja zakretu lewo 50% 75-120 km/h
+    notes: "Original: 'Kurvenkompensation links 50% 75-120 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 22
+    value: Kompensacja zakretu lewo 75-120 km/h
+    notes: "Original: 'Kurvenkompensation links 75-120 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 23
+    value: Kompensacja zakretu prawo 50% 15-75 km/h
+    notes: "Original: 'Kurvenkompensation rechts 50% 15-75 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 24
+    value: Kompensacja zakretu prawo 15-75 km/h
+    notes: "Original: 'Kurvenkompensation rechts 15-75 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 25
+    value: Kompensacja zakretu lewo 50% 15-75 km/h
+    notes: "Original: 'Kurvenkompensation links 50% 15-75 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 26
+    value: Kompensacja zakretu lewo 15-75 km/h
+    notes: "Original: 'Kurvenkompensation links 15-75 km/h'"
+  - kind: line
+    parent: s_status_rdw_dsc
+    slot: 27
+    value: Ostrzezenie
+    notes: "Original: 'Warnung'"

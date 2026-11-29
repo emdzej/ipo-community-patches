@@ -1,0 +1,2563 @@
+inpax_patch_version: 1
+original:
+  name: ABSASC5.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 2ddd3f037e9ed59e413c8d68928f7991a1e24ff4da419f9d5830ddaa1b95d7ad
+target_encoding: cp1252
+description: |-
+  Polish translation of ABSASC5.IPO, the INPA script for the Bosch DSC 5.7 brake control module (E46): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:15.731Z
+patches:
+  - index: 8
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 100
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 109
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 112
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 125
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 138
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 141
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 172
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 175
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 188
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 200
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_dsc3
+      Original: 'Status lesen'
+  - index: 234
+    type: string
+    value: Elementy wykonawcze
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sgl1_abs5
+      Original: 'Stellglieder'
+  - index: 306
+    type: string
+    value: Elementy wykonawcze
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sgl1_asc5
+      Original: 'Stellglieder'
+  - index: 378
+    type: string
+    value: Elementy wykonawcze
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sgl1_dsc3
+      Original: 'Stellglieder'
+  - index: 475
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 491
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 508
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 518
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 542
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 547
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 552
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 557
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 562
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 567
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 572
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 577
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 582
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 587
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 592
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 597
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 602
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 616
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 630
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 644
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 658
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 672
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 686
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 700
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 715
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 729
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 745
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 762
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 779
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 796
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 813
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 830
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 847
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 864
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 874
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 898
+    type: string
+    value: Numer BB
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BB-Nummer'
+  - index: 915
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 927
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 932
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 937
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 942
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 947
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 952
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5
+      Original: 'Status lesen'
+  - index: 968
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 977
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'vorne links'
+  - index: 992
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'vorne rechts'
+  - index: 1007
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'hinten links'
+  - index: 1022
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abs5 line 0
+      Original: 'hinten rechts'
+  - index: 1035
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 1
+      Original: 'Bremslichtschalter'
+  - index: 1044
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abs5 line 1
+      Original: 'EIN  '
+  - index: 1045
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abs5 line 1
+      Original: 'AUS  '
+  - index: 1048
+    type: string
+    value: Silnik pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 2
+      Original: 'Pumpenmotor'
+  - index: 1057
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abs5 line 2
+      Original: 'EIN  '
+  - index: 1058
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abs5 line 2
+      Original: 'AUS  '
+  - index: 1061
+    type: string
+    value: Przekaznik zaworow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abs5 line 3
+      Original: 'Ventilrelais'
+  - index: 1070
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abs5 line 3
+      Original: 'EIN  '
+  - index: 1071
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abs5 line 3
+      Original: 'AUS  '
+  - index: 1072
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5
+      Original: 'Status lesen'
+  - index: 1088
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1097
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'vorne links'
+  - index: 1112
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'vorne rechts'
+  - index: 1127
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'hinten links'
+  - index: 1142
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 0
+      Original: 'hinten rechts'
+  - index: 1159
+    type: string
+    value: Przepustnica wartosc rzecz.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 1
+      Original: 'Drosselklappen Istwert'
+  - index: 1174
+    type: string
+    value: Obroty silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 1
+      Original: 'Motordrehzahl'
+  - index: 1177
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5 line 1
+      Original: '[1/min]'
+  - index: 1187
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 2
+      Original: 'Bremslichtschalter'
+  - index: 1196
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 2
+      Original: 'EIN  '
+  - index: 1197
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 2
+      Original: 'AUS  '
+  - index: 1200
+    type: string
+    value: Silnik pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 3
+      Original: 'Pumpenmotor'
+  - index: 1209
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 3
+      Original: 'EIN  '
+  - index: 1210
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 3
+      Original: 'AUS  '
+  - index: 1213
+    type: string
+    value: Przekaznik zaworow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 4
+      Original: 'Ventilrelais'
+  - index: 1222
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 4
+      Original: 'EIN  '
+  - index: 1223
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 4
+      Original: 'AUS  '
+  - index: 1226
+    type: string
+    value: Przycisk wylaczania ASC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 5
+      Original: 'ASC Passivtaster'
+  - index: 1235
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 5
+      Original: 'EIN  '
+  - index: 1236
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 5
+      Original: 'AUS  '
+  - index: 1239
+    type: string
+    value: Wylacznik hamulca recznego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5 line 6
+      Original: 'Handbremsschalter'
+  - index: 1248
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5 line 6
+      Original: 'EIN  '
+  - index: 1249
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5 line 6
+      Original: 'AUS  '
+  - index: 1250
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d
+      Original: 'Status lesen'
+  - index: 1266
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1275
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'vorne links'
+  - index: 1290
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'vorne rechts'
+  - index: 1305
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'hinten links'
+  - index: 1320
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 0
+      Original: 'hinten rechts'
+  - index: 1337
+    type: string
+    value: Obroty silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 1
+      Original: 'Motordrehzahl'
+  - index: 1340
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 1
+      Original: '[1/min]'
+  - index: 1350
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 2
+      Original: 'Bremslichtschalter'
+  - index: 1359
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 2
+      Original: 'EIN  '
+  - index: 1360
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 2
+      Original: 'AUS  '
+  - index: 1363
+    type: string
+    value: Silnik pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 3
+      Original: 'Pumpenmotor'
+  - index: 1372
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 3
+      Original: 'EIN  '
+  - index: 1373
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 3
+      Original: 'AUS  '
+  - index: 1376
+    type: string
+    value: Przekaznik zaworow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 4
+      Original: 'Ventilrelais'
+  - index: 1385
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 4
+      Original: 'EIN  '
+  - index: 1386
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 4
+      Original: 'AUS  '
+  - index: 1389
+    type: string
+    value: Przycisk wylaczania ASC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 5
+      Original: 'ASC Passivtaster'
+  - index: 1398
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 5
+      Original: 'EIN  '
+  - index: 1399
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 5
+      Original: 'AUS  '
+  - index: 1402
+    type: string
+    value: Wylacznik hamulca recznego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 6
+      Original: 'Handbremsschalter'
+  - index: 1411
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_asc5d line 6
+      Original: 'EIN  '
+  - index: 1412
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_asc5d line 6
+      Original: 'AUS  '
+  - index: 1415
+    type: string
+    value: Sygnal dawki wtrysku
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_asc5d line 7
+      Original: 'Einspritzmengensignal'
+  - index: 1424
+    type: string
+    value: ASC w regulacji
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 7
+      Original: 'ASC geregelt'
+  - index: 1439
+    type: string
+    value: bez regulacji
+    notes: |-
+      usage: ui — text#2 — in screen s_status_asc5d line 7
+      Original: 'ungeregelt'
+  - index: 1450
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5
+      Original: 'Status lesen'
+  - index: 1466
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1475
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'vorne links'
+  - index: 1490
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'vorne rechts'
+  - index: 1505
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'hinten links'
+  - index: 1520
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 0
+      Original: 'hinten rechts'
+  - index: 1537
+    type: string
+    value: Przepustnica wartosc rzecz.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 1
+      Original: 'Drosselklappen Istwert'
+  - index: 1552
+    type: string
+    value: Obroty silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 1
+      Original: 'Motordrehzahl'
+  - index: 1555
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_abd5 line 1
+      Original: '[1/min]'
+  - index: 1565
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 2
+      Original: 'Bremslichtschalter'
+  - index: 1574
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 2
+      Original: 'EIN  '
+  - index: 1575
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 2
+      Original: 'AUS  '
+  - index: 1578
+    type: string
+    value: Silnik pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 3
+      Original: 'Pumpenmotor'
+  - index: 1587
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 3
+      Original: 'EIN  '
+  - index: 1588
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 3
+      Original: 'AUS  '
+  - index: 1591
+    type: string
+    value: Przekaznik zaworow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 4
+      Original: 'Ventilrelais'
+  - index: 1600
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 4
+      Original: 'EIN  '
+  - index: 1601
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 4
+      Original: 'AUS  '
+  - index: 1604
+    type: string
+    value: Wylacznik hamulca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 5
+      Original: 'Bremsschalter'
+  - index: 1613
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 5
+      Original: 'EIN  '
+  - index: 1614
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 5
+      Original: 'AUS  '
+  - index: 1617
+    type: string
+    value: Wylacznik hamulca recznego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 6
+      Original: 'Handbremsschalter'
+  - index: 1626
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 6
+      Original: 'EIN  '
+  - index: 1627
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 6
+      Original: 'AUS  '
+  - index: 1630
+    type: string
+    value: Wylacznik sprzegla
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abd5 line 7
+      Original: 'Kupplungsschalter'
+  - index: 1639
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abd5 line 7
+      Original: 'EIN  '
+  - index: 1640
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abd5 line 7
+      Original: 'AUS  '
+  - index: 1641
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5
+      Original: 'Status lesen'
+  - index: 1657
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1666
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'vorne links'
+  - index: 1681
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'vorne rechts'
+  - index: 1696
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'hinten links'
+  - index: 1711
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 0
+      Original: 'hinten rechts'
+  - index: 1728
+    type: string
+    value: Kat skretu
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 1
+      Original: 'Lenkwinkel'
+  - index: 1731
+    type: string
+    value: "[st.]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 1
+      Original: '[Grad]'
+  - index: 1743
+    type: string
+    value: Obroty silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 1
+      Original: 'Motordrehzahl'
+  - index: 1746
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc5 line 1
+      Original: '[1/min]'
+  - index: 1756
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 2
+      Original: 'Bremslichtschalter'
+  - index: 1765
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 2
+      Original: 'EIN  '
+  - index: 1766
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 2
+      Original: 'AUS  '
+  - index: 1769
+    type: string
+    value: Silnik pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 3
+      Original: 'Pumpenmotor'
+  - index: 1778
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 3
+      Original: 'EIN  '
+  - index: 1779
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 3
+      Original: 'AUS  '
+  - index: 1782
+    type: string
+    value: Przekaznik zaworow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 4
+      Original: 'Ventilrelais'
+  - index: 1791
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 4
+      Original: 'EIN  '
+  - index: 1792
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 4
+      Original: 'AUS  '
+  - index: 1795
+    type: string
+    value: Przycisk wylaczania ASC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 5
+      Original: 'ASC Passivtaster'
+  - index: 1804
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 5
+      Original: 'EIN  '
+  - index: 1805
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 5
+      Original: 'AUS  '
+  - index: 1808
+    type: string
+    value: Wylacznik hamulca recznego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 6
+      Original: 'Handbremsschalter'
+  - index: 1817
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 6
+      Original: 'EIN  '
+  - index: 1818
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 6
+      Original: 'AUS  '
+  - index: 1821
+    type: string
+    value: Aktywna os tylna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc5 line 7
+      Original: 'Aktive Hinterachse'
+  - index: 1830
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc5 line 7
+      Original: 'EIN  '
+  - index: 1831
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc5 line 7
+      Original: 'AUS  '
+  - index: 1832
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3
+      Original: 'Status lesen'
+  - index: 1844
+    type: string
+    value: < F1 >  Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F1 >  Radgeschwindigkeiten'
+  - index: 1849
+    type: string
+    value: < F2 >  Wejscia analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F2 >  Analogeingänge'
+  - index: 1854
+    type: string
+    value: < F3 >  Wejscia, wyjscia cyfrowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F3 >  Digitale Ein-, Ausgänge'
+  - index: 1864
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1869
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1874
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '< F10>  Ende'
+  - index: 1879
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1884
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1889
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_geschw
+      Original: 'Status lesen'
+  - index: 1905
+    type: string
+    value: Predkosci kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_geschw line 0
+      Original: 'Radgeschwindigkeiten'
+  - index: 1914
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'vorne links'
+  - index: 1929
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'vorne rechts'
+  - index: 1944
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'hinten links'
+  - index: 1959
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_geschw line 0
+      Original: 'hinten rechts'
+  - index: 1970
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_analog
+      Original: 'Status lesen'
+  - index: 1990
+    type: string
+    value: Kat skretu
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: 'Lenkwinkel'
+  - index: 1993
+    type: string
+    value: "[st.]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: '[Grad]'
+  - index: 2005
+    type: string
+    value: Predkosc odchylenia
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: 'Drehrate'
+  - index: 2008
+    type: string
+    value: "[st./s]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 0
+      Original: '[Grad/sec]'
+  - index: 2022
+    type: string
+    value: Cisnienie
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 1
+      Original: 'Druck'
+  - index: 2037
+    type: string
+    value: Przyspieszenie poprzeczne
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 1
+      Original: 'Querbeschleunigung'
+  - index: 2054
+    type: string
+    value: Przycisk wylaczania
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: 'Passivtaster'
+  - index: 2057
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: '[Volt]'
+  - index: 2069
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: 'Bremslichtschalter'
+  - index: 2072
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 2
+      Original: '[Volt]'
+  - index: 2086
+    type: string
+    value: Zacisk 15
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: 'Klemme 15'
+  - index: 2089
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: '[Volt]'
+  - index: 2101
+    type: string
+    value: Czujnik predkosci kola
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: 'Drehzahlfühler'
+  - index: 2104
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_analog line 3
+      Original: '[Volt]'
+  - index: 2112
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital
+      Original: 'Status lesen'
+  - index: 2128
+    type: string
+    value: Przycisk wylaczania DSC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 0
+      Original: 'DSC-Passivtaster'
+  - index: 2137
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 0
+      Original: 'EIN  '
+  - index: 2138
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 0
+      Original: 'AUS  '
+  - index: 2141
+    type: string
+    value: Przycisk wlaczania HDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 1
+      Original: 'HDC-Aktivtaster'
+  - index: 2150
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 1
+      Original: 'EIN  '
+  - index: 2151
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 1
+      Original: 'AUS  '
+  - index: 2154
+    type: string
+    value: Wylacznik hamulca recznego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 2
+      Original: 'Handbremsschalter'
+  - index: 2163
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 2
+      Original: 'EIN  '
+  - index: 2164
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 2
+      Original: 'AUS  '
+  - index: 2167
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 3
+      Original: 'Bremslichtschalter'
+  - index: 2176
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 3
+      Original: 'EIN  '
+  - index: 2177
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 3
+      Original: 'AUS  '
+  - index: 2180
+    type: string
+    value: Zawor wlotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 4
+      Original: 'Einlaßventil vorne links'
+  - index: 2189
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 4
+      Original: 'EIN  '
+  - index: 2190
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 4
+      Original: 'AUS  '
+  - index: 2193
+    type: string
+    value: Zawor wylotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 5
+      Original: 'Auslaßventil vorne links'
+  - index: 2202
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 5
+      Original: 'EIN  '
+  - index: 2203
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 5
+      Original: 'AUS  '
+  - index: 2206
+    type: string
+    value: Zawor wlotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 6
+      Original: 'Einlaßventil hinten rechts'
+  - index: 2215
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 6
+      Original: 'EIN  '
+  - index: 2216
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 6
+      Original: 'AUS  '
+  - index: 2219
+    type: string
+    value: Zawor wylotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 7
+      Original: 'Auslaßventil hinten rechts'
+  - index: 2228
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 7
+      Original: 'EIN  '
+  - index: 2229
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 7
+      Original: 'AUS  '
+  - index: 2232
+    type: string
+    value: Zawor wlotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 8
+      Original: 'Einlaßventil vorne rechts'
+  - index: 2241
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 8
+      Original: 'EIN  '
+  - index: 2242
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 8
+      Original: 'AUS  '
+  - index: 2245
+    type: string
+    value: Zawor wylotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 9
+      Original: 'Auslaßventil vorne rechts'
+  - index: 2254
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 9
+      Original: 'EIN  '
+  - index: 2255
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 9
+      Original: 'AUS  '
+  - index: 2258
+    type: string
+    value: Zawor wlotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 10
+      Original: 'Einlaßventil hinten links'
+  - index: 2267
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 10
+      Original: 'EIN  '
+  - index: 2268
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 10
+      Original: 'AUS  '
+  - index: 2271
+    type: string
+    value: Zawor wylotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 11
+      Original: 'Auslaßventil hinten links'
+  - index: 2280
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 11
+      Original: 'EIN  '
+  - index: 2281
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 11
+      Original: 'AUS  '
+  - index: 2284
+    type: string
+    value: Zawor przelaczajacy os przednia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 12
+      Original: 'Umschaltventil Vorderachse'
+  - index: 2293
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 12
+      Original: 'EIN  '
+  - index: 2294
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 12
+      Original: 'AUS  '
+  - index: 2297
+    type: string
+    value: Zawor przelaczajacy os tylna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 13
+      Original: 'Umschaltventil Hinterachse'
+  - index: 2306
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 13
+      Original: 'EIN  '
+  - index: 2307
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 13
+      Original: 'AUS  '
+  - index: 2310
+    type: string
+    value: Zawor ladowania wstepnego os przednia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 14
+      Original: 'Vorladeventil Vorderachse'
+  - index: 2319
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 14
+      Original: 'EIN  '
+  - index: 2320
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 14
+      Original: 'AUS  '
+  - index: 2323
+    type: string
+    value: Zawor ladowania wstepnego os tylna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 15
+      Original: 'Vorladeventil Hinterachse'
+  - index: 2332
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 15
+      Original: 'EIN  '
+  - index: 2333
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 15
+      Original: 'AUS  '
+  - index: 2336
+    type: string
+    value: Silnik pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 16
+      Original: 'Pumpenmotor'
+  - index: 2345
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 16
+      Original: 'EIN  '
+  - index: 2346
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 16
+      Original: 'AUS  '
+  - index: 2349
+    type: string
+    value: Pompa ladowania wstepnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_dsc3_digital line 17
+      Original: 'Vorladepumpe'
+  - index: 2358
+    type: string
+    value: "WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_dsc3_digital line 17
+      Original: 'EIN  '
+  - index: 2359
+    type: string
+    value: "WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_dsc3_digital line 17
+      Original: 'AUS  '
+  - index: 2380
+    type: string
+    value: Obroty silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_can line 0
+      Original: 'Motordrehzahl'
+  - index: 2383
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_dsc3_can line 0
+      Original: '[1/min]'
+  - index: 2391
+    type: string
+    value: Sterowanie elementu wykonawczego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Stellglied ansteuern'
+  - index: 2403
+    type: string
+    value: < F1 >  Elementy wykonawcze
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Stellglieder'
+  - index: 2408
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2413
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2418
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2423
+    type: string
+    value: Sterowanie elementu wykonawczego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5
+      Original: 'Stellglied ansteuern'
+  - index: 2435
+    type: string
+    value: < F1 >  Zawor wlotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F1 >  Einlaßventil vorne links'
+  - index: 2440
+    type: string
+    value: < F2 >  Zawor wlotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F2 >  Einlaßventil vorne rechts'
+  - index: 2445
+    type: string
+    value: < F3 >  Zawor wlotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F3 >  Einlaßventil hinten links'
+  - index: 2450
+    type: string
+    value: < F4 >  Zawor wlotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F4 >  Einlaßventil hinten rechts'
+  - index: 2455
+    type: string
+    value: < F5 >  Zawor wlotowy tylny (3-kanalowy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F5 >  Einlaßventil hinten (3-Kanal)'
+  - index: 2460
+    type: string
+    value: < F6 >  Pompa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F6 >  Pumpe'
+  - index: 2465
+    type: string
+    value: <Shift> + < F1 >  Zawor wylotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F1 >  Auslaßventil vorne links'
+  - index: 2470
+    type: string
+    value: <Shift> + < F2 >  Zawor wylotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F2 >  Auslaßventil vorne rechts'
+  - index: 2475
+    type: string
+    value: <Shift> + < F3 >  Zawor wylotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F3 >  Auslaßventil hinten links'
+  - index: 2480
+    type: string
+    value: <Shift> + < F4 >  Zawor wylotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F4 >  Auslaßventil hinten rechts'
+  - index: 2485
+    type: string
+    value: <Shift> + < F5 >  Zawor wylotowy tylny (3-kanalowy)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F5 >  Auslaßventil hinten (3-Kanal)'
+  - index: 2490
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '< F10>  Zurück'
+  - index: 2495
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_abs5 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2500
+    type: string
+    value: Sterowanie elementu wykonawczego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5
+      Original: 'Stellglied ansteuern'
+  - index: 2512
+    type: string
+    value: < F1 >  Zawor wlotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F1 >  Einlaßventil vorne links'
+  - index: 2517
+    type: string
+    value: < F2 >  Zawor wlotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F2 >  Einlaßventil vorne rechts'
+  - index: 2522
+    type: string
+    value: < F3 >  Zawor wlotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F3 >  Einlaßventil hinten links'
+  - index: 2527
+    type: string
+    value: < F4 >  Zawor wlotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F4 >  Einlaßventil hinten rechts'
+  - index: 2532
+    type: string
+    value: < F5 >  Pompa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F5 >  Pumpe'
+  - index: 2537
+    type: string
+    value: < F6 >  Zawor przelaczajacy ASC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F6 >  ASC Umschaltventil'
+  - index: 2542
+    type: string
+    value: <Shift> + < F1 >  Zawor wylotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F1 >  Auslaßventil vorne links'
+  - index: 2547
+    type: string
+    value: <Shift> + < F2 >  Zawor wylotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F2 >  Auslaßventil vorne rechts'
+  - index: 2552
+    type: string
+    value: <Shift> + < F3 >  Zawor wylotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F3 >  Auslaßventil hinten links'
+  - index: 2557
+    type: string
+    value: <Shift> + < F4 >  Zawor wylotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F4 >  Auslaßventil hinten rechts'
+  - index: 2562
+    type: string
+    value: <Shift> + < F6 >  Zawor odcinajacy ASC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F6 >  ASC Absperrventil'
+  - index: 2567
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '< F10>  Zurück'
+  - index: 2572
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_asc5 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2577
+    type: string
+    value: Sterowanie elementu wykonawczego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3
+      Original: 'Stellglied ansteuern'
+  - index: 2589
+    type: string
+    value: < F1 >  Zawor wlotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F1 >  Einlaßventil vorne links'
+  - index: 2594
+    type: string
+    value: < F2 >  Zawor wlotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F2 >  Einlaßventil vorne rechts'
+  - index: 2599
+    type: string
+    value: < F3 >  Zawor wlotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F3 >  Einlaßventil hinten links'
+  - index: 2604
+    type: string
+    value: < F4 >  Zawor wlotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F4 >  Einlaßventil hinten rechts'
+  - index: 2609
+    type: string
+    value: < F5 >  Pompa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F5 >  Pumpe'
+  - index: 2614
+    type: string
+    value: < F6 >  Zawor przelaczajacy ASC 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F6 >  ASC Umschaltventil 1'
+  - index: 2619
+    type: string
+    value: < F7 >  Zawor ladowania wst. ASC 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F7 >  ASC Vorladeventil 1'
+  - index: 2624
+    type: string
+    value: <Shift> + < F1 >  Zawor wylotowy przedni lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F1 >  Auslaßventil vorne links'
+  - index: 2629
+    type: string
+    value: <Shift> + < F2 >  Zawor wylotowy przedni prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F2 >  Auslaßventil vorne rechts'
+  - index: 2634
+    type: string
+    value: <Shift> + < F3 >  Zawor wylotowy tylny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F3 >  Auslaßventil hinten links'
+  - index: 2639
+    type: string
+    value: <Shift> + < F4 >  Zawor wylotowy tylny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F4 >  Auslaßventil hinten rechts'
+  - index: 2644
+    type: string
+    value: <Shift> + < F5 >  Pompa ladowania wst. 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F5 >  Vorladepumpe 1'
+  - index: 2649
+    type: string
+    value: <Shift> + < F6 >  Zawor przelaczajacy ASC 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F6 >  ASC Umschaltventil 2'
+  - index: 2654
+    type: string
+    value: <Shift> + < F7 >  Zawor ladowania wst. ASC 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F7 >  ASC Vorladeventil 2'
+  - index: 2659
+    type: string
+    value: <Shift> + < F8 >  Pompa ladowania wst. 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F8 >  Vorladepumpe 2'
+  - index: 2664
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '< F10>  Zurück'
+  - index: 2669
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sgl1_dsc3 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2676
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2684
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2686
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2695
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2696
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2697
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2698
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2700
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2717
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2740
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2741
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2742
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2743
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2744
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2745
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 1
+    value: Predk.
+    notes: "Original: 'Gesch'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 2
+    value: Analog.
+    notes: "Original: 'Analog'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 3
+    value: Cyfrowe
+    notes: "Original: 'Digital'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_dsc3
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 1
+    value: ZWl PL
+    notes: "Original: 'EV VL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 11
+    value: ZWy PL
+    notes: "Original: 'AV VL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 2
+    value: ZWl PP
+    notes: "Original: 'EV VR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 12
+    value: ZWy PP
+    notes: "Original: 'AV VR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 3
+    value: ZWl LT
+    notes: "Original: 'EV HL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 13
+    value: ZWy LT
+    notes: "Original: 'AV HL'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 4
+    value: ZWl PT
+    notes: "Original: 'EV HR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 14
+    value: ZWy PT
+    notes: "Original: 'AV HR'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 5
+    value: ZWl T
+    notes: "Original: 'EV H'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 15
+    value: ZWy T
+    notes: "Original: 'AV H'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 6
+    value: Pompa
+    notes: "Original: 'Pumpe'"
+  - kind: menu_item
+    parent: m_sgl1_abs5
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 1
+    value: ZWl PL
+    notes: "Original: 'EV VL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 11
+    value: ZWy PL
+    notes: "Original: 'AV VL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 2
+    value: ZWl PP
+    notes: "Original: 'EV VR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 12
+    value: ZWy PP
+    notes: "Original: 'AV VR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 3
+    value: ZWl LT
+    notes: "Original: 'EV HL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 13
+    value: ZWy LT
+    notes: "Original: 'AV HL'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 4
+    value: ZWl PT
+    notes: "Original: 'EV HR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 14
+    value: ZWy PT
+    notes: "Original: 'AV HR'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 5
+    value: Pompa
+    notes: "Original: 'Pumpe'"
+  - kind: menu_item
+    parent: m_sgl1_asc5
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 1
+    value: ZWl PL
+    notes: "Original: 'EV VL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 11
+    value: ZWy PL
+    notes: "Original: 'AV VL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 2
+    value: ZWl PP
+    notes: "Original: 'EV VR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 12
+    value: ZWy PP
+    notes: "Original: 'AV VR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 3
+    value: ZWl LT
+    notes: "Original: 'EV HL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 13
+    value: ZWy LT
+    notes: "Original: 'AV HL'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 4
+    value: ZWl PT
+    notes: "Original: 'EV HR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 14
+    value: ZWy PT
+    notes: "Original: 'AV HR'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 5
+    value: Pompa
+    notes: "Original: 'Pumpe'"
+  - kind: menu_item
+    parent: m_sgl1_dsc3
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 1
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 2
+    value: Silnik pompy
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_abs5
+    slot: 3
+    value: Przekaznik zaworow
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 1
+    value: Przepustnica wart. rzecz. obroty silnika
+    notes: "Original: 'Drosselklappen Istwert Motordrehzahl'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 2
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 3
+    value: Silnik pompy
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 4
+    value: Przekaznik zaworow
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 5
+    value: Przycisk wylaczenia ASC
+    notes: "Original: 'ASC Passivtaster'"
+  - kind: line
+    parent: s_status_asc5
+    slot: 6
+    value: Wylacznik hamulca recznego
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 1
+    value: Obroty silnika
+    notes: "Original: 'Motordrehzahl'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 2
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 3
+    value: Silnik pompy
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 4
+    value: Przekaznik zaworow
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 5
+    value: Przycisk wylaczenia ASC
+    notes: "Original: 'ASC Passivtaster'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 6
+    value: Wylacznik hamulca recznego
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_asc5d
+    slot: 7
+    value: Sygnal dawki wtrysku
+    notes: "Original: 'Einspritzmengensignal'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 1
+    value: Przepustnica wart. rzecz., obroty silnika
+    notes: "Original: 'Drosselklappen Istwert, Motordrehzahl'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 2
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 3
+    value: Silnik pompy
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 4
+    value: Przekaznik zaworow
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 5
+    value: Wylacznik hamulca
+    notes: "Original: 'Bremsschalter'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 6
+    value: Wylacznik hamulca recznego
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_abd5
+    slot: 7
+    value: Wylacznik sprzegla
+    notes: "Original: 'Kupplungsschalter'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 1
+    value: Kat skretu, obroty silnika
+    notes: "Original: 'Lenkwinkel, Motordrehzahl'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 2
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 3
+    value: Silnik pompy
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 4
+    value: Przekaznik zaworow
+    notes: "Original: 'Ventilrelais'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 5
+    value: Przycisk wylaczenia ASC
+    notes: "Original: 'ASC Passivtaster'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 6
+    value: Wylacznik hamulca recznego
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_dsc5
+    slot: 7
+    value: Aktywna tylna os
+    notes: "Original: 'Aktive Hinterachse'"
+  - kind: line
+    parent: s_status_dsc3_geschw
+    slot: 0
+    value: Predkosci kol
+    notes: "Original: 'Radgeschwindigkeiten'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 0
+    value: Kat skretu, predkosc odchylenia
+    notes: "Original: 'Lenkwinkel, Drehrate'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 1
+    value: Cisnienie, przyspieszenie poprzeczne
+    notes: "Original: 'Druck, Querbeschleunigung'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 2
+    value: Przycisk pasywny, wylacznik swiatel stopu
+    notes: "Original: 'Passivtaster, Bremslichtschalter'"
+  - kind: line
+    parent: s_status_dsc3_analog
+    slot: 3
+    value: Zacisk 15, czujnik predkosci
+    notes: "Original: 'Klemme 15, Drehzahlfühler'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 0
+    value: Przycisk wylaczenia DSC
+    notes: "Original: 'DSC-Passivtaster'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 1
+    value: Przycisk wlaczenia HDC
+    notes: "Original: 'HDC-Aktivtaster'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 2
+    value: Wylacznik hamulca recznego
+    notes: "Original: 'Handbremsschalter'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 3
+    value: Wylacznik swiatel stopu
+    notes: "Original: 'Bremslichtschalter'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 4
+    value: Zawor wlotowy przedni lewy
+    notes: "Original: 'Einlaßventil vorne links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 5
+    value: Zawor wylotowy przedni lewy
+    notes: "Original: 'Auslaßventil vorne links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 6
+    value: Zawor wlotowy tylny prawy
+    notes: "Original: 'Einlaßventil hinten rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 7
+    value: Zawor wylotowy tylny prawy
+    notes: "Original: 'Auslaßventil hinten rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 8
+    value: Zawor wlotowy przedni prawy
+    notes: "Original: 'Einlaßventil vorne rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 9
+    value: Zawor wylotowy przedni prawy
+    notes: "Original: 'Auslaßventil vorne rechts'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 10
+    value: Zawor wlotowy tylny lewy
+    notes: "Original: 'Einlaßventil hinten links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 11
+    value: Zawor wylotowy tylny lewy
+    notes: "Original: 'Auslaßventil hinten links'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 12
+    value: Zawor przelaczajacy przednia os
+    notes: "Original: 'Umschaltventil Vorderachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 13
+    value: Zawor przelaczajacy tylna os
+    notes: "Original: 'Umschaltventil Hinterachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 14
+    value: Zawor wstepnego ladowania przednia os
+    notes: "Original: 'Vorladeventil Vorderachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 15
+    value: Zawor wstepnego ladowania tylna os
+    notes: "Original: 'Vorladeventil Hinterachse'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 16
+    value: Silnik pompy
+    notes: "Original: 'Pumpenmotor'"
+  - kind: line
+    parent: s_status_dsc3_digital
+    slot: 17
+    value: Pompa wstepnego ladowania
+    notes: "Original: 'Vorladepumpe'"
+  - kind: line
+    parent: s_status_dsc3_can
+    slot: 0
+    value: Obroty silnika
+    notes: "Original: 'Motordrehzahl'"
