@@ -1,0 +1,1584 @@
+inpax_patch_version: 1
+original:
+  name: NAVI.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 1232ea4a22ce7a0c246d67f44561aa6c6d7178e599255ecd34d49ece37bbe818
+target_encoding: cp1252
+description: |-
+  Polish translation of NAVI.IPO, the INPA script for the E46 navigation computer: menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:36.551Z
+patches:
+  - index: 9
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 69
+    type: string
+    value: Sterownik zapisuje teraz automatycznie przy power-down.
+    notes: |-
+      usage: ui — infobox#1 — in menu m_main item 14
+      Original: 'Das Steuergerät speichert nun automatisch bei Power-Down.'
+  - index: 85
+    type: string
+    value: Sterownik NIE zapisuje juz automatycznie.
+    notes: |-
+      usage: ui — infobox#1 — in menu m_main item 15
+      Original: 'Das Steuergerät speichert nun NICHT mehr automatisch.'
+  - index: 112
+    type: string
+    value: Komputer nawigacji oczekuje teraz plyty CD do ladowania oprogramowania.
+    notes: |-
+      usage: ui — infobox#1 — in menu m_main item 17
+      Original: 'Der Navi - Rechner erwartet nun eine CD zum Software laden.'
+  - index: 115
+    type: string
+    value: Komputer nawigacji oczekuje teraz plyty CD do ladowania oprogramowania.
+    notes: |-
+      usage: ui — infobox#1 — in menu m_main item 17
+      Original: 'Der Navi - Rechner erwartet nun eine CD zum Software laden.'
+  - index: 123
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 133
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 136
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 142
+    type: string
+    value: Uwaga! Aktualny status tylko po autotescie.
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Achtung! Aktueller Status nur nach Selbsttest.'
+  - index: 155
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 169
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 172
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 215
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 218
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 231
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 250
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 263
+    type: string
+    value: Autotest
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 1
+      Original: 'Selbsttest'
+  - index: 266
+    type: string
+    value: Autotest zostal uruchomiony.
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 1
+      Original: 'Selbsttest wurde angestoßen.'
+  - index: 272
+    type: string
+    value: Czas trwania ok. 30 s.
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 1
+      Original: 'Laufzeit ca.30 sec.'
+  - index: 289
+    type: string
+    value: Tryb uspienia
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 2
+      Original: 'Sleep-Mode'
+  - index: 292
+    type: string
+    value: Tryb uspienia zostal aktywowany!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 2
+      Original: 'Sleep-Mode wurde aktiviert!'
+  - index: 325
+    type: string
+    value: Modyfikacja jezykow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sprache
+      Original: 'Sprach Modifikation'
+  - index: 346
+    type: string
+    value: Kasowanie jezykow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_sprache item 3
+      Original: 'Sprachen löschen'
+  - index: 349
+    type: string
+    value: Jezyki i flaga SW-Demand zresetowane!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_sprache item 3
+      Original: 'Sprachen und SW-Demand-Flag zurückgesetzt!'
+  - index: 378
+    type: string
+    value: Wybor jezykow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sprache_auswahl
+      Original: 'Sprach Auswahl'
+  - index: 414
+    type: string
+    value: Zapis wyboru jezykow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sprachen_schreiben
+      Original: 'Sprach Auswahl schreiben'
+  - index: 431
+    type: string
+    value: Modyfikacja jezykow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_sprachen_schreiben item 2
+      Original: 'Sprach Modifikation'
+  - index: 434
+    type: string
+    value: Wyslano 3 nowe jezyki!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_sprachen_schreiben item 2
+      Original: 'Es wurden 3 neue Sprachen gesendet!'
+  - index: 439
+    type: string
+    value: Wybor
+    notes: |-
+      usage: ui — infobox#0 — in menu m_sprachen_schreiben item 2
+      Original: 'Auswahl'
+  - index: 440
+    type: string
+    value: Najpierw wybierz 3 jezyki!
+    notes: |-
+      usage: ui — infobox#1 — in menu m_sprachen_schreiben item 2
+      Original: 'Bitte zunächst 3 Sprachen auswählen!'
+  - index: 457
+    type: string
+    value: Modyfikacja jezykow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_sprachen_schreiben item 4
+      Original: 'Sprach Modifikation'
+  - index: 460
+    type: string
+    value: "Wyslano 3 nowe jezyki!: holenderski, angielski UK i francuski"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_sprachen_schreiben item 4
+      Original: 'Es wurden 3 neue Sprachen gesendet!: holländisch, englisch UK und französisch'
+  - index: 465
+    type: string
+    value: Holenderski
+    notes: |-
+      usage: ui — infobox#0 — in menu m_sprachen_schreiben item 4
+      Original: 'Holländisch'
+  - index: 466
+    type: string
+    value: Ta funkcja nie jest obslugiwana przez te wersje oprogramowania
+    notes: |-
+      usage: ui — infobox#1 — in menu m_sprachen_schreiben item 4
+      Original: 'Diese Funktion wird von dieser Softwareversion nich unterstützt'
+  - index: 480
+    type: string
+    value: Modyfikacja jezykow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_sprachen_schreiben item 5
+      Original: 'Sprach Modifikation'
+  - index: 483
+    type: string
+    value: "Wyslano 3 nowe jezyki!: rosyjski, niemiecki i angielski UK"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_sprachen_schreiben item 5
+      Original: 'Es wurden 3 neue Sprachen gesendet!: Russisch, deutsch und englisch UK'
+  - index: 488
+    type: string
+    value: Rosyjski
+    notes: |-
+      usage: ui — infobox#0 — in menu m_sprachen_schreiben item 5
+      Original: 'Russisch'
+  - index: 489
+    type: string
+    value: Ta funkcja nie jest obslugiwana przez te wersje oprogramowania
+    notes: |-
+      usage: ui — infobox#1 — in menu m_sprachen_schreiben item 5
+      Original: 'Diese Funktion wird von dieser Softwareversion nich unterstützt'
+  - index: 509
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 525
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 542
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 552
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 576
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 581
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 586
+    type: string
+    value: < F3 >  Odczyt kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung lesen'
+  - index: 591
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 596
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 601
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 606
+    type: string
+    value: < F7 >  Parametry systemu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  System Parameter'
+  - index: 611
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 616
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 621
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 626
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 631
+    type: string
+    value: <Shift> + < F4 >  Zapis NVR wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F4 >  NVR speichern ein'
+  - index: 636
+    type: string
+    value: <Shift> + < F5 >  Zapis NVR wyl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F5 >  NVR speichern aus'
+  - index: 641
+    type: string
+    value: "                  ---> !Zabezpiecz komputer!"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '                  ---> !Rechner sichern!'
+  - index: 646
+    type: string
+    value: <Shift> + < F7 >  Ustaw flage software-demand
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F7 >  Software-demand-Flag setzen'
+  - index: 651
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 656
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 661
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 666
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 680
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 694
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 708
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 722
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 736
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 750
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 764
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 779
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 793
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 809
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 826
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 843
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 860
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 877
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 894
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 911
+    type: string
+    value: Wariant sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarevariante'
+  - index: 928
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 945
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 955
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 980
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 992
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 997
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1002
+    type: string
+    value: < F4 >  Autotest z odczytem pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F4 >  Selbsttest mit Fehlerspeicher lesen'
+  - index: 1007
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1012
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1017
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1028
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in screen s_fehler_selbsttest
+      Original: 'Fehlerspeicher lesen'
+  - index: 1031
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_fehler_selbsttest
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 1044
+    type: string
+    value: Wynik po autotescie
+    notes: |-
+      usage: ui — viewopen#1 — in screen s_fehler_selbsttest
+      Original: 'Ergebnis nach Selbsttest'
+  - index: 1048
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 1060
+    type: string
+    value: < F1 >  Autotest
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Selbsttest'
+  - index: 1065
+    type: string
+    value: < F2 >  Tryb uspienia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Sleep Mode'
+  - index: 1070
+    type: string
+    value: < F3 >  Modyfikacja jezykow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Sprach Modifikation'
+  - index: 1075
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1080
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 1085
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1090
+    type: string
+    value: Modyfikacja jezykow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprach_modi
+      Original: 'Sprach Modifikation'
+  - index: 1102
+    type: string
+    value: < F1 >  Odczyt aktualnych jezykow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprach_modi line 0
+      Original: '< F1 >  Aktuelle Sprachen lesen'
+  - index: 1107
+    type: string
+    value: < F2 >  Wybierz nowe jezyki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprach_modi line 0
+      Original: '< F2 >  Neue Sprachen auswählen'
+  - index: 1112
+    type: string
+    value: < F3 >  Kasuj jezyki i flage SW-Demand
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprach_modi line 0
+      Original: '< F3 >  Sprachen und SW-Demand-Flag löschen'
+  - index: 1117
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprach_modi line 0
+      Original: '< F10>  Zurück'
+  - index: 1122
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprach_modi line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1127
+    type: string
+    value: Jezyki i status oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen
+      Original: 'Sprachen und Software Status'
+  - index: 1143
+    type: string
+    value: Status oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 0
+      Original: 'Software Status'
+  - index: 1162
+    type: string
+    value: Aktualnie zaladowane jezyki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 1
+      Original: 'Aktuell geladene Sprachen'
+  - index: 1167
+    type: string
+    value: Jezyk 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 1
+      Original: 'Sprache 1'
+  - index: 1184
+    type: string
+    value: Jezyk 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 1
+      Original: 'Sprache 2'
+  - index: 1201
+    type: string
+    value: Jezyk 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 1
+      Original: 'Sprache 3'
+  - index: 1220
+    type: string
+    value: Modyfikacja jezykow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 2
+      Original: 'Sprach Modifikation'
+  - index: 1225
+    type: string
+    value: Jezyk 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 2
+      Original: 'Sprache 1'
+  - index: 1242
+    type: string
+    value: Jezyk 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 2
+      Original: 'Sprache 2'
+  - index: 1259
+    type: string
+    value: Jezyk 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_lesen line 2
+      Original: 'Sprache 3'
+  - index: 1276
+    type: string
+    value: Modyfikacja jezykow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_auswahl
+      Original: 'Sprach Modifikation'
+  - index: 1288
+    type: string
+    value: < F1 >  Tabela jezykow glos meski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_auswahl line 0
+      Original: '< F1 >  Sprachtabelle männliche Stimme'
+  - index: 1293
+    type: string
+    value: < F2 >  Tabela jezykow glos zenski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_auswahl line 0
+      Original: '< F2 >  Sprachtabelle weibliche Stimme'
+  - index: 1298
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_auswahl line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1303
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_auswahl line 0
+      Original: '< F10>  Zurück'
+  - index: 1308
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_auswahl line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1313
+    type: string
+    value: Modyfikacja jezykow glos meski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_m_schreiben
+      Original: 'Sprach Modifikation männliche Stimme'
+  - index: 1325
+    type: string
+    value: < F1 >  Wczytaj jezyki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_m_schreiben line 0
+      Original: '< F1 >  Sprachen laden'
+  - index: 1330
+    type: string
+    value: < F2 >  Zapisz nowe jezyki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_m_schreiben line 0
+      Original: '< F2 >  Neue Sprachen schreiben'
+  - index: 1335
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_m_schreiben line 0
+      Original: '< F10>  Zurück'
+  - index: 1340
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_m_schreiben line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1367
+    type: string
+    value: Modyfikacja jezyka glos zenski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_w_schreiben
+      Original: 'Sprach Modifikation weibliche Stimme'
+  - index: 1379
+    type: string
+    value: < F1 >  Wczytaj jezyki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_w_schreiben line 0
+      Original: '< F1 >  Sprachen laden'
+  - index: 1384
+    type: string
+    value: < F2 >  Zapisz nowe jezyki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_w_schreiben line 0
+      Original: '< F2 >  Neue Sprachen schreiben'
+  - index: 1389
+    type: string
+    value: < F4 >  Zapisz niderlandzki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_w_schreiben line 0
+      Original: '< F4 >  holländisch schreiben'
+  - index: 1394
+    type: string
+    value: < F5 >  Zapisz rosyjski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_w_schreiben line 0
+      Original: '< F5 >  Russisch schreiben'
+  - index: 1399
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_w_schreiben line 0
+      Original: '< F10>  Zurück'
+  - index: 1404
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sprache_w_schreiben line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1431
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1447
+    type: string
+    value: Wartosci analogowe i status wentylatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Analogwerte und Lüfterstatus'
+  - index: 1454
+    type: string
+    value: Zasilanie 12V
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: '12V Spannungsversorgung'
+  - index: 1457
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: '[Volt]'
+  - index: 1470
+    type: string
+    value: Zasilanie 5V
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: '5V Spannungsversorgung'
+  - index: 1473
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: '[Volt]'
+  - index: 1486
+    type: string
+    value: "Napiecie zyroskopu "
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: 'Spannung Gyro '
+  - index: 1501
+    type: string
+    value: Zasilanie czujnikow
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: 'Sensor Spannungsversorgung'
+  - index: 1504
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: '[Volt]'
+  - index: 1517
+    type: string
+    value: "Temperatura komputera nawigacji "
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: 'Temperatur Nav-Rechner '
+  - index: 1520
+    type: string
+    value: stopni Celsjusza
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: 'Grad Celsius'
+  - index: 1530
+    type: string
+    value: Status wentylatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Lüfterstatus'
+  - index: 1550
+    type: string
+    value: Wskazania cyfrowe, status GPS i oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Digitale Anzeigen, GPS- und Software Status'
+  - index: 1555
+    type: string
+    value: Czujnik kola lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Radsensor links'
+  - index: 1575
+    type: string
+    value: Czujnik kola prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Radsensor rechts'
+  - index: 1595
+    type: string
+    value: Wybor biegu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Gangwahl'
+  - index: 1614
+    type: string
+    value: Przycisk wysuwania CD
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'CD-Auswurftaste'
+  - index: 1633
+    type: string
+    value: Status GPS
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'GPS Status'
+  - index: 1654
+    type: string
+    value: Status oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Software Status'
+  - index: 1679
+    type: string
+    value: Wskazanie aktualnych statusow testow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Anzeige der aktuellen Test Stati'
+  - index: 1684
+    type: string
+    value: Status testu czujnika kola
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Radsensor Test Status'
+  - index: 1707
+    type: string
+    value: Status testu zyroskopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Gyro Test Status'
+  - index: 1730
+    type: string
+    value: Status testu 5V
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: '5V Test Status'
+  - index: 1753
+    type: string
+    value: Status testu 12V
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: '12V Test Status'
+  - index: 1776
+    type: string
+    value: Status testu napiecia czujnika kola
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Radsensor Spannung Test Status'
+  - index: 1799
+    type: string
+    value: Status testu wentylatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Lüfter Test Status'
+  - index: 1822
+    type: string
+    value: Status testu przycisku wysuwania CD
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'CD Auswurftaste Test Status'
+  - index: 1845
+    type: string
+    value: Status testu temperatury
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Temperatur Test Status'
+  - index: 1868
+    type: string
+    value: Status testu wyboru biegu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Gangwahl Test Status'
+  - index: 1891
+    type: string
+    value: Status testu GPS
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'GPS Test Status'
+  - index: 1914
+    type: string
+    value: Gdy status testu nie OK, wykonaj autotest z odczytem pamieci bledow!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Bei Test Status n.i.O., Selbsttest mit Fehlerspeicher lesen durchführen!'
+  - index: 1919
+    type: string
+    value: Kodowanie kraju
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Länder Codierung'
+  - index: 1941
+    type: string
+    value: Wariant krajowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Ländervariante'
+  - index: 1979
+    type: string
+    value: Dane uzytkownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'User Input'
+  - index: 2015
+    type: string
+    value: Dane kalibracji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system
+      Original: 'Kalibrierdaten'
+  - index: 2037
+    type: string
+    value: Konfiguracja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system_3
+      Original: 'Konfiguration'
+  - index: 2049
+    type: string
+    value: < F1 >  BMW / Mono / tryb nawigacji Street
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system_3 line 0
+      Original: '< F1 >  BMW / Mono / Street navigation mode'
+  - index: 2054
+    type: string
+    value: < F3 >  BMW / Kolor / tryb nawigacji Street
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system_3 line 0
+      Original: '< F3 >  BMW / Color / Street navigation mode'
+  - index: 2059
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system_3 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2064
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system_3 line 0
+      Original: '< F10>  Zurück'
+  - index: 2069
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system_3 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2074
+    type: string
+    value: Konfiguracja
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_system_3
+      Original: 'Konfiguration'
+  - index: 2092
+    type: string
+    value: Dane konfiguracji
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_system_3 item 1
+      Original: 'Konfigurationsdaten'
+  - index: 2095
+    type: string
+    value: Zapis danych konfiguracji.
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_system_3 item 1
+      Original: 'Konfigurationsdaten werden geschrieben.'
+  - index: 2101
+    type: string
+    value: Czas trwania ok. 10 s.
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_system_3 item 1
+      Original: 'Laufzeit ca.10 sec.'
+  - index: 2107
+    type: string
+    value: Prosze nie dotykac przyciskow
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_system_3 item 1
+      Original: 'Bitte keine Tastenberührung'
+  - index: 2132
+    type: string
+    value: Dane konfiguracji
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_system_3 item 3
+      Original: 'Konfigurationsdaten'
+  - index: 2135
+    type: string
+    value: Zapis danych konfiguracji.
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_system_3 item 3
+      Original: 'Konfigurationsdaten werden geschrieben.'
+  - index: 2141
+    type: string
+    value: Czas trwania ok. 10 s.
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_system_3 item 3
+      Original: 'Laufzeit ca.10 sec.'
+  - index: 2147
+    type: string
+    value: Prosze nie dotykac przyciskow
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_system_3 item 3
+      Original: 'Bitte keine Tastenberührung'
+  - index: 2182
+    type: string
+    value: Autotest i odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in statemachine WARTEZEIT
+      Original: 'Selbsttest und Fehlerspeicher lesen'
+  - index: 2185
+    type: string
+    value: Autotest zostal uruchomiony.
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine WARTEZEIT
+      Original: 'Selbsttest wurde angestoßen.'
+  - index: 2191
+    type: string
+    value: Czas trwania ok. 30 s.
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine WARTEZEIT
+      Original: 'Laufzeit ca.30 sec.'
+  - index: 2197
+    type: string
+    value: Podczas autotestu nie wysylac innych telegramow.
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine WARTEZEIT
+      Original: 'Während Selbsttest läuft, keine anderen Telegramme senden.'
+  - index: 2208
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2216
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2218
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2223
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2224
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2225
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2226
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2228
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2237
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2260
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2261
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2262
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2263
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2264
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2265
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 14
+    value: NVR WL
+    notes: "Original: 'NVR EIN'"
+  - kind: menu_item
+    parent: m_main
+    slot: 15
+    value: NVR WYL
+    notes: "Original: 'NVR AUS'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_ohne
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_ohne
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Uspienie
+    notes: "Original: 'Sleep'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Jezyk
+    notes: "Original: 'Sprach'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sprache
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_sprache
+    slot: 2
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_sprache
+    slot: 3
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_sprache
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sprache
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sprache
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sprache_auswahl
+    slot: 1
+    value: meski
+    notes: "Original: 'männlich'"
+  - kind: menu_item
+    parent: m_sprache_auswahl
+    slot: 2
+    value: zenski
+    notes: "Original: 'weiblich'"
+  - kind: menu_item
+    parent: m_sprache_auswahl
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sprache_auswahl
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sprache_auswahl
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sprachen_schreiben
+    slot: 1
+    value: Wczytaj
+    notes: "Original: 'Laden'"
+  - kind: menu_item
+    parent: m_sprachen_schreiben
+    slot: 2
+    value: Zapisz
+    notes: "Original: 'Schreiben'"
+  - kind: menu_item
+    parent: m_sprachen_schreiben
+    slot: 4
+    value: niderlandzki
+    notes: "Original: 'holländisch'"
+  - kind: menu_item
+    parent: m_sprachen_schreiben
+    slot: 5
+    value: rosyjski
+    notes: "Original: 'Russisch'"
+  - kind: menu_item
+    parent: m_sprachen_schreiben
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sprachen_schreiben
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sprachen_schreiben
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_sprache_lesen
+    slot: 0
+    value: Status oprogramowania
+    notes: "Original: 'Software Status'"
+  - kind: line
+    parent: s_sprache_lesen
+    slot: 1
+    value: Aktualnie wczytane jezyki
+    notes: "Original: 'Aktuell geladene Sprachen'"
+  - kind: line
+    parent: s_sprache_lesen
+    slot: 2
+    value: Modyfikacja jezyka
+    notes: "Original: 'Sprach Modifikation'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 1
+    value: Prosze wybrac tylko 3 jezyki!
+    notes: "Original: 'Bitte nur 3 Sprachen auswählen!'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 3
+    value: niemiecki
+    notes: "Original: 'deutsch'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 4
+    value: angielski UK
+    notes: "Original: 'englisch UK'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 5
+    value: angielski US
+    notes: "Original: 'englisch US'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 6
+    value: wloski
+    notes: "Original: 'italienisch'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 7
+    value: hiszpanski
+    notes: "Original: 'spanisch'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 8
+    value: angielski UK Japonia
+    notes: "Original: 'englisch UK Japan'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 9
+    value: francuski
+    notes: "Original: 'französisch'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 10
+    value: angielski US Kanada
+    notes: "Original: 'englisch US Kanada'"
+  - kind: line
+    parent: s_sprache_m_schreiben
+    slot: 11
+    value: angielski UK Aus/Zatoka/ZA
+    notes: "Original: 'englisch UK Aus/Golf/ZA'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 1
+    value: Prosze wybrac tylko 3 jezyki!
+    notes: "Original: 'Bitte nur 3 Sprachen auswählen!'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 3
+    value: niemiecki
+    notes: "Original: 'deutsch'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 4
+    value: angielski UK
+    notes: "Original: 'englisch UK'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 5
+    value: angielski US
+    notes: "Original: 'englisch US'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 6
+    value: wloski
+    notes: "Original: 'italienisch'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 7
+    value: hiszpanski
+    notes: "Original: 'spanisch'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 8
+    value: angielski UK Japonia
+    notes: "Original: 'englisch UK Japan'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 9
+    value: francuski
+    notes: "Original: 'französisch'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 10
+    value: angielski US Kanada
+    notes: "Original: 'englisch US Kanada'"
+  - kind: line
+    parent: s_sprache_w_schreiben
+    slot: 11
+    value: angielski UK Aus/Zatoka/ZA
+    notes: "Original: 'englisch UK Aus/Golf/ZA'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: Zasilanie
+    notes: "Original: 'Spannungsversorgung'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Wskazania cyfrowe i status GPS
+    notes: "Original: 'Digitale Anzeigen und GPS Status'"
+  - kind: line
+    parent: s_status
+    slot: 2
+    value: Statusy testow przy io_status_lesen
+    notes: "Original: 'Test Stati bei io_status_lesen'"
+  - kind: line
+    parent: s_code
+    slot: 0
+    value: Dane kodowania
+    notes: "Original: 'Codierdaten'"
+  - kind: line
+    parent: s_code
+    slot: 2
+    value: Wejscie
+    notes: "Original: 'Input'"
+  - kind: menu_item
+    parent: m_system_3
+    slot: 1
+    value: Mono / tryb Street
+    notes: "Original: 'Mono / Streetmode'"
+  - kind: menu_item
+    parent: m_system_3
+    slot: 3
+    value: Kolor  / tryb Street
+    notes: "Original: 'Colour  / Streetmode'"
+  - kind: menu_item
+    parent: m_system_3
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_system_3
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_system_3
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"

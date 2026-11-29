@@ -1,0 +1,1433 @@
+inpax_patch_version: 1
+original:
+  name: CVM_II.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: f2ee3af5d0342d4603e3fac1d5723defae2c0135c5fb2947410b57db03a4875f
+target_encoding: cp1252
+description: |-
+  English translation of CVM_II.IPO, the INPA script for the E46 convertible soft-top module (CVM II): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:18.920Z
+patches:
+  - index: 158
+    type: string
+    value: Message
+    notes: |-
+      usage: ui — userboxopen#5 — in function message_box_open
+      Original: 'Meldung'
+  - index: 179
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 190
+    type: string
+    value: Read coding data
+    notes: |-
+      usage: ui — inputint#1 — in menu m_main item 3
+      Original: 'Codierdaten auslesen'
+  - index: 191
+    type: string
+    value: Please enter the required block number
+    notes: |-
+      usage: ui — inputint#2 — in menu m_main item 3
+      Original: 'Bitte geben Sie die gewünschte Blocknummer ein'
+  - index: 257
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_cvm_iii
+      Original: 'Hauptmenü'
+  - index: 319
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 328
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 331
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 344
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 357
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 360
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 373
+    type: string
+    value: Read shadow memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 376
+    type: string
+    value: Reading the shadow memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 389
+    type: string
+    value: Read shadow memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 413
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 416
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 429
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 444
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 499
+    type: string
+    value: Convertible top control
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_verdeck
+      Original: 'Verdecksteuerung'
+  - index: 568
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 584
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 601
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 611
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 640
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 645
+    type: string
+    value: < F3 >  Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 650
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 655
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 660
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 665
+    type: string
+    value: < F7 >  Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 670
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 675
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 680
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 685
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 690
+    type: string
+    value: <Shift> + < F5 >  Pressure analysis values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F5 >  Druckanalysewerte'
+  - index: 695
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 706
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii
+      Original: 'Hauptmenü'
+  - index: 722
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: 'BMW Teilenummer'
+  - index: 739
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: 'Herstelldatum'
+  - index: 749
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: 'KW / Jahr'
+  - index: 778
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F2 >  Identifikation'
+  - index: 783
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 788
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F5 >  Status lesen'
+  - index: 793
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 798
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F8 >  Auswahl'
+  - index: 803
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 808
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F10>  Ende'
+  - index: 813
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 818
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 833
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 861
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 875
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 889
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 917
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 931
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 946
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 960
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 976
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 993
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 1010
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 1027
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 1044
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 1061
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1078
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1095
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1105
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1131
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 1148
+    type: string
+    value: "Number of data: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Anzahl Daten: '
+  - index: 1157
+    type: string
+    value: "from address: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'ab Adresse: '
+  - index: 1166
+    type: string
+    value: "Data: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Daten: '
+  - index: 1195
+    type: string
+    value: Communication error!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Kommunikationsfehler!'
+  - index: 1202
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1214
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1219
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1224
+    type: string
+    value: < F3 >  Read shadow memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Shadowspeicher lesen'
+  - index: 1229
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1234
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1244
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1261
+    type: string
+    value: Communication error ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Kommunikationsfehler Steuergerät'
+  - index: 1266
+    type: string
+    value: Job is being restarted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Job wird neu gestartet'
+  - index: 1282
+    type: string
+    value: System status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Systemstatus'
+  - index: 1287
+    type: string
+    value: "Roof cover locked: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdeckklappe verriegelt: '
+  - index: 1298
+    type: string
+    value: Boot lid open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Heckklappe geoeffnet'
+  - index: 1309
+    type: string
+    value: "Vehicle moving: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Fahrzeug faehrt: '
+  - index: 1320
+    type: string
+    value: at least one window closed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'mindestens ein Fenster geschlossen'
+  - index: 1331
+    type: string
+    value: "Roof operation possible regardless of pump temperature: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdecklauf unabhaengig von Pumpentemperatur moeglich: '
+  - index: 1342
+    type: string
+    value: Roof operation only possible to the next end position (pre-alarm)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdecklauf nur bis zur naechsten Endlage moeglich (Pre-Alarm)'
+  - index: 1353
+    type: string
+    value: "Roof operation prohibited due to overtemperature: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdecklauf wegen Uebertemperatur verboten: '
+  - index: 1364
+    type: string
+    value: Temperature measurement faulty but roof operation allowed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Temperaturmessung defekt aber Verdecklauf erlaubt'
+  - index: 1375
+    type: string
+    value: read status information applies to CVM_II
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'gelesene Statusinformationen gelten fuer CVM_II'
+  - index: 1386
+    type: string
+    value: "Number of roof opening operations:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Anzahl der Oeffnungsvorgaenge Verdeck:'
+  - index: 1398
+    type: string
+    value: "Number of roof closing operations:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Anzahl der Schliessvorgaenge Verdeck:'
+  - index: 1412
+    type: string
+    value: Terminals
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Klemmen'
+  - index: 1417
+    type: string
+    value: "Terminal R > 8 volts: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Klemme R > 8 Volt: '
+  - index: 1428
+    type: string
+    value: "Terminal 30 > 8 volts: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Klemme 30 > 8 Volt: '
+  - index: 1441
+    type: string
+    value: Button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Taster'
+  - index: 1446
+    type: string
+    value: "Button 'open roof': "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: "Taster 'Verdeck oeffnen': "
+  - index: 1457
+    type: string
+    value: Button 'close roof'
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: "Taster 'Verdeck schliessen'"
+  - index: 1470
+    type: string
+    value: Microswitches
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Mikroschalter'
+  - index: 1475
+    type: string
+    value: Windscreen frame lock closed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verriegelung Windlauf geschlossen'
+  - index: 1486
+    type: string
+    value: Roof lock open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckverriegelung geöffnet'
+  - index: 1497
+    type: string
+    value: Hardtop is fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Hardtop ist aufgesetzt'
+  - index: 1508
+    type: string
+    value: Roof cover fully open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckklappe ganz geöffnet'
+  - index: 1519
+    type: string
+    value: Roof compartment floor down
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckkastenboden unten'
+  - index: 1530
+    type: string
+    value: Roof cover down for locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckklappe unten zum Verriegeln'
+  - index: 1535
+    type: string
+    value: left
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'links'
+  - index: 1546
+    type: string
+    value: right
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'rechts'
+  - index: 1559
+    type: string
+    value: Valves
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventile'
+  - index: 1564
+    type: string
+    value: Valve roof cover movement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Verdeckklappenbewegung'
+  - index: 1575
+    type: string
+    value: Valve main pillar movement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Hauptsaeulenbewegung'
+  - index: 1586
+    type: string
+    value: Valve tensioning bow retract
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Spannbuegel einfahren'
+  - index: 1597
+    type: string
+    value: Valve tensioning bow extend
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Spannbuegel ausfahren'
+  - index: 1608
+    type: string
+    value: Valve hydraulics depressurised
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Hydraulik drucklos'
+  - index: 1619
+    type: string
+    value: Pump activation relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Relais Pumpenansteuerung'
+  - index: 1632
+    type: string
+    value: Analog values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Analogwerte'
+  - index: 1637
+    type: string
+    value: Voltage tensioning bow potentiometer [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Spannung Spannbuegelpotentiometer [Volt]'
+  - index: 1651
+    type: string
+    value: Segment values tensioning bow potentiometer
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Segmentwerte Spannbuegelpotentiometer'
+  - index: 1664
+    type: string
+    value: Angle range tensioning bow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Winkelbereich Spannbuegel'
+  - index: 1685
+    type: string
+    value: Voltage main pillar potentiometer [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Spannung Hauptsaeulenpotentiometer [Volt]'
+  - index: 1699
+    type: string
+    value: Segment values main pillar potentiometer
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Segmentwerte Hauptsaeulenpotentiometer'
+  - index: 1711
+    type: string
+    value: Angle range main pillar
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Winkelbereich Hauptsaeule'
+  - index: 1732
+    type: string
+    value: Hydraulic pump temperature [deg C]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Temperatur Hydraulikpumpe [Grad C]'
+  - index: 1746
+    type: string
+    value: Outside temperature from K-Bus [deg C]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Aussentemperatur vom K-Bus [Grad C]'
+  - index: 1760
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii
+      Original: 'Status lesen'
+  - index: 1777
+    type: string
+    value: Communication error ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii
+      Original: 'Kommunikationsfehler Steuergerät'
+  - index: 1782
+    type: string
+    value: Job is being restarted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii
+      Original: 'Job wird neu gestartet'
+  - index: 1798
+    type: string
+    value: System status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Systemstatus'
+  - index: 1803
+    type: string
+    value: "Vehicle moving: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Fahrzeug faehrt: '
+  - index: 1814
+    type: string
+    value: at least one window closed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'mindestens ein Fenster geschlossen'
+  - index: 1825
+    type: string
+    value: Status info applies to CVM_III
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Statusinfos. gelten fuer CVM_III'
+  - index: 1836
+    type: string
+    value: "Rear window heating or HiFi enabled:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Heckscheibenheizung oder HiFi freigegeben:'
+  - index: 1847
+    type: string
+    value: "Number of roof opening operations:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Anzahl der Oeffnungsvorgaenge Verdeck:'
+  - index: 1859
+    type: string
+    value: "Number of roof closing operations:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Anzahl der Schliessvorgaenge Verdeck:'
+  - index: 1873
+    type: string
+    value: Terminals
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 1
+      Original: 'Klemmen'
+  - index: 1878
+    type: string
+    value: "Terminal R > 8 volts: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 1
+      Original: 'Klemme R > 8 Volt: '
+  - index: 1889
+    type: string
+    value: "Terminal 30 > 8 volts: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 1
+      Original: 'Klemme 30 > 8 Volt: '
+  - index: 1902
+    type: string
+    value: Button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 2
+      Original: 'Taster'
+  - index: 1907
+    type: string
+    value: "Button 'open roof': "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 2
+      Original: "Taster 'Verdeck oeffnen': "
+  - index: 1918
+    type: string
+    value: Button 'close roof'
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 2
+      Original: "Taster 'Verdeck schliessen'"
+  - index: 1931
+    type: string
+    value: Microswitches
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Mikroschalter'
+  - index: 1936
+    type: string
+    value: Windscreen frame lock closed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verriegelung Windlauf geschlossen'
+  - index: 1947
+    type: string
+    value: Windscreen frame lock open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verriegelung Windlauf geöffnet'
+  - index: 1958
+    type: string
+    value: Hardtop fitted
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Hardtop aufgesetzt'
+  - index: 1969
+    type: string
+    value: Hardtop detection switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Schalter Hardtoperkennung'
+  - index: 1980
+    type: string
+    value: Roof fully stowed
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verdeck vollständig abgelegt'
+  - index: 1991
+    type: string
+    value: Roof at front
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verdeck vorne'
+  - index: 2002
+    type: string
+    value: Roof down for locking
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verdeck unten zum Verriegeln'
+  - index: 2013
+    type: string
+    value: Handle sensor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Sensor Griffschale'
+  - index: 2024
+    type: string
+    value: Windscreen frame motor opening
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Windlaufmotor öffnet'
+  - index: 2035
+    type: string
+    value: Windscreen frame motor closing
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Windlaufmotor schließt'
+  - index: 2048
+    type: string
+    value: Pump relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 4
+      Original: 'Pumpenrelais'
+  - index: 2053
+    type: string
+    value: "Pump activation relay: open"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 4
+      Original: 'Relais Pumpenansteuerung: öffnen'
+  - index: 2064
+    type: string
+    value: "Pump activation relay: close"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 4
+      Original: 'Relais Pumpenansteuerung: schließen'
+  - index: 2077
+    type: string
+    value: Analog values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 5
+      Original: 'Analogwerte'
+  - index: 2082
+    type: string
+    value: Outside temperature from K-Bus [deg C]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 5
+      Original: 'Aussentemperatur vom K-Bus [Grad C]'
+  - index: 2098
+    type: string
+    value: Values for the pressure analysis
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_druckanalyse
+      Original: 'Werte fuer die Druckanalyse'
+  - index: 2116
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_druckanalyse line 0
+      Original: 'Anzahl'
+  - index: 2133
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_druckanalyse line 0
+      Original: 'Daten'
+  - index: 2171
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 2183
+    type: string
+    value: < F1 >  Valve 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Ventil 1'
+  - index: 2188
+    type: string
+    value: < F2 >  Valve 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Ventil 2'
+  - index: 2193
+    type: string
+    value: < F3 >  Valve 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Ventil 3'
+  - index: 2198
+    type: string
+    value: < F4 >  Valve 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Ventil 4'
+  - index: 2203
+    type: string
+    value: < F5 >  Valve 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F5 >  Ventil 5'
+  - index: 2208
+    type: string
+    value: < F6 >  Hydraulic pump relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F6 >  Relais Hydropumpe'
+  - index: 2213
+    type: string
+    value: < F7 >  Rear window heating
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F7 >  Heckscheibenheizung'
+  - index: 2218
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2223
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2233
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii
+      Original: 'Ansteuern'
+  - index: 2245
+    type: string
+    value: < F1 >  Valve 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F1 >  Ventil 1'
+  - index: 2250
+    type: string
+    value: < F2 >  Valve 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F2 >  Ventil 2'
+  - index: 2255
+    type: string
+    value: < F3 >  Valve 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F3 >  Ventil 3'
+  - index: 2260
+    type: string
+    value: < F4 >  Valve 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F4 >  Ventil 4'
+  - index: 2265
+    type: string
+    value: < F5 >  Valve 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F5 >  Ventil 5'
+  - index: 2270
+    type: string
+    value: < F6 >  Hydraulic pump relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F6 >  Relais Hydropumpe'
+  - index: 2275
+    type: string
+    value: < F7 >  Rear window heating
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F7 >  Heckscheibenheizung'
+  - index: 2280
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2285
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F10>  Zurück'
+  - index: 2297
+    type: string
+    value: Read coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierdaten lesen'
+  - index: 2313
+    type: string
+    value: "requested data block: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'angeforderter Datenblock: '
+  - index: 2322
+    type: string
+    value: "Data: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Daten: '
+  - index: 2351
+    type: string
+    value: Communication error!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Kommunikationsfehler!'
+  - index: 2360
+    type: string
+    value: Roof activation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Verdeckansteuerung'
+  - index: 2365
+    type: string
+    value: press key to start
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'zum Starten Taste betätigen'
+  - index: 2370
+    type: string
+    value: press key again to stop
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'zum Anhalten Taste erneut betätigen'
+  - index: 2390
+    type: string
+    value: Button
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Taste'
+  - index: 2395
+    type: string
+    value: Activation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Ansteuerung'
+  - index: 2400
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Anzahl'
+  - index: 2433
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2435
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2438
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2439
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2440
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2441
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2443
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2471
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2472
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2473
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2474
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2475
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2476
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 15
+    value: Analysis
+    notes: "Original: 'Analyse'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 15
+    value: Analysis
+    notes: "Original: 'Analyse'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Valve 1
+    notes: "Original: 'Ventil 1'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Valve 2
+    notes: "Original: 'Ventil 2'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Valve 3
+    notes: "Original: 'Ventil 3'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Valve 4
+    notes: "Original: 'Ventil 4'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: Valve 5
+    notes: "Original: 'Ventil 5'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: Relay
+    notes: "Original: 'Relais'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_verdeck
+    slot: 2
+    value: Open
+    notes: "Original: 'Auf'"
+  - kind: menu_item
+    parent: m_verdeck
+    slot: 3
+    value: Close
+    notes: "Original: 'Zu'"
+  - kind: menu_item
+    parent: m_verdeck
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: System status
+    notes: "Original: 'Systemstatus'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Terminals
+    notes: "Original: 'Klemmen'"
+  - kind: line
+    parent: s_status
+    slot: 2
+    value: Button
+    notes: "Original: 'Taster'"
+  - kind: line
+    parent: s_status
+    slot: 3
+    value: Microswitches
+    notes: "Original: 'Mikroschalter'"
+  - kind: line
+    parent: s_status
+    slot: 4
+    value: Valves
+    notes: "Original: 'Ventile'"
+  - kind: line
+    parent: s_status
+    slot: 5
+    value: Analog values
+    notes: "Original: 'Analogwerte'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 0
+    value: System status
+    notes: "Original: 'Systemstatus'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 1
+    value: Terminals
+    notes: "Original: 'Klemmen'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 2
+    value: Button
+    notes: "Original: 'Taster'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 3
+    value: Microswitches
+    notes: "Original: 'Mikroschalter'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 4
+    value: Pump relay
+    notes: "Original: 'Pumpenrelais'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 5
+    value: Analog values
+    notes: "Original: 'Analogwerte'"

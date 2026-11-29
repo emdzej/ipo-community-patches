@@ -1,0 +1,1317 @@
+inpax_patch_version: 1
+original:
+  name: PDC.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: d16b4f98aab3c791c153b7ab3d30ef89748eac63f83440719bc1a8695ae1dde1
+target_encoding: cp1252
+description: |-
+  Polish translation of PDC.IPO, the INPA script for the E46 park distance control (PDC): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:24.240Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 145
+    type: string
+    value: BMW TI-430 MUELLER
+    notes: |-
+      usage: ui — ftextout#0 — in function __inpa_startup__
+      Original: 'BMW TI-430 MÜLLER'
+  - index: 149
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_pdce38
+      Original: 'Hauptmenü'
+  - index: 211
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_pdcact
+      Original: 'Hauptmenü'
+  - index: 237
+    type: string
+    value: Adres
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_main_pdcact item 7
+      Original: 'Adresse'
+  - index: 238
+    type: string
+    value: Adres = 0xB600-0xB7FF
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main_pdcact item 7
+      Original: 'Adresse = 0xB600-0xB7FF'
+  - index: 242
+    type: string
+    value: Adres
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_main_pdcact item 7
+      Original: 'Adresse'
+  - index: 243
+    type: string
+    value: Adres = 0x0000-0x01FF
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main_pdcact item 7
+      Original: 'Adresse = 0x0000-0x01FF'
+  - index: 287
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 296
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 299
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 312
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 325
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 328
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 359
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 362
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 375
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 390
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 450
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38
+      Original: 'Hauptmenü'
+  - index: 466
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: 'BMW Teilenummer'
+  - index: 483
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: 'Herstelldatum'
+  - index: 493
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: 'KW / Jahr'
+  - index: 517
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F1 >  Information'
+  - index: 522
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F2 >  Identifikation'
+  - index: 527
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F3 >  Codierung'
+  - index: 532
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 537
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F5 >  Status lesen'
+  - index: 542
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 547
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F8 >  Auswahl'
+  - index: 552
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 557
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '< F10>  Ende'
+  - index: 562
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 567
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 572
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdce38 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 578
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact
+      Original: 'Hauptmenü'
+  - index: 594
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: 'BMW Teilenummer'
+  - index: 611
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: 'Herstelldatum'
+  - index: 621
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: 'KW / Jahr'
+  - index: 645
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F1 >  Information'
+  - index: 650
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F2 >  Identifikation'
+  - index: 655
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F3 >  Codierung'
+  - index: 660
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 665
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F5 >  Status lesen'
+  - index: 670
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 675
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 680
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F8 >  Auswahl'
+  - index: 685
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 690
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '< F10>  Ende'
+  - index: 695
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 700
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 705
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_pdcact line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 710
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 715
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 729
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 743
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 757
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 771
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 785
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 799
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 813
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 828
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 842
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 858
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 875
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 892
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 909
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 926
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 943
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 960
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 977
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 987
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1011
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdce38
+      Original: 'Codierung'
+  - index: 1027
+    type: string
+    value: Wariant PDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdce38 line 0
+      Original: 'PDC-Variante'
+  - index: 1046
+    type: string
+    value: Przycisk PDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdce38 line 0
+      Original: 'PDC-Taster'
+  - index: 1065
+    type: string
+    value: Gong tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdce38 line 0
+      Original: 'Gong hinten'
+  - index: 1084
+    type: string
+    value: Gong przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdce38 line 0
+      Original: 'Gong vorne'
+  - index: 1103
+    type: string
+    value: Polaczenie z magistrala
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdce38 line 0
+      Original: 'Bus-Anbindung'
+  - index: 1122
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact
+      Original: 'Codierung'
+  - index: 1138
+    type: string
+    value: Wariant PDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 0
+      Original: 'PDC-Variante'
+  - index: 1159
+    type: string
+    value: Wariant PDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 1
+      Original: 'PDC-Variante'
+  - index: 1177
+    type: string
+    value: Brzeczyk tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 1
+      Original: 'Tongeber hinten'
+  - index: 1194
+    type: string
+    value: Brzeczyk przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 1
+      Original: 'Tongeber vorne'
+  - index: 1211
+    type: string
+    value: tylko jeden brzeczyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 1
+      Original: 'nur ein Tongeber'
+  - index: 1230
+    type: string
+    value: Wlacznik asystenta parkowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 1
+      Original: 'Parkhilfeschalter'
+  - index: 1249
+    type: string
+    value: Gong cofania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 1
+      Original: 'Rückfahrgong'
+  - index: 1270
+    type: string
+    value: PDC aktywne z zac. 15
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 2
+      Original: 'PDC aktiv mit Kl.15'
+  - index: 1289
+    type: string
+    value: Dezaktywacja przez
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 2
+      Original: 'Deaktivierung durch'
+  - index: 1306
+    type: string
+    value: Komunikat wlaczenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 2
+      Original: 'Einschaltmeldung'
+  - index: 1323
+    type: string
+    value: Komunikat wylaczenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 2
+      Original: 'Abschaltmeldung'
+  - index: 1342
+    type: string
+    value: Komunikat przycisku
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 2
+      Original: 'Tastermeldungmeldung'
+  - index: 1361
+    type: string
+    value: Funkcja awaryjna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 2
+      Original: 'Notfunktion'
+  - index: 1380
+    type: string
+    value: Koncepcja akustyczna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 2
+      Original: 'Akustikkonzept'
+  - index: 1410
+    type: string
+    value: tyl narozniki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 3
+      Original: 'hinten Ecken'
+  - index: 1433
+    type: string
+    value: tyl srodek
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 3
+      Original: 'hinten Mitte'
+  - index: 1456
+    type: string
+    value: przod narozniki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 3
+      Original: 'vorne Ecken'
+  - index: 1479
+    type: string
+    value: przod srodek
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_pdcact line 3
+      Original: 'vorne Mitte'
+  - index: 1498
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1510
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1515
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1520
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1525
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1530
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1535
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38
+      Original: 'Status lesen'
+  - index: 1562
+    type: string
+    value: Brak czujnikow przednich
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 0
+      Original: 'Sensoren vorne nicht vorhanden'
+  - index: 1572
+    type: string
+    value: Czujniki przednie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 0
+      Original: 'Sensoren vorne'
+  - index: 1579
+    type: string
+    value: Czujnik przedni lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 0
+      Original: 'Sensor vorne links'
+  - index: 1594
+    type: string
+    value: Czujnik przedni prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 0
+      Original: 'Sensor vorne rechts'
+  - index: 1609
+    type: string
+    value: Czujnik przedni srodkowy lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 0
+      Original: 'Sensor vorne mitte links'
+  - index: 1624
+    type: string
+    value: Czujnik przedni srodkowy prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 0
+      Original: 'Sensor vorne mitte rechts'
+  - index: 1639
+    type: string
+    value: Czujniki tylne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 1
+      Original: 'Sensoren hinten'
+  - index: 1646
+    type: string
+    value: Czujnik tylny lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 1
+      Original: 'Sensor hinten links'
+  - index: 1661
+    type: string
+    value: Czujnik tylny prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 1
+      Original: 'Sensor hinten rechts'
+  - index: 1676
+    type: string
+    value: Czujnik tylny srodkowy lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 1
+      Original: 'Sensor hinten mitte links'
+  - index: 1691
+    type: string
+    value: Czujnik tylny srodkowy prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 1
+      Original: 'Sensor hinten mitte rechts'
+  - index: 1706
+    type: string
+    value: Predkosc pojazdu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 2
+      Original: 'Fahrzeuggeschwindigkeit'
+  - index: 1713
+    type: string
+    value: Predkosc pojazdu
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdce38 line 2
+      Original: 'Fahrzeuggeschwindigkeit'
+  - index: 1728
+    type: string
+    value: Status PDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 3
+      Original: 'PDC-Status'
+  - index: 1751
+    type: string
+    value: Przyczepa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 3
+      Original: 'Anhänger'
+  - index: 1774
+    type: string
+    value: Bieg wsteczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 3
+      Original: 'Rückwärtsgang'
+  - index: 1795
+    type: string
+    value: Sygnal kontrolny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdce38 line 3
+      Original: 'Kontrollsignal'
+  - index: 1816
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact
+      Original: 'Status lesen'
+  - index: 1835
+    type: string
+    value: Brak czujnikow przednich
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 0
+      Original: 'Sensoren vorne nicht vorhanden'
+  - index: 1845
+    type: string
+    value: Czujniki przednie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 0
+      Original: 'Sensoren vorne'
+  - index: 1852
+    type: string
+    value: Czujnik przedni lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 0
+      Original: 'Sensor vorne links'
+  - index: 1867
+    type: string
+    value: Czujnik przedni prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 0
+      Original: 'Sensor vorne rechts'
+  - index: 1882
+    type: string
+    value: Czujnik przedni srodkowy lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 0
+      Original: 'Sensor vorne mitte links'
+  - index: 1897
+    type: string
+    value: Czujnik przedni srodkowy prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 0
+      Original: 'Sensor vorne mitte rechts'
+  - index: 1912
+    type: string
+    value: Czujniki tylne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 1
+      Original: 'Sensoren hinten'
+  - index: 1919
+    type: string
+    value: Czujnik tylny lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 1
+      Original: 'Sensor hinten links'
+  - index: 1934
+    type: string
+    value: Czujnik tylny prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 1
+      Original: 'Sensor hinten rechts'
+  - index: 1949
+    type: string
+    value: Czujnik tylny srodkowy lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 1
+      Original: 'Sensor hinten mitte links'
+  - index: 1964
+    type: string
+    value: Czujnik tylny srodkowy prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 1
+      Original: 'Sensor hinten mitte rechts'
+  - index: 1979
+    type: string
+    value: Predkosc pojazdu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 2
+      Original: 'Fahrzeuggeschwindigkeit'
+  - index: 1986
+    type: string
+    value: Predkosc pojazdu
+    notes: |-
+      usage: ui — text#2 — in screen s_status_pdcact line 2
+      Original: 'Fahrzeuggeschwindigkeit'
+  - index: 2001
+    type: string
+    value: Status PDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 3
+      Original: 'PDC-Status'
+  - index: 2037
+    type: string
+    value: Bieg wsteczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 3
+      Original: 'Rückwärtsgang'
+  - index: 2060
+    type: string
+    value: Przyczepa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 3
+      Original: 'Anhänger'
+  - index: 2083
+    type: string
+    value: Bieg wsteczny przez
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 3
+      Original: 'Rückwärtsgang über'
+  - index: 2100
+    type: string
+    value: Sygnal przyczepy przez
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 3
+      Original: 'Anhängersignal über'
+  - index: 2117
+    type: string
+    value: Sygnal drogi przez
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 3
+      Original: 'Wegsignal über'
+  - index: 2136
+    type: string
+    value: PDC aktywne z zac. 15
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 4
+      Original: 'PDC aktiv mit Kl.15'
+  - index: 2159
+    type: string
+    value: Dezaktywacja przez
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 4
+      Original: 'Deaktivierung durch'
+  - index: 2176
+    type: string
+    value: Komunikat wlaczenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 4
+      Original: 'Einschaltmeldung'
+  - index: 2193
+    type: string
+    value: Komunikat wylaczenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 4
+      Original: 'Abschaltmeldung'
+  - index: 2216
+    type: string
+    value: Komunikat przycisku
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pdcact line 4
+      Original: 'Tastermeldungmeldung'
+  - index: 2239
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 2251
+    type: string
+    value: <F1 >  Dzwiek wyl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F1 >  Ton aus'
+  - index: 2256
+    type: string
+    value: <F2 >  Dzwiek przod wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F2 >  Ton vorne ein'
+  - index: 2261
+    type: string
+    value: <F3 >  Dzwiek tyl wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F3 >  Ton hinten ein'
+  - index: 2266
+    type: string
+    value: <F4 >  Sygnal kontrolny wyl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F4 >  Kontrollsignal aus'
+  - index: 2271
+    type: string
+    value: <F5 >  Sygnal kontrolny wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F5 >  Kontrollsignal ein'
+  - index: 2276
+    type: string
+    value: <F6 >  Diagnoza wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F6 >  Diagnose ein'
+  - index: 2281
+    type: string
+    value: <F7 >  System wyl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F7 >  System aus'
+  - index: 2286
+    type: string
+    value: <F8 >  System wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<F8 >  System ein'
+  - index: 2291
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2296
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2301
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2306
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 2322
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Startadresse'
+  - index: 2336
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Daten'
+  - index: 2353
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2361
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2363
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2366
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2367
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2368
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2369
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2371
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2398
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2399
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2400
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2401
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2402
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2403
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_pdce38
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_pdcact
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Dzwiek wyl
+    notes: "Original: 'Ton aus'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: T-P wl.
+    notes: "Original: 'T-V ein'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: T-T wl.
+    notes: "Original: 'T-H ein'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: KS wyl.
+    notes: "Original: 'KS aus'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: KS wl.
+    notes: "Original: 'KS ein'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: Diag wl.
+    notes: "Original: 'Diag ein'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 7
+    value: Sys wyl.
+    notes: "Original: 'Sys aus'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: Sys wl.
+    notes: "Original: 'Sys ein'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_code_pdcact
+    slot: 0
+    value: Dane hex wariant
+    notes: "Original: 'Hexdaten Variante'"
+  - kind: line
+    parent: s_code_pdcact
+    slot: 1
+    value: Bajt 1
+    notes: "Original: 'Byte 1'"
+  - kind: line
+    parent: s_code_pdcact
+    slot: 2
+    value: Bajt 2
+    notes: "Original: 'Byte 2'"
+  - kind: line
+    parent: s_code_pdcact
+    slot: 3
+    value: Dane hex progi
+    notes: "Original: 'Hexdaten Schwellwerte'"
+  - kind: line
+    parent: s_status_pdce38
+    slot: 0
+    value: Czujniki przod
+    notes: "Original: 'Sensoren vorne'"
+  - kind: line
+    parent: s_status_pdce38
+    slot: 1
+    value: Czujniki tyl
+    notes: "Original: 'Sensoren hinten'"
+  - kind: line
+    parent: s_status_pdce38
+    slot: 2
+    value: Predkosc pojazdu
+    notes: "Original: 'Fahrzeuggeschwindigkeit'"
+  - kind: line
+    parent: s_status_pdce38
+    slot: 3
+    value: Status PDC
+    notes: "Original: 'PDC-Status'"
+  - kind: line
+    parent: s_status_pdcact
+    slot: 0
+    value: Czujniki przod
+    notes: "Original: 'Sensoren vorne'"
+  - kind: line
+    parent: s_status_pdcact
+    slot: 1
+    value: Czujniki tyl
+    notes: "Original: 'Sensoren hinten'"
+  - kind: line
+    parent: s_status_pdcact
+    slot: 2
+    value: Predkosc pojazdu
+    notes: "Original: 'Fahrzeuggeschwindigkeit'"
+  - kind: line
+    parent: s_status_pdcact
+    slot: 3
+    value: Status PDC a
+    notes: "Original: 'PDC-Status a'"
+  - kind: line
+    parent: s_status_pdcact
+    slot: 4
+    value: Status PDC b
+    notes: "Original: 'PDC-Status b'"

@@ -1,0 +1,2407 @@
+inpax_patch_version: 1
+original:
+  name: SM46.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: edc226e6797262976f34842eb2c7f24ce22df3387e4538dd7291ad4a0a03a4f2
+target_encoding: cp1252
+description: |-
+  English translation of SM46.IPO, the INPA script for the E46 driver's seat memory module: menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:27.312Z
+patches:
+  - index: 156
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 184
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_main item 7
+      Original: 'Speicher lesen'
+  - index: 185
+    type: string
+    value: Readable memory range 0000 to FFFF. Output in blocks of 16 bytes.
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main item 7
+      Original: 'Lesbarer Speicherbereich 0000 bis FFFF. Ausgabe in Blöcken zu 16 Bytes.'
+  - index: 231
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 240
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 243
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 256
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 269
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 272
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 303
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 306
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 319
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 331
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 395
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 402
+    type: string
+    value: Tilt +
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Neig +'
+  - index: 405
+    type: string
+    value: Tilt -
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Neig -'
+  - index: 409
+    type: string
+    value: Height +
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Höhe +'
+  - index: 412
+    type: string
+    value: Backrest +
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Lehne +'
+  - index: 415
+    type: string
+    value: LED on
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'LED an'
+  - index: 424
+    type: string
+    value: Height -
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Höhe -'
+  - index: 427
+    type: string
+    value: Backrest -
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Lehne -'
+  - index: 430
+    type: string
+    value: LED off
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'LED aus'
+  - index: 474
+    type: string
+    value: Activation refused
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 6
+      Original: 'Ansteuerung verweigert'
+  - index: 475
+    type: string
+    value: "The conditions for jog mode are not met! Conditions: terminal R on and terminal 15 off, or ignition key not inserted and door open"
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 6
+      Original: 'Die Bedingungen für den Tipptastenbetrieb sind nicht vorhanden! Bedingungen: Klemme R ein und Klemme 15 aus oder Zündschlüssel steckt nicht und Tür offen'
+  - index: 485
+    type: string
+    value: Activation refused
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 7
+      Original: 'Ansteuerung verweigert'
+  - index: 486
+    type: string
+    value: "The conditions for jog mode are not met! Conditions: terminal R on and terminal 15 off, or ignition key not inserted and door open"
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 7
+      Original: 'Die Bedingungen für den Tipptastenbetrieb sind nicht vorhanden! Bedingungen: Klemme R ein und Klemme 15 aus oder Zündschlüssel steckt nicht und Tür offen'
+  - index: 537
+    type: string
+    value: Activation refused
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 16
+      Original: 'Ansteuerung verweigert'
+  - index: 538
+    type: string
+    value: "The conditions for jog mode are not met! Conditions: terminal R on and terminal 15 off, or ignition key not inserted and door open"
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 16
+      Original: 'Die Bedingungen für den Tipptastenbetrieb sind nicht vorhanden! Bedingungen: Klemme R ein und Klemme 15 aus oder Zündschlüssel steckt nicht und Tür offen'
+  - index: 551
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 567
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 584
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 594
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 623
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 628
+    type: string
+    value: < F3 >  Read coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung lesen'
+  - index: 633
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 638
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 643
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 648
+    type: string
+    value: < F7 >  Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 653
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 658
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 663
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 668
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 673
+    type: string
+    value: <Shift> + < F7 >  read stored positions
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F7 >  gespeicherte Positionen lesen'
+  - index: 678
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 683
+    type: string
+    value: <Shift> + < F9 >  Switch to passenger side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F9 >  Wechsel zur Beifahrerseite'
+  - index: 698
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 726
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 740
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 754
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 782
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 796
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 811
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 825
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 841
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 858
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 875
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 892
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 909
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 926
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 943
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 960
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 970
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1001
+    type: string
+    value: Device name
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Geräte-Name'
+  - index: 1015
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1027
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1032
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1037
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1042
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1052
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1064
+    type: string
+    value: < F1 >  Read voltage status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Status Spannungen lesen'
+  - index: 1069
+    type: string
+    value: < F2 >  Read digital status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Status Digital lesen'
+  - index: 1074
+    type: string
+    value: < F3 >  Read position counters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Positionszähler lesen'
+  - index: 1079
+    type: string
+    value: < F4 >  Read ECU status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Steuergerätestatus lesen'
+  - index: 1084
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1089
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1094
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Ende'
+  - index: 1099
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1109
+    type: string
+    value: Read voltage status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog
+      Original: 'Status Spannungen lesen'
+  - index: 1125
+    type: string
+    value: Hall sensors [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Hallsensoren [Volt]'
+  - index: 1130
+    type: string
+    value: Backrest tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Lehnenneigung'
+  - index: 1144
+    type: string
+    value: Seat height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Sitzhöhe'
+  - index: 1158
+    type: string
+    value: Seat tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Sitzneigung'
+  - index: 1172
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Sitzlänge'
+  - index: 1188
+    type: string
+    value: Battery voltage [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 1
+      Original: 'Batteriespannung [Volt]'
+  - index: 1202
+    type: string
+    value: Read voltage status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_5
+      Original: 'Status Spannungen lesen'
+  - index: 1218
+    type: string
+    value: Hall sensors [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_5 line 0
+      Original: 'Hallsensoren [Volt]'
+  - index: 1223
+    type: string
+    value: Backrest tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_5 line 0
+      Original: 'Lehnenneigung'
+  - index: 1237
+    type: string
+    value: Seat height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_5 line 0
+      Original: 'Sitzhöhe'
+  - index: 1251
+    type: string
+    value: Seat tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_5 line 0
+      Original: 'Sitzneigung'
+  - index: 1265
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_5 line 0
+      Original: 'Sitzlänge'
+  - index: 1281
+    type: string
+    value: Battery voltage [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_5 line 1
+      Original: 'Batteriespannung [Volt]'
+  - index: 1295
+    type: string
+    value: Read voltage status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3
+      Original: 'Status Spannungen lesen'
+  - index: 1311
+    type: string
+    value: Hall sensors [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Hallsensoren [Volt]'
+  - index: 1316
+    type: string
+    value: Backrest tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Lehnenneigung'
+  - index: 1330
+    type: string
+    value: Seat height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Sitzhöhe'
+  - index: 1344
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Sitzlänge'
+  - index: 1360
+    type: string
+    value: Battery voltage [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 1
+      Original: 'Batteriespannung [Volt]'
+  - index: 1374
+    type: string
+    value: Read voltage status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e
+      Original: 'Status Spannungen lesen'
+  - index: 1390
+    type: string
+    value: Hall sensors [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e line 0
+      Original: 'Hallsensoren [Volt]'
+  - index: 1395
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e line 0
+      Original: 'Sitzlänge'
+  - index: 1411
+    type: string
+    value: Battery voltage [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e line 1
+      Original: 'Batteriespannung [Volt]'
+  - index: 1425
+    type: string
+    value: Read digital status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5
+      Original: 'Status Digital lesen'
+  - index: 1441
+    type: string
+    value: Seat adjustment switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 0
+      Original: 'Sitzverstellschalter'
+  - index: 1446
+    type: string
+    value: Tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 0
+      Original: 'Neigung'
+  - index: 1451
+    type: string
+    value: Height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 0
+      Original: 'Höhe'
+  - index: 1456
+    type: string
+    value: Fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 0
+      Original: 'Länge'
+  - index: 1461
+    type: string
+    value: Backrest
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 0
+      Original: 'Lehne'
+  - index: 1480
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1481
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1486
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1487
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1492
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1493
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1498
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1499
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1504
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1505
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1510
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1511
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1516
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1517
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1522
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 0
+      Original: 'ein '
+  - index: 1523
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 0
+      Original: 'aus '
+  - index: 1526
+    type: string
+    value: Memory buttons
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 1
+      Original: 'Memorytasten'
+  - index: 1531
+    type: string
+    value: save
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 1
+      Original: 'speichern'
+  - index: 1555
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 1
+      Original: 'ein '
+  - index: 1556
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 1
+      Original: 'aus '
+  - index: 1561
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 1
+      Original: 'ein '
+  - index: 1562
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 1
+      Original: 'aus '
+  - index: 1567
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 1
+      Original: 'ein '
+  - index: 1568
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 1
+      Original: 'aus '
+  - index: 1573
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 1
+      Original: 'ein '
+  - index: 1574
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 1
+      Original: 'aus '
+  - index: 1577
+    type: string
+    value: Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'Sonstige'
+  - index: 1582
+    type: string
+    value: Easy-entry input
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'Eingang Einstiegshilfe'
+  - index: 1591
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 2
+      Original: 'ein '
+  - index: 1592
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 2
+      Original: 'aus '
+  - index: 1593
+    type: string
+    value: Backrest contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'Rücklehnenkontakt'
+  - index: 1602
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 2
+      Original: 'ein '
+  - index: 1603
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 2
+      Original: 'aus '
+  - index: 1604
+    type: string
+    value: Memory LED
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'Speicher LED'
+  - index: 1613
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_5 line 2
+      Original: 'ein '
+  - index: 1614
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_5 line 2
+      Original: 'aus '
+  - index: 1616
+    type: string
+    value: "Easy-entry position: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'Easy-Entry-Position: '
+  - index: 1624
+    type: string
+    value: "off       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'aus       '
+  - index: 1630
+    type: string
+    value: "forward       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'vor       '
+  - index: 1636
+    type: string
+    value: "back    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_5 line 2
+      Original: 'zurück    '
+  - index: 1641
+    type: string
+    value: Read digital status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital
+      Original: 'Status Digital lesen'
+  - index: 1657
+    type: string
+    value: Seat adjustment switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Sitzverstellschalter'
+  - index: 1662
+    type: string
+    value: Tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Neigung'
+  - index: 1667
+    type: string
+    value: Height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Höhe'
+  - index: 1672
+    type: string
+    value: Fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Länge'
+  - index: 1677
+    type: string
+    value: Backrest
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Lehne'
+  - index: 1696
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1697
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1702
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1703
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1708
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1709
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1714
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1715
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1720
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1721
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1726
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1727
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1732
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1733
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1738
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1739
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1742
+    type: string
+    value: Memory buttons
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'Memorytasten'
+  - index: 1747
+    type: string
+    value: save
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'speichern'
+  - index: 1771
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1772
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1777
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1778
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1783
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1784
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1789
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1790
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1793
+    type: string
+    value: Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Sonstige'
+  - index: 1798
+    type: string
+    value: Easy-entry input
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Eingang Einstiegshilfe'
+  - index: 1807
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 2
+      Original: 'ein '
+  - index: 1808
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 2
+      Original: 'aus '
+  - index: 1809
+    type: string
+    value: Backrest contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Rücklehnenkontakt'
+  - index: 1818
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 2
+      Original: 'ein '
+  - index: 1819
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 2
+      Original: 'aus '
+  - index: 1820
+    type: string
+    value: Memory LED
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Speicher LED'
+  - index: 1829
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 2
+      Original: 'ein '
+  - index: 1830
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 2
+      Original: 'aus '
+  - index: 1832
+    type: string
+    value: "Easy-entry position: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Easy-Entry-Position: '
+  - index: 1840
+    type: string
+    value: "off       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'aus       '
+  - index: 1846
+    type: string
+    value: "forward       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'vor       '
+  - index: 1852
+    type: string
+    value: "back    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'zurück    '
+  - index: 1857
+    type: string
+    value: Read digital status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3
+      Original: 'Status Digital lesen'
+  - index: 1873
+    type: string
+    value: Seat adjustment switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Sitzverstellschalter'
+  - index: 1878
+    type: string
+    value: Height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Höhe'
+  - index: 1883
+    type: string
+    value: Fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Länge'
+  - index: 1888
+    type: string
+    value: Backrest
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Lehne'
+  - index: 1907
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1908
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1913
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1914
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1919
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1920
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1925
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1926
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1931
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1932
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1937
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1938
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1941
+    type: string
+    value: Memory buttons
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 1
+      Original: 'Memorytasten'
+  - index: 1946
+    type: string
+    value: save
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 1
+      Original: 'speichern'
+  - index: 1970
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1971
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1976
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1977
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1982
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1983
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1988
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1989
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1992
+    type: string
+    value: Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Sonstige'
+  - index: 1997
+    type: string
+    value: Easy-entry input
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Eingang Einstiegshilfe'
+  - index: 2006
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 2
+      Original: 'ein '
+  - index: 2007
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 2
+      Original: 'aus '
+  - index: 2008
+    type: string
+    value: Backrest contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Rücklehnenkontakt'
+  - index: 2017
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 2
+      Original: 'ein '
+  - index: 2018
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 2
+      Original: 'aus '
+  - index: 2019
+    type: string
+    value: Memory LED
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Speicher LED'
+  - index: 2028
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 2
+      Original: 'ein '
+  - index: 2029
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 2
+      Original: 'aus '
+  - index: 2031
+    type: string
+    value: "Easy-entry position: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Easy-Entry-Position: '
+  - index: 2039
+    type: string
+    value: "off       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'aus       '
+  - index: 2045
+    type: string
+    value: "forward       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'vor       '
+  - index: 2051
+    type: string
+    value: "back    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'zurück    '
+  - index: 2056
+    type: string
+    value: Read digital status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e
+      Original: 'Status Digital lesen'
+  - index: 2072
+    type: string
+    value: Seat adjustment switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 0
+      Original: 'Sitzverstellschalter'
+  - index: 2077
+    type: string
+    value: Fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 0
+      Original: 'Länge'
+  - index: 2096
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 0
+      Original: 'ein '
+  - index: 2097
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 0
+      Original: 'aus '
+  - index: 2102
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 0
+      Original: 'ein '
+  - index: 2103
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 0
+      Original: 'aus '
+  - index: 2106
+    type: string
+    value: Other
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Sonstige'
+  - index: 2111
+    type: string
+    value: Easy-entry input
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Eingang Einstiegshilfe'
+  - index: 2120
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 1
+      Original: 'ein '
+  - index: 2121
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 1
+      Original: 'aus '
+  - index: 2122
+    type: string
+    value: Backrest contact
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Rücklehnenkontakt'
+  - index: 2131
+    type: string
+    value: "on "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 1
+      Original: 'ein '
+  - index: 2132
+    type: string
+    value: "off "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 1
+      Original: 'aus '
+  - index: 2134
+    type: string
+    value: "Easy-entry position: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Easy-Entry-Position: '
+  - index: 2142
+    type: string
+    value: "off       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'aus       '
+  - index: 2148
+    type: string
+    value: "forward       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'vor       '
+  - index: 2154
+    type: string
+    value: "back    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'zurück    '
+  - index: 2159
+    type: string
+    value: Read position counters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_5
+      Original: 'Positionszähler lesen'
+  - index: 2175
+    type: string
+    value: Position counters [increments]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_5 line 0
+      Original: 'Positionszähler [Inkremente]'
+  - index: 2180
+    type: string
+    value: Backrest tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_5 line 0
+      Original: 'Lehnenneigung'
+  - index: 2194
+    type: string
+    value: Seat height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_5 line 0
+      Original: 'Sitzhöhe'
+  - index: 2208
+    type: string
+    value: Seat tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_5 line 0
+      Original: 'Sitzneigung'
+  - index: 2222
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_5 line 0
+      Original: 'Sitzlänge'
+  - index: 2236
+    type: string
+    value: Read position counters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter
+      Original: 'Positionszähler lesen'
+  - index: 2252
+    type: string
+    value: Position counters [increments]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Positionszähler [Inkremente]'
+  - index: 2257
+    type: string
+    value: Backrest tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Lehnenneigung'
+  - index: 2271
+    type: string
+    value: Seat height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Sitzhöhe'
+  - index: 2285
+    type: string
+    value: Seat tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Sitzneigung'
+  - index: 2299
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Sitzlänge'
+  - index: 2313
+    type: string
+    value: Read position counters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3
+      Original: 'Positionszähler lesen'
+  - index: 2329
+    type: string
+    value: Position counters [increments]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Positionszähler [Inkremente]'
+  - index: 2334
+    type: string
+    value: Backrest tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Lehnenneigung'
+  - index: 2348
+    type: string
+    value: Seat height
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Sitzhöhe'
+  - index: 2362
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Sitzlänge'
+  - index: 2376
+    type: string
+    value: Read position counters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_easy_e
+      Original: 'Positionszähler lesen'
+  - index: 2392
+    type: string
+    value: Position counters [increments]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_easy_e line 0
+      Original: 'Positionszähler [Inkremente]'
+  - index: 2397
+    type: string
+    value: Seat fore/aft
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_easy_e line 0
+      Original: 'Sitzlänge'
+  - index: 2411
+    type: string
+    value: Read ECU status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status
+      Original: 'Steuergeräte-Status lesen'
+  - index: 2427
+    type: string
+    value: Read ECU status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Steuergeräte-Status lesen'
+  - index: 2432
+    type: string
+    value: "Soft stop at last adjustment: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Softstop bei letzter Verstellung: '
+  - index: 2441
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2442
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2443
+    type: string
+    value: "Stall cut-off at last adjustment: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Blockabschaltung bei letzter Verstellung: '
+  - index: 2452
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2453
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2454
+    type: string
+    value: "Jog mode possible: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Tipptastenbetrieb möglich: '
+  - index: 2463
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2464
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2465
+    type: string
+    value: "Sleep mode possible: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Sleepmode möglich: '
+  - index: 2474
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2475
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2476
+    type: string
+    value: "Driver door open: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Fahrertür offen: '
+  - index: 2485
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2486
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2487
+    type: string
+    value: "Passenger door open: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Beifahrertür offen: '
+  - index: 2496
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2497
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2498
+    type: string
+    value: "Terminal R active: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Klemme R aktiv: '
+  - index: 2507
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2508
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2509
+    type: string
+    value: "Terminal 15 active: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Klemme 15 aktiv: '
+  - index: 2518
+    type: string
+    value: "yes  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2519
+    type: string
+    value: "no "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2520
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 2532
+    type: string
+    value: < F1 >  Seat forward
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Sitz vor'
+  - index: 2537
+    type: string
+    value: <Shift> + < F1 >  Seat back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F1 >  Sitz zurück'
+  - index: 2543
+    type: string
+    value: < F2 >  Seat up
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Sitz höher'
+  - index: 2549
+    type: string
+    value: < F3 >  Tilt more
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Neigung stärker'
+  - index: 2554
+    type: string
+    value: <Shift> + < F3 >  Tilt less
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F3 >  Neigung schwächer'
+  - index: 2559
+    type: string
+    value: < F4 >  Backrest forward
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Sitzlehne vor'
+  - index: 2564
+    type: string
+    value: < F5 >  LED on
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F5 >  LED einschalten'
+  - index: 2569
+    type: string
+    value: < F6 >  Go to position 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F6 >  Position 1 anfahren'
+  - index: 2574
+    type: string
+    value: < F7 >  Go to position 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F7 >  Position 3 anfahren'
+  - index: 2579
+    type: string
+    value: <Shift> + < F2 >  Seat down
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F2 >  Sitz niedriger'
+  - index: 2584
+    type: string
+    value: <Shift> + < F4 >  Backrest back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F4 >  Lehne zurück'
+  - index: 2589
+    type: string
+    value: <Shift> + < F5 >  LED off
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F5 >  LED ausschalten'
+  - index: 2594
+    type: string
+    value: <Shift> + < F6 >  Go to position 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F6 >  Position 2 anfahren'
+  - index: 2599
+    type: string
+    value: < F8 >  Stop activation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F8 >  Ansteuerung unterbrechen'
+  - index: 2604
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2609
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2619
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben
+      Original: 'Speicher lesen'
+  - index: 2636
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Startadresse'
+  - index: 2650
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Daten'
+  - index: 2670
+    type: string
+    value: Read coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierdaten lesen'
+  - index: 2685
+    type: string
+    value: Jog mode possible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Tipptastenbetrieb möglich'
+  - index: 2691
+    type: string
+    value: Personalisation via remote control active
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Personalisierung über Fernbedienung aktiv'
+  - index: 2697
+    type: string
+    value: Move seat after door opens
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Sitz verfahren nach Tür auf'
+  - index: 2702
+    type: string
+    value: Move seat directly after receiving the remote signal
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Sitz verfahren direkt nach Empfang des Fernbediensignals'
+  - index: 2707
+    type: string
+    value: Personalisation via remote control not active
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Personalisierung über Fernbedienung nicht aktiv'
+  - index: 2712
+    type: string
+    value: jog mode not possible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'kein Tipptastenbetrieb möglich'
+  - index: 2719
+    type: string
+    value: read stored position counters
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'gespeicherte Positionszähler lesen'
+  - index: 2728
+    type: string
+    value: "Position [increments]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Position [Inkremente]:'
+  - index: 2748
+    type: string
+    value: current
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'aktuell'
+  - index: 2753
+    type: string
+    value: "Seat fore/aft: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzlänge: '
+  - index: 2758
+    type: string
+    value: "Seat height: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzhöhe: '
+  - index: 2763
+    type: string
+    value: "Seat backrest: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzlehne: '
+  - index: 2768
+    type: string
+    value: "Seat tilt: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzneigung: '
+  - index: 2892
+    type: string
+    value: "Remote control position [increments]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Position Fernbedienung [Inkremente]:'
+  - index: 2897
+    type: string
+    value: Key 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Schlüssel 1'
+  - index: 2902
+    type: string
+    value: Key 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Schlüssel 2'
+  - index: 2907
+    type: string
+    value: Key 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Schlüssel 3'
+  - index: 2912
+    type: string
+    value: Key 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Schlüssel 4'
+  - index: 2917
+    type: string
+    value: "Seat fore/aft: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzlänge: '
+  - index: 2954
+    type: string
+    value: "Seat height: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzhöhe: '
+  - index: 2987
+    type: string
+    value: "Seat backrest: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzlehne: '
+  - index: 3020
+    type: string
+    value: "Seat tilt: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzneigung: '
+  - index: 3070
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3072
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3080
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3081
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 3082
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 3083
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 3085
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3125
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 3126
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 3127
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 3128
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 3129
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 3130
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 19
+    value: Toggle
+    notes: "Original: 'Wechsel'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Voltage
+    notes: "Original: 'Spannung'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: ECU status
+    notes: "Original: 'SG-Status'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Seat fwd
+    notes: "Original: 'Sitz vor'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Height +
+    notes: "Original: 'Höhe +'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Tilt +
+    notes: "Original: 'Neig +'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Backrest +
+    notes: "Original: 'Lehne +'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: LED on
+    notes: "Original: 'LED an'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 11
+    value: Seat back
+    notes: "Original: 'Sitz zur.'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 12
+    value: Height -
+    notes: "Original: 'Höhe -'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 13
+    value: Tilt -
+    notes: "Original: 'Neig -'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 14
+    value: Backrest -
+    notes: "Original: 'Lehne -'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 15
+    value: LED off
+    notes: "Original: 'LED aus'"
+  - kind: line
+    parent: s_status_analog
+    slot: 0
+    value: Hall sensors
+    notes: "Original: 'Hallsensoren'"
+  - kind: line
+    parent: s_status_analog
+    slot: 1
+    value: Battery voltage
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_status_analog_5
+    slot: 0
+    value: Hall sensors
+    notes: "Original: 'Hallsensoren'"
+  - kind: line
+    parent: s_status_analog_5
+    slot: 1
+    value: Battery voltage
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_status_analog_3
+    slot: 0
+    value: Hall sensors
+    notes: "Original: 'Hallsensoren'"
+  - kind: line
+    parent: s_status_analog_3
+    slot: 1
+    value: Battery voltage
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_status_analog_easy_e
+    slot: 0
+    value: Hall sensors
+    notes: "Original: 'Hallsensoren'"
+  - kind: line
+    parent: s_status_analog_easy_e
+    slot: 1
+    value: Battery voltage
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_status_digital_5
+    slot: 0
+    value: Seat adjustment switches
+    notes: "Original: 'Sitzverstellschalter'"
+  - kind: line
+    parent: s_status_digital_5
+    slot: 1
+    value: Memory buttons
+    notes: "Original: 'Memorytasten'"
+  - kind: line
+    parent: s_status_digital_5
+    slot: 2
+    value: Other
+    notes: "Original: 'Sonstige'"
+  - kind: line
+    parent: s_status_digital
+    slot: 0
+    value: Seat adjustment switches
+    notes: "Original: 'Sitzverstellschalter'"
+  - kind: line
+    parent: s_status_digital
+    slot: 1
+    value: Memory buttons
+    notes: "Original: 'Memorytasten'"
+  - kind: line
+    parent: s_status_digital
+    slot: 2
+    value: Other
+    notes: "Original: 'Sonstige'"
+  - kind: line
+    parent: s_status_digital_3
+    slot: 0
+    value: Seat adjustment switches
+    notes: "Original: 'Sitzverstellschalter'"
+  - kind: line
+    parent: s_status_digital_3
+    slot: 1
+    value: Memory buttons
+    notes: "Original: 'Memorytasten'"
+  - kind: line
+    parent: s_status_digital_3
+    slot: 2
+    value: Other
+    notes: "Original: 'Sonstige'"
+  - kind: line
+    parent: s_status_digital_easy_e
+    slot: 0
+    value: Seat adjustment switches
+    notes: "Original: 'Sitzverstellschalter'"
+  - kind: line
+    parent: s_status_digital_easy_e
+    slot: 1
+    value: Other
+    notes: "Original: 'Sonstige'"
+  - kind: line
+    parent: s_status_counter_5
+    slot: 0
+    value: Position counters
+    notes: "Original: 'Positionszähler'"
+  - kind: line
+    parent: s_status_counter
+    slot: 0
+    value: Position counters
+    notes: "Original: 'Positionszähler'"
+  - kind: line
+    parent: s_status_counter_3
+    slot: 0
+    value: Position counters
+    notes: "Original: 'Positionszähler'"
+  - kind: line
+    parent: s_status_counter_easy_e
+    slot: 0
+    value: Position counters
+    notes: "Original: 'Positionszähler'"

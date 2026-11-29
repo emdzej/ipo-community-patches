@@ -1,0 +1,2181 @@
+inpax_patch_version: 1
+original:
+  name: B_SM46.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: f043eaff7e995413aed5bf4acb33ad29f1e6f0100a104107d42a79e21f408977
+target_encoding: cp1252
+description: |-
+  Polish translation of B_SM46.IPO, the INPA script for the E46 passenger's seat memory module: menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:27.933Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 154
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 157
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Code'
+  - index: 160
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Code'
+  - index: 182
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_main item 7
+      Original: 'Speicher lesen'
+  - index: 183
+    type: string
+    value: Odczytywalny zakres pamieci 0000 do FFFF. Wyjscie w blokach po 16 bajtow.
+    notes: |-
+      usage: ui — inputhex#2 — in menu m_main item 7
+      Original: 'Lesbarer Speicherbereich 0000 bis FFFF. Ausgabe in Blöcken zu 16 Bytes.'
+  - index: 229
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 238
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 241
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 254
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 267
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 270
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 301
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 304
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 317
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 329
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 378
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 381
+    type: string
+    value: Pochyl. +
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Neig +'
+  - index: 384
+    type: string
+    value: Pochyl. -
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Neig -'
+  - index: 388
+    type: string
+    value: Wys. +
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Höhe +'
+  - index: 391
+    type: string
+    value: Oparcie +
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Lehne +'
+  - index: 394
+    type: string
+    value: LED wl.
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'LED an'
+  - index: 397
+    type: string
+    value: Poz. 1
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Pos. 1'
+  - index: 400
+    type: string
+    value: Poz. 2
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Pos. 2'
+  - index: 403
+    type: string
+    value: Wys. -
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Höhe -'
+  - index: 406
+    type: string
+    value: Oparcie -
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Lehne -'
+  - index: 409
+    type: string
+    value: LED wyl.
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'LED aus'
+  - index: 412
+    type: string
+    value: Poz. 3
+    notes: |-
+      usage: ui — setitem#1 — in menu m_steuern
+      Original: 'Pos. 3'
+  - index: 453
+    type: string
+    value: Sterowanie odrzucone
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 6
+      Original: 'Ansteuerung verweigert'
+  - index: 454
+    type: string
+    value: "Warunki trybu impulsowego nie sa spelnione! Warunki: zacisk R wl. i zacisk 15 wyl. lub kluczyk nie wlozony i drzwi otwarte"
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 6
+      Original: 'Die Bedingungen für den Tipptastenbetrieb sind nicht vorhanden! Bedingungen: Klemme R ein und Klemme 15 aus oder Zündschlüssel steckt nicht und Tür offen'
+  - index: 464
+    type: string
+    value: Sterowanie odrzucone
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 7
+      Original: 'Ansteuerung verweigert'
+  - index: 465
+    type: string
+    value: "Warunki trybu impulsowego nie sa spelnione! Warunki: zacisk R wl. i zacisk 15 wyl. lub kluczyk nie wlozony i drzwi otwarte"
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 7
+      Original: 'Die Bedingungen für den Tipptastenbetrieb sind nicht vorhanden! Bedingungen: Klemme R ein und Klemme 15 aus oder Zündschlüssel steckt nicht und Tür offen'
+  - index: 516
+    type: string
+    value: Sterowanie odrzucone
+    notes: |-
+      usage: ui — infobox#0 — in menu m_steuern item 16
+      Original: 'Ansteuerung verweigert'
+  - index: 517
+    type: string
+    value: "Warunki trybu impulsowego nie sa spelnione! Warunki: zacisk R wl. i zacisk 15 wyl. lub kluczyk nie wlozony i drzwi otwarte"
+    notes: |-
+      usage: ui — infobox#1 — in menu m_steuern item 16
+      Original: 'Die Bedingungen für den Tipptastenbetrieb sind nicht vorhanden! Bedingungen: Klemme R ein und Klemme 15 aus oder Zündschlüssel steckt nicht und Tür offen'
+  - index: 530
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 546
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 563
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 573
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 597
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 602
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 607
+    type: string
+    value: < F3 >  Odczyt kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung lesen'
+  - index: 612
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 617
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 622
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 627
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 632
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 637
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 642
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 647
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 652
+    type: string
+    value: <Shift> + < F7 >  odczyt zapisanych pozycji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F7 >  gespeicherte Positionen lesen'
+  - index: 657
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 662
+    type: string
+    value: <Shift> + < F9 >  Przejdz na strone kierowcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F9 >  Wechsel zur Fahrerseite'
+  - index: 667
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 672
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 677
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 691
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 705
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 719
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 733
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 747
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 761
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 775
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 790
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 804
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 820
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 837
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 854
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 871
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 888
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 905
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 922
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 939
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 949
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 980
+    type: string
+    value: Nazwa urzadzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Geräte-Name'
+  - index: 994
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1006
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1011
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1016
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1021
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1026
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1031
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1043
+    type: string
+    value: < F1 >  Odczyt statusu napiec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Status Spannungen lesen'
+  - index: 1048
+    type: string
+    value: < F2 >  Odczyt statusu cyfr.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Status Digital lesen'
+  - index: 1053
+    type: string
+    value: < F3 >  Odczyt licznikow pozycji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Positionszähler lesen'
+  - index: 1058
+    type: string
+    value: < F4 >  Odczyt statusu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Steuergerätestatus lesen'
+  - index: 1063
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1068
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1073
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Ende'
+  - index: 1078
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1083
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1088
+    type: string
+    value: Odczyt statusu napiec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog
+      Original: 'Status Spannungen lesen'
+  - index: 1104
+    type: string
+    value: Czujniki Halla [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Hallsensoren [Volt]'
+  - index: 1109
+    type: string
+    value: Pochylenie oparcia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Lehnenneigung'
+  - index: 1123
+    type: string
+    value: Wysokosc fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Sitzhöhe'
+  - index: 1137
+    type: string
+    value: Pochylenie fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Sitzneigung'
+  - index: 1151
+    type: string
+    value: Przesuw wzdluzny fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 0
+      Original: 'Sitzlänge'
+  - index: 1167
+    type: string
+    value: Napiecie akumulatora [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog line 1
+      Original: 'Batteriespannung [Volt]'
+  - index: 1181
+    type: string
+    value: Odczyt statusu napiec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3
+      Original: 'Status Spannungen lesen'
+  - index: 1197
+    type: string
+    value: Czujniki Halla [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Hallsensoren [Volt]'
+  - index: 1202
+    type: string
+    value: Pochylenie oparcia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Lehnenneigung'
+  - index: 1216
+    type: string
+    value: Wysokosc fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Sitzhöhe'
+  - index: 1230
+    type: string
+    value: Przesuw wzdluzny fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 0
+      Original: 'Sitzlänge'
+  - index: 1246
+    type: string
+    value: Napiecie akumulatora [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_3 line 1
+      Original: 'Batteriespannung [Volt]'
+  - index: 1260
+    type: string
+    value: Odczyt statusu napiec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e
+      Original: 'Status Spannungen lesen'
+  - index: 1276
+    type: string
+    value: Czujniki Halla [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e line 0
+      Original: 'Hallsensoren [Volt]'
+  - index: 1281
+    type: string
+    value: Przesuw wzdluzny fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e line 0
+      Original: 'Sitzlänge'
+  - index: 1297
+    type: string
+    value: Napiecie akumulatora [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog_easy_e line 1
+      Original: 'Batteriespannung [Volt]'
+  - index: 1311
+    type: string
+    value: Odczyt statusu cyfrowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital
+      Original: 'Status Digital lesen'
+  - index: 1327
+    type: string
+    value: Przelacznik regulacji fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Sitzverstellschalter'
+  - index: 1332
+    type: string
+    value: Pochylenie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Neigung'
+  - index: 1337
+    type: string
+    value: Wysokosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Höhe'
+  - index: 1342
+    type: string
+    value: Przesuw
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Länge'
+  - index: 1347
+    type: string
+    value: Oparcie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Lehne'
+  - index: 1366
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1367
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1372
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1373
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1378
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1379
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1384
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1385
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1390
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1391
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1396
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1397
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1402
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1403
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1408
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'ein '
+  - index: 1409
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'aus '
+  - index: 1412
+    type: string
+    value: Przyciski pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'Memorytasten'
+  - index: 1417
+    type: string
+    value: zapisz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'speichern'
+  - index: 1422
+    type: string
+    value: Pozycja 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'Position 1'
+  - index: 1427
+    type: string
+    value: Pozycja 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'Position 2'
+  - index: 1432
+    type: string
+    value: Pozycja 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'Position 3'
+  - index: 1441
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1442
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1447
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1448
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1453
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1454
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1459
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'ein '
+  - index: 1460
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'aus '
+  - index: 1463
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Sonstige'
+  - index: 1468
+    type: string
+    value: Wejscie ulatwienia wsiadania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Eingang Einstiegshilfe'
+  - index: 1477
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 2
+      Original: 'ein '
+  - index: 1478
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 2
+      Original: 'aus '
+  - index: 1479
+    type: string
+    value: Styk oparcia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Rücklehnenkontakt'
+  - index: 1488
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 2
+      Original: 'ein '
+  - index: 1489
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 2
+      Original: 'aus '
+  - index: 1490
+    type: string
+    value: LED pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Speicher LED'
+  - index: 1499
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 2
+      Original: 'ein '
+  - index: 1500
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 2
+      Original: 'aus '
+  - index: 1502
+    type: string
+    value: "Pozycja Easy-Entry: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'Easy-Entry-Position: '
+  - index: 1510
+    type: string
+    value: "wyl.       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'aus       '
+  - index: 1516
+    type: string
+    value: "do przodu       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'vor       '
+  - index: 1522
+    type: string
+    value: "do tylu    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 2
+      Original: 'zurück    '
+  - index: 1527
+    type: string
+    value: Odczyt statusu cyfrowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3
+      Original: 'Status Digital lesen'
+  - index: 1543
+    type: string
+    value: Przelacznik regulacji fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Sitzverstellschalter'
+  - index: 1548
+    type: string
+    value: Wysokosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Höhe'
+  - index: 1553
+    type: string
+    value: Przesuw
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Länge'
+  - index: 1558
+    type: string
+    value: Oparcie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 0
+      Original: 'Lehne'
+  - index: 1577
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1578
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1583
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1584
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1589
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1590
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1595
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1596
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1601
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1602
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1607
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 0
+      Original: 'ein '
+  - index: 1608
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 0
+      Original: 'aus '
+  - index: 1611
+    type: string
+    value: Przyciski pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 1
+      Original: 'Memorytasten'
+  - index: 1616
+    type: string
+    value: zapisz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 1
+      Original: 'speichern'
+  - index: 1621
+    type: string
+    value: Pozycja 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 1
+      Original: 'Position 1'
+  - index: 1626
+    type: string
+    value: Pozycja 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 1
+      Original: 'Position 2'
+  - index: 1631
+    type: string
+    value: Pozycja 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 1
+      Original: 'Position 3'
+  - index: 1640
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1641
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1646
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1647
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1652
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1653
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1658
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 1
+      Original: 'ein '
+  - index: 1659
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 1
+      Original: 'aus '
+  - index: 1662
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Sonstige'
+  - index: 1667
+    type: string
+    value: Wejscie ulatwienia wsiadania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Eingang Einstiegshilfe'
+  - index: 1676
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 2
+      Original: 'ein '
+  - index: 1677
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 2
+      Original: 'aus '
+  - index: 1678
+    type: string
+    value: Styk oparcia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Rücklehnenkontakt'
+  - index: 1687
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 2
+      Original: 'ein '
+  - index: 1688
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 2
+      Original: 'aus '
+  - index: 1689
+    type: string
+    value: LED pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Speicher LED'
+  - index: 1698
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_3 line 2
+      Original: 'ein '
+  - index: 1699
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_3 line 2
+      Original: 'aus '
+  - index: 1701
+    type: string
+    value: "Pozycja Easy-Entry: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'Easy-Entry-Position: '
+  - index: 1709
+    type: string
+    value: "wyl.       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'aus       '
+  - index: 1715
+    type: string
+    value: "do przodu       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'vor       '
+  - index: 1721
+    type: string
+    value: "do tylu    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_3 line 2
+      Original: 'zurück    '
+  - index: 1726
+    type: string
+    value: Odczyt statusu cyfrowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e
+      Original: 'Status Digital lesen'
+  - index: 1742
+    type: string
+    value: Przelacznik regulacji fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 0
+      Original: 'Sitzverstellschalter'
+  - index: 1747
+    type: string
+    value: Przesuw
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 0
+      Original: 'Länge'
+  - index: 1766
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 0
+      Original: 'ein '
+  - index: 1767
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 0
+      Original: 'aus '
+  - index: 1772
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 0
+      Original: 'ein '
+  - index: 1773
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 0
+      Original: 'aus '
+  - index: 1776
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Sonstige'
+  - index: 1781
+    type: string
+    value: Wejscie ulatwienia wsiadania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Eingang Einstiegshilfe'
+  - index: 1790
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 1
+      Original: 'ein '
+  - index: 1791
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 1
+      Original: 'aus '
+  - index: 1792
+    type: string
+    value: Styk oparcia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Rücklehnenkontakt'
+  - index: 1801
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital_easy_e line 1
+      Original: 'ein '
+  - index: 1802
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital_easy_e line 1
+      Original: 'aus '
+  - index: 1804
+    type: string
+    value: "Pozycja Easy-Entry: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'Easy-Entry-Position: '
+  - index: 1812
+    type: string
+    value: "wyl.       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'aus       '
+  - index: 1818
+    type: string
+    value: "do przodu       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'vor       '
+  - index: 1824
+    type: string
+    value: "do tylu    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital_easy_e line 1
+      Original: 'zurück    '
+  - index: 1829
+    type: string
+    value: Odczyt licznikow pozycji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter
+      Original: 'Positionszähler lesen'
+  - index: 1845
+    type: string
+    value: Liczniki pozycji [impulsy]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Positionszähler [Inkremente]'
+  - index: 1850
+    type: string
+    value: Pochylenie oparcia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Lehnenneigung'
+  - index: 1864
+    type: string
+    value: Wysokosc fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Sitzhöhe'
+  - index: 1878
+    type: string
+    value: Pochylenie fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Sitzneigung'
+  - index: 1892
+    type: string
+    value: Przesuw wzdluzny fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter line 0
+      Original: 'Sitzlänge'
+  - index: 1906
+    type: string
+    value: Odczyt licznikow pozycji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3
+      Original: 'Positionszähler lesen'
+  - index: 1922
+    type: string
+    value: Liczniki pozycji [impulsy]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Positionszähler [Inkremente]'
+  - index: 1927
+    type: string
+    value: Pochylenie oparcia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Lehnenneigung'
+  - index: 1941
+    type: string
+    value: Wysokosc fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Sitzhöhe'
+  - index: 1955
+    type: string
+    value: Przesuw wzdluzny fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_3 line 0
+      Original: 'Sitzlänge'
+  - index: 1969
+    type: string
+    value: Odczyt licznikow pozycji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_easy_e
+      Original: 'Positionszähler lesen'
+  - index: 1985
+    type: string
+    value: Liczniki pozycji [impulsy]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_easy_e line 0
+      Original: 'Positionszähler [Inkremente]'
+  - index: 1990
+    type: string
+    value: Przesuw wzdluzny fotela
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_counter_easy_e line 0
+      Original: 'Sitzlänge'
+  - index: 2004
+    type: string
+    value: Odczyt statusu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status
+      Original: 'Steuergeräte-Status lesen'
+  - index: 2020
+    type: string
+    value: Odczyt statusu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Steuergeräte-Status lesen'
+  - index: 2025
+    type: string
+    value: "Miekkie zatrzymanie przy ostatniej regulacji: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Softstop bei letzter Verstellung: '
+  - index: 2034
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2035
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2036
+    type: string
+    value: "Wylaczenie przy blokadzie przy ostatniej regulacji: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Blockabschaltung bei letzter Verstellung: '
+  - index: 2045
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2046
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2047
+    type: string
+    value: "Tryb impulsowy mozliwy: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Tipptastenbetrieb möglich: '
+  - index: 2056
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2057
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2058
+    type: string
+    value: "Tryb uspienia mozliwy: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Sleepmode möglich: '
+  - index: 2067
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2068
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2069
+    type: string
+    value: "Drzwi kierowcy otwarte: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Fahrertür offen: '
+  - index: 2078
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2079
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2080
+    type: string
+    value: "Drzwi pasazera otwarte: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Beifahrertür offen: '
+  - index: 2089
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2090
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2091
+    type: string
+    value: "Zacisk R aktywny: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Klemme R aktiv: '
+  - index: 2100
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2101
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2102
+    type: string
+    value: "Zacisk 15 aktywny: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Klemme 15 aktiv: '
+  - index: 2111
+    type: string
+    value: "tak  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'ja  '
+  - index: 2112
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'nein '
+  - index: 2113
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 2125
+    type: string
+    value: < F1 >  Fotel do przodu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Sitz vor'
+  - index: 2131
+    type: string
+    value: < F7 >  Najazd na pozycje 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F7 >  Position 3 anfahren'
+  - index: 2136
+    type: string
+    value: < F2 >  Fotel wyzej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Sitz höher'
+  - index: 2142
+    type: string
+    value: < F3 >  Pochylenie wieksze
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Neigung stärker'
+  - index: 2148
+    type: string
+    value: < F4 >  Oparcie do przodu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Sitzlehne vor'
+  - index: 2154
+    type: string
+    value: < F5 >  Wlacz LED
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F5 >  LED einschalten'
+  - index: 2160
+    type: string
+    value: < F6 >  Najazd na pozycje 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F6 >  Position 1 anfahren'
+  - index: 2166
+    type: string
+    value: < F7 >  Najazd na pozycje 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F7 >  Position 3 anfahren'
+  - index: 2171
+    type: string
+    value: < F8 >  Przerwij sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F8 >  Ansteuerung unterbrechen'
+  - index: 2176
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2181
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2186
+    type: string
+    value: <Shift> + < F1 >  Fotel do tylu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F1 >  Sitz zurück'
+  - index: 2192
+    type: string
+    value: <Shift> + < F2 >  Fotel nizej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F2 >  Sitz niedriger'
+  - index: 2198
+    type: string
+    value: <Shift> + < F3 >  Pochylenie mniejsze
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F3 >  Neigung schwächer'
+  - index: 2204
+    type: string
+    value: <Shift> + < F4 >  Oparcie do tylu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F4 >  Lehne zurück'
+  - index: 2210
+    type: string
+    value: <Shift> + < F5 >  Wylacz LED
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F5 >  LED ausschalten'
+  - index: 2216
+    type: string
+    value: <Shift> + < F6 >  Najazd na pozycje 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F6 >  Position 2 anfahren'
+  - index: 2221
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2226
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben
+      Original: 'Speicher lesen'
+  - index: 2243
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Startadresse'
+  - index: 2257
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgeben line 0
+      Original: 'Daten'
+  - index: 2277
+    type: string
+    value: Odczyt danych kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierdaten lesen'
+  - index: 2292
+    type: string
+    value: Tryb impulsowy mozliwy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Tipptastenbetrieb möglich'
+  - index: 2297
+    type: string
+    value: tryb impulsowy niemozliwy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'kein Tipptastenbetrieb möglich'
+  - index: 2304
+    type: string
+    value: odczyt zapisanych licznikow pozycji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'gespeicherte Positionszähler lesen'
+  - index: 2313
+    type: string
+    value: "Pozycja [impulsy]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Position [Inkremente]:'
+  - index: 2318
+    type: string
+    value: Pamiec 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Memory 1'
+  - index: 2323
+    type: string
+    value: Pamiec 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Memory 2'
+  - index: 2328
+    type: string
+    value: Pamiec 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Memory 3'
+  - index: 2333
+    type: string
+    value: aktualnie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'aktuell'
+  - index: 2338
+    type: string
+    value: "Przesuw wzdluzny fotela: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzlänge: '
+  - index: 2343
+    type: string
+    value: "Wysokosc fotela: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzhöhe: '
+  - index: 2348
+    type: string
+    value: "Oparcie fotela: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzlehne: '
+  - index: 2353
+    type: string
+    value: "Pochylenie fotela: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Sitzneigung: '
+  - index: 2476
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2484
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2486
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2491
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2492
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2493
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2494
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2496
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2504
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2529
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2530
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2531
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2532
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2533
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2534
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 17
+    value: Pozycja
+    notes: "Original: 'Position'"
+  - kind: menu_item
+    parent: m_main
+    slot: 19
+    value: Zmiana
+    notes: "Original: 'Wechsel'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Napiecie
+    notes: "Original: 'Spannung'"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: Cyfrowe
+    notes: "Original: 'Digital'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Pozycja
+    notes: "Original: 'Position'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Stat.ster.
+    notes: "Original: 'SG-Status'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Fotel prz.
+    notes: "Original: 'Sitz vor'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Wysok. +
+    notes: "Original: 'Höhe +'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Pochyl. +
+    notes: "Original: 'Neig +'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Oparcie +
+    notes: "Original: 'Lehne +'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: LED wl.
+    notes: "Original: 'LED an'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: Poz. 1
+    notes: "Original: 'Pos. 1'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 7
+    value: Poz. 3
+    notes: "Original: 'Pos. 3'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 11
+    value: Fotel tyl
+    notes: "Original: 'Sitz zur.'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 12
+    value: Wysok. -
+    notes: "Original: 'Höhe -'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 13
+    value: Pochyl. -
+    notes: "Original: 'Neig -'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 14
+    value: Oparcie -
+    notes: "Original: 'Lehne -'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 15
+    value: LED wyl.
+    notes: "Original: 'LED aus'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 16
+    value: Poz. 2
+    notes: "Original: 'Pos. 2'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_status_analog
+    slot: 0
+    value: Czujniki Halla
+    notes: "Original: 'Hallsensoren'"
+  - kind: line
+    parent: s_status_analog
+    slot: 1
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_status_analog_3
+    slot: 0
+    value: Czujniki Halla
+    notes: "Original: 'Hallsensoren'"
+  - kind: line
+    parent: s_status_analog_3
+    slot: 1
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_status_analog_easy_e
+    slot: 0
+    value: Czujniki Halla
+    notes: "Original: 'Hallsensoren'"
+  - kind: line
+    parent: s_status_analog_easy_e
+    slot: 1
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_status_digital
+    slot: 0
+    value: Przelaczniki regulacji fotela
+    notes: "Original: 'Sitzverstellschalter'"
+  - kind: line
+    parent: s_status_digital
+    slot: 1
+    value: Przyciski pamieci
+    notes: "Original: 'Memorytasten'"
+  - kind: line
+    parent: s_status_digital
+    slot: 2
+    value: Inne
+    notes: "Original: 'Sonstige'"
+  - kind: line
+    parent: s_status_digital_3
+    slot: 0
+    value: Przelaczniki regulacji fotela
+    notes: "Original: 'Sitzverstellschalter'"
+  - kind: line
+    parent: s_status_digital_3
+    slot: 1
+    value: Przyciski pamieci
+    notes: "Original: 'Memorytasten'"
+  - kind: line
+    parent: s_status_digital_3
+    slot: 2
+    value: Inne
+    notes: "Original: 'Sonstige'"
+  - kind: line
+    parent: s_status_digital_easy_e
+    slot: 0
+    value: Przelaczniki regulacji fotela
+    notes: "Original: 'Sitzverstellschalter'"
+  - kind: line
+    parent: s_status_digital_easy_e
+    slot: 1
+    value: Inne
+    notes: "Original: 'Sonstige'"
+  - kind: line
+    parent: s_status_counter
+    slot: 0
+    value: Liczniki pozycji
+    notes: "Original: 'Positionszähler'"
+  - kind: line
+    parent: s_status_counter_3
+    slot: 0
+    value: Liczniki pozycji
+    notes: "Original: 'Positionszähler'"
+  - kind: line
+    parent: s_status_counter_easy_e
+    slot: 0
+    value: Liczniki pozycji
+    notes: "Original: 'Positionszähler'"

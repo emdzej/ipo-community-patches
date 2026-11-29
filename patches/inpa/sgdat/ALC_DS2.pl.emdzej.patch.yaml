@@ -1,0 +1,3534 @@
+inpax_patch_version: 1
+original:
+  name: ALC_DS2.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 5504a5301b4dd4caed2b2ef66d0f06881e99ff6ca6ec435382207baaf8a38e73
+target_encoding: cp1252
+description: |-
+  Polish translation of ALC_DS2.IPO, the INPA script for the E46 adaptive light control (ALC): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:22.997Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 189
+    type: string
+    value: Komunikat
+    notes: |-
+      usage: ui — userboxopen#5 — in function message_box_open
+      Original: 'Meldung'
+  - index: 224
+    type: string
+    value: "Akumulator :"
+    notes: |-
+      usage: ui — ftextout#0 — in function ShowBatteryIgnition
+      Original: 'Batterie :'
+  - index: 229
+    type: string
+    value: "Zaplon  :"
+    notes: |-
+      usage: ui — ftextout#0 — in function ShowBatteryIgnition
+      Original: 'Zündung  :'
+  - index: 260
+    type: string
+    value: "wl.  "
+    notes: |-
+      usage: ui — ftextout#0 — in function ShowBatteryIgnition
+      Original: 'ein  '
+  - index: 266
+    type: string
+    value: "wyl.  "
+    notes: |-
+      usage: ui — ftextout#0 — in function ShowBatteryIgnition
+      Original: 'aus  '
+  - index: 281
+    type: string
+    value: "wl.  "
+    notes: |-
+      usage: ui — ftextout#0 — in function ShowBatteryIgnition
+      Original: 'ein  '
+  - index: 287
+    type: string
+    value: "wyl.  "
+    notes: |-
+      usage: ui — ftextout#0 — in function ShowBatteryIgnition
+      Original: 'aus  '
+  - index: 357
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function SgbdInpaCheck
+      Original: ' Version '
+  - index: 386
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Variantenkontrolle'
+  - index: 387
+    type: string
+    value: "Plik grupy : "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Gruppendatei : '
+  - index: 390
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 405
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Variantenkontrolle'
+  - index: 406
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 407
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: "' nicht gefunden. "
+  - index: 408
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: "Gefundenes Steuergerät: '"
+  - index: 410
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 439
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 440
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 441
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 444
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 445
+    type: string
+    value: "Program wciaz w fazie rozwoju. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Programm noch in der Entwicklungsphase. '
+  - index: 446
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 447
+    type: string
+    value: "Wersja SGBD: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'SGBD Version: '
+  - index: 448
+    type: string
+    value: "Wersja INPA: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'INPA Version: '
+  - index: 449
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 450
+    type: string
+    value: "Program wciaz w fazie rozwoju. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Programm noch in der Entwicklungsphase. '
+  - index: 451
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 452
+    type: string
+    value: "Wersja INPA: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'INPA Version: '
+  - index: 454
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 455
+    type: string
+    value: "Program wciaz w fazie rozwoju. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Programm noch in der Entwicklungsphase. '
+  - index: 456
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 457
+    type: string
+    value: "Wersja SGBD: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'SGBD Version: '
+  - index: 458
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 459
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 460
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 461
+    type: string
+    value: "Wersja SGBD: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'SGBD Version: '
+  - index: 462
+    type: string
+    value: " (w INPA) "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: ' (in INPA) '
+  - index: 463
+    type: string
+    value: "Wersja SGBD: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'SGBD Version: '
+  - index: 464
+    type: string
+    value: "Wersja INPA: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'INPA Version: '
+  - index: 467
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 468
+    type: string
+    value: "Program wciaz w fazie rozwoju. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Programm noch in der Entwicklungsphase. '
+  - index: 469
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 470
+    type: string
+    value: "Wersja SGBD: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'SGBD Version: '
+  - index: 471
+    type: string
+    value: "Wersja INPA: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'INPA Version: '
+  - index: 472
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 473
+    type: string
+    value: "Program wciaz w fazie rozwoju. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Programm noch in der Entwicklungsphase. '
+  - index: 474
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 475
+    type: string
+    value: "Wersja INPA: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'INPA Version: '
+  - index: 477
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Versionskontrolle'
+  - index: 478
+    type: string
+    value: "Program wciaz w fazie rozwoju. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Programm noch in der Entwicklungsphase. '
+  - index: 479
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 480
+    type: string
+    value: "Wersja SGBD: "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'SGBD Version: '
+  - index: 481
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function SgbdInpaCheck
+      Original: 'Sprachvariantenkontrolle'
+  - index: 482
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 483
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function SgbdInpaCheck
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 492
+    type: string
+    value: Nieoczekiwany blad
+    notes: |-
+      usage: ui — messagebox#0 — in function GroupCheck
+      Original: 'Unerwarteter Fehler'
+  - index: 494
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function GroupCheck
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 871
+    type: string
+    value: Nieoczekiwany blad
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Unerwarteter Fehler'
+  - index: 873
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 875
+    type: string
+    value: Nieoczekiwany blad
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Unerwarteter Fehler'
+  - index: 877
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 880
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 885
+    type: string
+    value: bledow
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Fehler'
+  - index: 893
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Steuern'
+  - index: 897
+    type: string
+    value: Pamiec
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Speicher'
+  - index: 979
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 982
+    type: string
+    value: Odczyt PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'FS lesen'
+  - index: 985
+    type: string
+    value: Kasuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'FS löschen'
+  - index: 988
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'FS drucken'
+  - index: 992
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'FS speichern'
+  - index: 996
+    type: string
+    value: Odczyt PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'IS lesen'
+  - index: 999
+    type: string
+    value: Kasuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'IS löschen'
+  - index: 1002
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'IS drucken'
+  - index: 1006
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'IS speichern'
+  - index: 1010
+    type: string
+    value: Odczyt PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'HS lesen'
+  - index: 1013
+    type: string
+    value: Kasuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'HS löschen'
+  - index: 1016
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'HS drucken'
+  - index: 1020
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler
+      Original: 'HS speichern'
+  - index: 1027
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 1
+      Original: 'IS drucken'
+  - index: 1031
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 1
+      Original: 'IS speichern'
+  - index: 1035
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 1
+      Original: 'HS drucken'
+  - index: 1039
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 1
+      Original: 'HS speichern'
+  - index: 1047
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 1050
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 1063
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 1065
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 1
+      Original: 'FS drucken'
+  - index: 1069
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 1
+      Original: 'FS speichern'
+  - index: 1076
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 2
+      Original: 'FS drucken'
+  - index: 1080
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 2
+      Original: 'FS speichern'
+  - index: 1084
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 2
+      Original: 'IS drucken'
+  - index: 1088
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 2
+      Original: 'IS speichern'
+  - index: 1092
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 2
+      Original: 'HS drucken'
+  - index: 1096
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 2
+      Original: 'HS speichern'
+  - index: 1108
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 1111
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 1121
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 3
+      Original: 'FS drucken'
+  - index: 1125
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 3
+      Original: 'FS speichern'
+  - index: 1129
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 3
+      Original: 'HS drucken'
+  - index: 1133
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 3
+      Original: 'HS speichern'
+  - index: 1141
+    type: string
+    value: Odczyt pamieci info
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Infospeicher lesen'
+  - index: 1144
+    type: string
+    value: Odczyt pamieci info ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Infospeicher wird gelesen! ... bitte warten'
+  - index: 1157
+    type: string
+    value: Odczyt pamieci info
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Infospeicher lesen'
+  - index: 1159
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 3
+      Original: 'IS drucken'
+  - index: 1163
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 3
+      Original: 'IS speichern'
+  - index: 1170
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 4
+      Original: 'FS drucken'
+  - index: 1174
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 4
+      Original: 'FS speichern'
+  - index: 1178
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 4
+      Original: 'IS drucken'
+  - index: 1182
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 4
+      Original: 'IS speichern'
+  - index: 1186
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 4
+      Original: 'HS drucken'
+  - index: 1190
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 4
+      Original: 'HS speichern'
+  - index: 1202
+    type: string
+    value: Kasowanie pamieci info
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 4
+      Original: 'Infospeicher löschen'
+  - index: 1205
+    type: string
+    value: Pamiec info zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: 'Der Infospeicher wurde gelöscht!'
+  - index: 1215
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 5
+      Original: 'FS drucken'
+  - index: 1219
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 5
+      Original: 'FS speichern'
+  - index: 1223
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 5
+      Original: 'IS drucken'
+  - index: 1227
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 5
+      Original: 'IS speichern'
+  - index: 1235
+    type: string
+    value: Odczyt pamieci historii
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 5
+      Original: 'Historienspeicher lesen'
+  - index: 1238
+    type: string
+    value: Odczyt pamieci historii ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 5
+      Original: 'Der Historienspeicher wird gelesen! ... bitte warten'
+  - index: 1251
+    type: string
+    value: Odczyt pamieci historii
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 5
+      Original: 'Historienspeicher lesen'
+  - index: 1253
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 5
+      Original: 'HS drucken'
+  - index: 1257
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 5
+      Original: 'HS speichern'
+  - index: 1264
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 6
+      Original: 'FS drucken'
+  - index: 1268
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 6
+      Original: 'FS speichern'
+  - index: 1272
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 6
+      Original: 'IS drucken'
+  - index: 1276
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 6
+      Original: 'IS speichern'
+  - index: 1280
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 6
+      Original: 'HS drucken'
+  - index: 1284
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 6
+      Original: 'HS speichern'
+  - index: 1296
+    type: string
+    value: Kasowanie pamieci historii
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 6
+      Original: 'Historienspeicher löschen'
+  - index: 1299
+    type: string
+    value: Pamiec historii zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 6
+      Original: 'Der Historienspeicher wurde gelöscht!'
+  - index: 1313
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 7
+      Original: 'FS drucken'
+  - index: 1317
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 7
+      Original: 'FS speichern'
+  - index: 1321
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 7
+      Original: 'IS drucken'
+  - index: 1325
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 7
+      Original: 'IS speichern'
+  - index: 1336
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 8
+      Original: 'FS drucken'
+  - index: 1340
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 8
+      Original: 'FS speichern'
+  - index: 1344
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 8
+      Original: 'HS drucken'
+  - index: 1348
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 8
+      Original: 'HS speichern'
+  - index: 1359
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 9
+      Original: 'IS drucken'
+  - index: 1363
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 9
+      Original: 'IS speichern'
+  - index: 1367
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 9
+      Original: 'HS drucken'
+  - index: 1371
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 9
+      Original: 'HS speichern'
+  - index: 1399
+    type: string
+    value: "Zapisz pamiec historii: "
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 17
+      Original: 'Historienspeicher speichern: '
+  - index: 1403
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 17
+      Original: 'FS drucken'
+  - index: 1407
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 17
+      Original: 'FS speichern'
+  - index: 1411
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 17
+      Original: 'IS drucken'
+  - index: 1415
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 17
+      Original: 'IS speichern'
+  - index: 1419
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 17
+      Original: 'HS drucken'
+  - index: 1447
+    type: string
+    value: "Zapisz pamiec info: "
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 18
+      Original: 'Infospeicher speichern: '
+  - index: 1451
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 18
+      Original: 'FS drucken'
+  - index: 1455
+    type: string
+    value: Zapisz PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 18
+      Original: 'FS speichern'
+  - index: 1459
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 18
+      Original: 'IS drucken'
+  - index: 1463
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 18
+      Original: 'HS drucken'
+  - index: 1467
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 18
+      Original: 'HS speichern'
+  - index: 1495
+    type: string
+    value: "Zapisz pamiec bledow: "
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 19
+      Original: 'Fehlerspeicher speichern: '
+  - index: 1499
+    type: string
+    value: Drukuj PB
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 19
+      Original: 'FS drucken'
+  - index: 1503
+    type: string
+    value: Drukuj PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 19
+      Original: 'IS drucken'
+  - index: 1507
+    type: string
+    value: Zapisz PI
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 19
+      Original: 'IS speichern'
+  - index: 1511
+    type: string
+    value: Drukuj PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 19
+      Original: 'HS drucken'
+  - index: 1515
+    type: string
+    value: Zapisz PH
+    notes: |-
+      usage: ui — setitem#1 — in menu m_fehler item 19
+      Original: 'HS speichern'
+  - index: 1525
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher
+      Original: 'Speicher lesen'
+  - index: 1576
+    type: string
+    value: Odczyt LAR
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 1
+      Original: 'LAR lesen'
+  - index: 1595
+    type: string
+    value: Odczyt FLASH
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 2
+      Original: 'FLASH lesen'
+  - index: 1614
+    type: string
+    value: Odczyt UIFM
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 3
+      Original: 'UIFM lesen'
+  - index: 1633
+    type: string
+    value: Odczyt ROMI
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 4
+      Original: 'ROMI lesen'
+  - index: 1652
+    type: string
+    value: Odczyt RAMIS
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 5
+      Original: 'RAMIS lesen'
+  - index: 1671
+    type: string
+    value: Odczyt RAMIL
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 6
+      Original: 'RAMIL lesen'
+  - index: 1690
+    type: string
+    value: Odczyt NVRAM
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 7
+      Original: 'NVRAM lesen'
+  - index: 1726
+    type: string
+    value: Odczyt ROMX
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 14
+      Original: 'ROMX lesen'
+  - index: 1745
+    type: string
+    value: Odczyt RAMXX
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_speicher item 15
+      Original: 'RAMXX lesen'
+  - index: 1765
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 1781
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 1798
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 1809
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 1840
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 1845
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1853
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1859
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1865
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 1871
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 1876
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1881
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1886
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 1891
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1896
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1901
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1906
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 1911
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 1925
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 1939
+    type: string
+    value: Pakiet
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Package'
+  - index: 1953
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 1967
+    type: string
+    value: Plik grupy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Gruppendatei'
+  - index: 1981
+    type: string
+    value: Nazwa
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Bezeichnung'
+  - index: 1995
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 2009
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 2023
+    type: string
+    value: Identyfikowalne SGBD
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: "Identifizierbare SGBD'en"
+  - index: 2065
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 2079
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 2093
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 2107
+    type: string
+    value: Pakiet
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Package'
+  - index: 2121
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 2135
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 2150
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 2164
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2
+      Original: 'Identifikation'
+  - index: 2180
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'BMW Teilenummer'
+  - index: 2197
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'Hardwarenummer'
+  - index: 2214
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'Softwarenummer'
+  - index: 2231
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'Lieferant'
+  - index: 2248
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'Codier-Index'
+  - index: 2265
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'Diagnose-Index'
+  - index: 2282
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'Bus-Index'
+  - index: 2299
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'Herstelldatum'
+  - index: 2309
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_ds2 line 0
+      Original: 'KW / Jahr'
+  - index: 2334
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 2350
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 2367
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 2384
+    type: string
+    value: Indeks wariantu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Varianten-Index'
+  - index: 2401
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 2418
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 2435
+    type: string
+    value: Numer oprogramowania   oprogramowanie funkcyjne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer   Funktionssoftware'
+  - index: 2452
+    type: string
+    value: Numer oprogramowania   system operacyjny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer   Betriebssystem'
+  - index: 2469
+    type: string
+    value: Numer oprogramowania   katalog komunikatow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer   Nachrichtenkatalog'
+  - index: 2486
+    type: string
+    value: Numer oprogramowania  (rezerwa) obecnie nieuzywany
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer  (Reserve) Zur Zeit nicht benutzt'
+  - index: 2503
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 2520
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 2553
+    type: string
+    value: Brak pola informacji uzytkownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Kein Anwenderinfofeld vorhanden'
+  - index: 2561
+    type: string
+    value: Nr nadwozia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Fahrgestell Nr.'
+  - index: 2578
+    type: string
+    value: Nr montazowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Zusammenbau Nr.'
+  - index: 2595
+    type: string
+    value: Data programowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Programmier-Datum'
+  - index: 2612
+    type: string
+    value: Nr zestawu danych
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Datensatz Nr.'
+  - index: 2629
+    type: string
+    value: Nr homologacji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Behörden Nr.'
+  - index: 2646
+    type: string
+    value: Nr dealera
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Händler Nr.'
+  - index: 2663
+    type: string
+    value: Nr testera
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Tester Nr.'
+  - index: 2680
+    type: string
+    value: Przebieg
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'km-Stand'
+  - index: 2697
+    type: string
+    value: Wersja programu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Programm-Stand'
+  - index: 2714
+    type: string
+    value: Adres AIF
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Adresse AIF'
+  - index: 2731
+    type: string
+    value: Liczba wolnych AIF
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Anzahl freie AIF'
+  - index: 2748
+    type: string
+    value: Liczba danych AIF
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Anzahl Daten AIF'
+  - index: 2765
+    type: string
+    value: Nr nadwozia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Fahrgestell Nr.'
+  - index: 2782
+    type: string
+    value: Nr montazowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Zusammenbau Nr.'
+  - index: 2799
+    type: string
+    value: Data programowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Programmier-Datum'
+  - index: 2816
+    type: string
+    value: Adres AIF
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Adresse AIF'
+  - index: 2833
+    type: string
+    value: Liczba wolnych AIF
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Anzahl freie AIF'
+  - index: 2850
+    type: string
+    value: Liczba danych AIF
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 1
+      Original: 'Anzahl Daten AIF'
+  - index: 2867
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 2880
+    type: string
+    value: < F1 >  Odczyt LAR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F1 >  LAR lesen'
+  - index: 2886
+    type: string
+    value: < F2 >  Odczyt FLASH
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F2 >  FLASH lesen'
+  - index: 2892
+    type: string
+    value: < F3 >  Odczyt UIFM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F3 >  UIFM lesen'
+  - index: 2898
+    type: string
+    value: < F4 >  Odczyt ROMI
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F4 >  ROMI lesen'
+  - index: 2904
+    type: string
+    value: < F5 >  Odczyt RAMIS
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F5 >  RAMIS lesen'
+  - index: 2910
+    type: string
+    value: < F6 >  Odczyt RAMIL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F6 >  RAMIL lesen'
+  - index: 2916
+    type: string
+    value: < F7 >  Odczyt NVRAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F7 >  NVRAM lesen'
+  - index: 2922
+    type: string
+    value: <Shift> + < F4 >  Odczyt ROMX
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '<Shift> + < F4 >  ROMX lesen'
+  - index: 2928
+    type: string
+    value: <Shift> + < F5 >  Odczyt RAMXX
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '<Shift> + < F5 >  RAMXX lesen'
+  - index: 2933
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2938
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F10>  Zurück'
+  - index: 2943
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2964
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgabe line 0
+      Original: 'Startadresse'
+  - index: 2978
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgabe line 0
+      Original: 'Anzahl'
+  - index: 2992
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ausgabe line 0
+      Original: 'Daten'
+  - index: 3011
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 3024
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 3029
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 3034
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 3040
+    type: string
+    value: <Shift> + < F9 >  Zapisz pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F9 >  Fehlerspeicher speichern'
+  - index: 3046
+    type: string
+    value: < F3 >  Odczyt pamieci info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Infospeicher lesen'
+  - index: 3051
+    type: string
+    value: < F4 >  Kasowanie pamieci info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F4 >  Infospeicher löschen'
+  - index: 3056
+    type: string
+    value: < F8 >  Drukuj pamiec info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F8 >  Infospeicher drucken'
+  - index: 3062
+    type: string
+    value: <Shift> + < F8 >  Zapisz pamiec info
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F8 >  Infospeicher speichern'
+  - index: 3068
+    type: string
+    value: < F5 >  Odczyt pamieci historii
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F5 >  Historienspeicher lesen'
+  - index: 3073
+    type: string
+    value: < F6 >  Kasowanie pamieci historii
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F6 >  Historienspeicher löschen'
+  - index: 3078
+    type: string
+    value: < F7 >  Drukuj pamiec historii
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F7 >  Historienspeicher drucken'
+  - index: 3084
+    type: string
+    value: <Shift> + < F7 >  Zapisz pamiec historii
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F7 >  Historienspeicher speichern'
+  - index: 3089
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 3094
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 3099
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 3134
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 3180
+    type: string
+    value: Przebieg referencyjny
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_referenz
+      Original: 'Referenzlauf'
+  - index: 3196
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_referenz item 4
+      Original: 'Fehlerspeicher lesen'
+  - index: 3199
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_referenz item 4
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 3212
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_referenz item 4
+      Original: 'Fehlerspeicher lesen'
+  - index: 3234
+    type: string
+    value: Ustaw tryby
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_modi
+      Original: 'Modi einstellen'
+  - index: 3278
+    type: string
+    value: Reset licznikow i czasow pracy
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_reset
+      Original: 'Zähler und Betriebszeiten rücksetzen'
+  - index: 3342
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 3354
+    type: string
+    value: < F1 >  Status sterownika ALC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  SG Status ALC'
+  - index: 3359
+    type: string
+    value: < F2 >  Sygnaly CAN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  CAN-Signale'
+  - index: 3364
+    type: string
+    value: < F3 >  Czas pracy ALC i SMC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Betriebszeit ALC und SMC'
+  - index: 3369
+    type: string
+    value: < F4 >  Pozycja SMC i LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Position SMC und LWR'
+  - index: 3374
+    type: string
+    value: < F5 >  Wartosci katow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Winkelwerte'
+  - index: 3379
+    type: string
+    value: < F6 >  Status SMC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F6 >  SMC Status'
+  - index: 3389
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 3394
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 3399
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Ende'
+  - index: 3404
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 3409
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 3414
+    type: string
+    value: Status sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status
+      Original: 'Status Steuergeraet'
+  - index: 3434
+    type: string
+    value: "Wl.     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'Ein     '
+  - index: 3435
+    type: string
+    value: "Wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'Aus '
+  - index: 3436
+    type: string
+    value: "Status linii budzenia:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Status Wakeleitung:'
+  - index: 3445
+    type: string
+    value: "Wl.     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'Ein     '
+  - index: 3446
+    type: string
+    value: "Wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'Aus '
+  - index: 3447
+    type: string
+    value: "Status swiatla stopu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Status Bremslicht:'
+  - index: 3456
+    type: string
+    value: "Wl.     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_sg_status line 0
+      Original: 'Ein     '
+  - index: 3457
+    type: string
+    value: "Wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_sg_status line 0
+      Original: 'Aus '
+  - index: 3458
+    type: string
+    value: "Status biegu wstecznego:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 0
+      Original: 'Status Rückwärtsgang:'
+  - index: 3465
+    type: string
+    value: "Wartosci napiec:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Anzeige Spannungswerte:'
+  - index: 3470
+    type: string
+    value: Napiecie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Spannung'
+  - index: 3475
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: '[Volt]'
+  - index: 3489
+    type: string
+    value: Czujnik obciazenia przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Beladungssensor vorn'
+  - index: 3494
+    type: string
+    value: Napiecie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Spannung'
+  - index: 3499
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: '[Volt]'
+  - index: 3513
+    type: string
+    value: Czujnik obciazenia tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Beladungssensor hinten'
+  - index: 3518
+    type: string
+    value: Napiecie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Spannung'
+  - index: 3523
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: '[Volt]'
+  - index: 3537
+    type: string
+    value: Zacisk 30A
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Klemme 30A'
+  - index: 3542
+    type: string
+    value: Napiecie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Spannung'
+  - index: 3547
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: '[Volt]'
+  - index: 3561
+    type: string
+    value: Wlacznik swiatel stopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 1
+      Original: 'Schalter Bremslicht'
+  - index: 3568
+    type: string
+    value: Napiecie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 2
+      Original: 'Spannung'
+  - index: 3573
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 2
+      Original: '[Volt]'
+  - index: 3587
+    type: string
+    value: Zasilanie SMC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_status line 2
+      Original: 'Spannungsversorgung SMC'
+  - index: 3595
+    type: string
+    value: Odczyt statusu sygnalow CAN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_can
+      Original: 'Status CAN Signale lesen'
+  - index: 3602
+    type: string
+    value: Wskazanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_can line 0
+      Original: 'Anzeige'
+  - index: 3983
+    type: string
+    value: Odczyt statusu pozycji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position
+      Original: 'Status Position lesen'
+  - index: 4002
+    type: string
+    value: "Wartosc = ° [kat] "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Wert = ° [Winkel] '
+  - index: 4017
+    type: string
+    value: Pozycja SMC lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Position SMC links'
+  - index: 4022
+    type: string
+    value: "Wartosc = ° [kat] "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Wert = ° [Winkel] '
+  - index: 4037
+    type: string
+    value: Pozycja SMC prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Position SMC rechts'
+  - index: 4042
+    type: string
+    value: "Wartosc = ° [kat] "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Wert = ° [Winkel] '
+  - index: 4057
+    type: string
+    value: Pozycja LWR lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Position LWR links'
+  - index: 4062
+    type: string
+    value: "Wartosc = ° [kat] "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Wert = ° [Winkel] '
+  - index: 4077
+    type: string
+    value: Pozycja LWR prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 0
+      Original: 'Position LWR rechts'
+  - index: 4084
+    type: string
+    value: Utracone kroki SMC lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste SMC links'
+  - index: 4089
+    type: string
+    value: Licznik czestosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Häufigkeitszähler'
+  - index: 4100
+    type: string
+    value: Utracone kroki w zakresie 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 1'
+  - index: 4116
+    type: string
+    value: Utracone kroki w zakresie 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 2'
+  - index: 4132
+    type: string
+    value: Utracone kroki w zakresie 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 3'
+  - index: 4148
+    type: string
+    value: Utracone kroki w zakresie 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 4'
+  - index: 4164
+    type: string
+    value: Utracone kroki w zakresie 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 5'
+  - index: 4180
+    type: string
+    value: Utracone kroki w zakresie 6
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 6'
+  - index: 4194
+    type: string
+    value: Utracone kroki SMC prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste SMC rechts'
+  - index: 4199
+    type: string
+    value: Licznik czestosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Häufigkeitszähler'
+  - index: 4206
+    type: string
+    value: Utracone kroki w zakresie 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 1'
+  - index: 4222
+    type: string
+    value: Utracone kroki w zakresie 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 2'
+  - index: 4238
+    type: string
+    value: Utracone kroki w zakresie 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 3'
+  - index: 4254
+    type: string
+    value: Utracone kroki w zakresie 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 4'
+  - index: 4270
+    type: string
+    value: Utracone kroki w zakresie 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 5'
+  - index: 4286
+    type: string
+    value: Utracone kroki w zakresie 6
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste in Bereich 6'
+  - index: 4300
+    type: string
+    value: Utracone kroki od zakresu 4 krytyczne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Schrittverluste ab Bereich 4 kritisch'
+  - index: 4305
+    type: string
+    value: Przed kontrola swobody ruchu skasuj liczniki czestosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_position line 1
+      Original: 'Vor Freigängigkeitskontrolle Häufigkeitszähler löschen'
+  - index: 4310
+    type: string
+    value: Status rozkladu wartosci katow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte
+      Original: 'Status Verteilung Winkelwerte'
+  - index: 4322
+    type: string
+    value: Osiagniete zakresy katow SMC lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Angefahrene Winkelbereiche SMC links'
+  - index: 4327
+    type: string
+    value: Lewy reflektor w lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Linker Scheinwerfer links'
+  - index: 4332
+    type: string
+    value: Licznik czestosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Häufigkeitszähler'
+  - index: 4343
+    type: string
+    value: Kat miedzy    0°  i   2°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    0° und   2°'
+  - index: 4353
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4364
+    type: string
+    value: Kat miedzy    2°  i   4°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    2° und   4°'
+  - index: 4374
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4385
+    type: string
+    value: Kat miedzy    4°  i   6°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    4° und   6°'
+  - index: 4395
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4406
+    type: string
+    value: Kat miedzy    6°  i   8°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    6° und   8°'
+  - index: 4416
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4427
+    type: string
+    value: Kat miedzy    8°  i  10°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    8° und  10°'
+  - index: 4437
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4448
+    type: string
+    value: Kat miedzy   10°  i  12°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   10° und  12°'
+  - index: 4458
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4469
+    type: string
+    value: Kat miedzy   12°  i  14°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   12° und  14°'
+  - index: 4479
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4490
+    type: string
+    value: Kat miedzy   14°  i  16°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   14° und  16°'
+  - index: 4500
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4509
+    type: string
+    value: Lewy reflektor w prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Linker Scheinwerfer rechts'
+  - index: 4516
+    type: string
+    value: Kat miedzy    0°  i  -2°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    0° und  -2°'
+  - index: 4526
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4537
+    type: string
+    value: Kat miedzy   -2°  i  -4°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -2° und  -4°'
+  - index: 4547
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4558
+    type: string
+    value: Kat miedzy   -4°  i  -6°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -4° und  -6°'
+  - index: 4568
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4579
+    type: string
+    value: Kat miedzy   -6°  i  -8°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -6° und  -8°'
+  - index: 4589
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4600
+    type: string
+    value: Kat miedzy   -8°  i -10°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -8° und -10°'
+  - index: 4610
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4621
+    type: string
+    value: Kat miedzy  -10°  i -12°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen  -10° und -12°'
+  - index: 4631
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4642
+    type: string
+    value: Kat miedzy  -12°  i -14°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen  -12° und -14°'
+  - index: 4652
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4661
+    type: string
+    value: Osiagniete zakresy katow SMC prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Angefahrene Winkelbereiche SMC rechts'
+  - index: 4666
+    type: string
+    value: Prawy reflektor w lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Rechter Scheinwerfer links'
+  - index: 4671
+    type: string
+    value: Licznik czestosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Häufigkeitszähler'
+  - index: 4678
+    type: string
+    value: Kat miedzy    0°  i  2°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    0° und  2°'
+  - index: 4688
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4699
+    type: string
+    value: Kat miedzy   2°  i  4°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   2° und  4°'
+  - index: 4709
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4720
+    type: string
+    value: Kat miedzy   4°  i  6°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   4° und  6°'
+  - index: 4730
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4741
+    type: string
+    value: Kat miedzy   6°  i  8°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   6° und  8°'
+  - index: 4751
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4762
+    type: string
+    value: Kat miedzy   8°  i 10°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   8° und 10°'
+  - index: 4772
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4783
+    type: string
+    value: Kat miedzy  10°  i 12°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen  10° und 12°'
+  - index: 4793
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4804
+    type: string
+    value: Kat miedzy  12°  i 14°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen  12° und 14°'
+  - index: 4814
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4825
+    type: string
+    value: Kat miedzy  14°  i 16°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen  14° und 16°'
+  - index: 4835
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4844
+    type: string
+    value: Prawy reflektor w prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Rechter Scheinwerfer rechts'
+  - index: 4851
+    type: string
+    value: Kat miedzy    0°  i  -2°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen    0° und  -2°'
+  - index: 4861
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4872
+    type: string
+    value: Kat miedzy   -2°  i  -4°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -2° und  -4°'
+  - index: 4882
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4893
+    type: string
+    value: Kat miedzy   -4°  i  -6°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -4° und  -6°'
+  - index: 4903
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4914
+    type: string
+    value: Kat miedzy   -6°  i  -8°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -6° und  -8°'
+  - index: 4924
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4935
+    type: string
+    value: Kat miedzy   -8°  i -10°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen   -8° und -10°'
+  - index: 4945
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4956
+    type: string
+    value: Kat miedzy  -10°  i -12°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen  -10° und -12°'
+  - index: 4966
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4977
+    type: string
+    value: Kat miedzy  -12°  i -14°
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'Winkel zwischen  -12° und -14°'
+  - index: 4987
+    type: string
+    value: osiagniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 0
+      Original: 'angefahren'
+  - index: 4998
+    type: string
+    value: Wylaczenie termiczne SMC lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: 'Temperaturabschaltung SMC links'
+  - index: 5003
+    type: string
+    value: Licznik czestosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: 'Häufigkeitszähler'
+  - index: 5014
+    type: string
+    value: 10% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '10% wurden nicht mehr angefahren'
+  - index: 5030
+    type: string
+    value: 20% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '20% wurden nicht mehr angefahren'
+  - index: 5046
+    type: string
+    value: 30% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '30% wurden nicht mehr angefahren'
+  - index: 5062
+    type: string
+    value: 40% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '40% wurden nicht mehr angefahren'
+  - index: 5078
+    type: string
+    value: 50% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '50% wurden nicht mehr angefahren'
+  - index: 5094
+    type: string
+    value: 60% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '60% wurden nicht mehr angefahren'
+  - index: 5110
+    type: string
+    value: 70% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '70% wurden nicht mehr angefahren'
+  - index: 5126
+    type: string
+    value: 80% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '80% wurden nicht mehr angefahren'
+  - index: 5142
+    type: string
+    value: 90% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '90% wurden nicht mehr angefahren'
+  - index: 5158
+    type: string
+    value: 100% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '100% wurden nicht mehr angefahren'
+  - index: 5172
+    type: string
+    value: Wylaczenie termiczne SMC prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: 'Temperaturabschaltung SMC rechts'
+  - index: 5177
+    type: string
+    value: Licznik czestosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: 'Häufigkeitszähler'
+  - index: 5188
+    type: string
+    value: 10% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '10% wurden nicht mehr angefahren'
+  - index: 5204
+    type: string
+    value: 20% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '20% wurden nicht mehr angefahren'
+  - index: 5220
+    type: string
+    value: 30% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '30% wurden nicht mehr angefahren'
+  - index: 5236
+    type: string
+    value: 40% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '40% wurden nicht mehr angefahren'
+  - index: 5252
+    type: string
+    value: 50% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '50% wurden nicht mehr angefahren'
+  - index: 5268
+    type: string
+    value: 60% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '60% wurden nicht mehr angefahren'
+  - index: 5284
+    type: string
+    value: 70% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '70% wurden nicht mehr angefahren'
+  - index: 5300
+    type: string
+    value: 80% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '80% wurden nicht mehr angefahren'
+  - index: 5316
+    type: string
+    value: 90% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '90% wurden nicht mehr angefahren'
+  - index: 5332
+    type: string
+    value: 100% nie bylo juz osiagane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_winkelwerte line 1
+      Original: '100% wurden nicht mehr angefahren'
+  - index: 5351
+    type: string
+    value: Status sterownika silnika krokowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc
+      Original: 'Status Schritt-Motor-Controller'
+  - index: 5363
+    type: string
+    value: Wejscia sprzetowe SMC lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardware Eingänge SMC links'
+  - index: 5378
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Batteriespannung'
+  - index: 5394
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Batteriespannung'
+  - index: 5410
+    type: string
+    value: Napiecie kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Codierspannung'
+  - index: 5426
+    type: string
+    value: Napiecie czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorspannung'
+  - index: 5442
+    type: string
+    value: Napiecie czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorspannung'
+  - index: 5458
+    type: string
+    value: Wejscie kodowania sprzetowego 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardwarecodierungseingang 1'
+  - index: 5474
+    type: string
+    value: Wejscie kodowania sprzetowego 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardwarecodierungseingang 2'
+  - index: 5490
+    type: string
+    value: Wejscie kodowania sprzetowego 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardwarecodierungseingang 3'
+  - index: 5506
+    type: string
+    value: Stan pull-up czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Zustand von Sensor-Pullup'
+  - index: 5522
+    type: string
+    value: Napiecie czujnika wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorspannung Ein'
+  - index: 5538
+    type: string
+    value: Wartosc kontrolna czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensor-Kontrollwert'
+  - index: 5554
+    type: string
+    value: Wartosc czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorwert'
+  - index: 5569
+    type: string
+    value: Wejscia sprzetowe SMC prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardware Eingänge SMC rechts'
+  - index: 5580
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Batteriespannung'
+  - index: 5596
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Batteriespannung'
+  - index: 5612
+    type: string
+    value: Napiecie kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Codierspannung'
+  - index: 5628
+    type: string
+    value: Napiecie czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorspannung'
+  - index: 5644
+    type: string
+    value: Napiecie czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorspannung'
+  - index: 5660
+    type: string
+    value: Wejscie kodowania sprzetowego 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardwarecodierungseingang 1'
+  - index: 5676
+    type: string
+    value: Wejscie kodowania sprzetowego 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardwarecodierungseingang 2'
+  - index: 5692
+    type: string
+    value: Wejscie kodowania sprzetowego 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Hardwarecodierungseingang 3'
+  - index: 5708
+    type: string
+    value: Stan pull-up czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Zustand von Sensor-Pullup'
+  - index: 5724
+    type: string
+    value: Napiecie czujnika wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorspannung Ein'
+  - index: 5740
+    type: string
+    value: Wartosc kontrolna czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensor-Kontrollwert'
+  - index: 5756
+    type: string
+    value: Wartosc czujnika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_smc line 0
+      Original: 'Sensorwert'
+  - index: 5769
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info
+      Original: 'Status lesen'
+  - index: 5781
+    type: string
+    value: Wartosci stempla kontrolnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 0
+      Original: 'Prüfstempelwerte'
+  - index: 5792
+    type: string
+    value: "Bajt 1 :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 0
+      Original: 'Byte 1 :'
+  - index: 5803
+    type: string
+    value: "Bajt 2 :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 0
+      Original: 'Byte 2 :'
+  - index: 5814
+    type: string
+    value: "Bajt 3 :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 0
+      Original: 'Byte 3 :'
+  - index: 5835
+    type: string
+    value: Numer nadwozia ALC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 1
+      Original: 'Fahrgestellnummer ALC'
+  - index: 5852
+    type: string
+    value: Sterownik silnika krokowego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Schritt-Motor-Controller'
+  - index: 5869
+    type: string
+    value: "Numer nadwozia SMC lewy "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Fahrgestellnummer SMC links '
+  - index: 5886
+    type: string
+    value: "Numer nadwozia SMC prawy "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Fahrgestellnummer SMC rechts '
+  - index: 5903
+    type: string
+    value: Nr nadwozia SMC lewy config
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Fahrgestell Nr. SMC links config'
+  - index: 5920
+    type: string
+    value: Nr nadwozia SMC prawy config
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Fahrgestell Nr. SMC rechts config'
+  - index: 5941
+    type: string
+    value: "Czas pracy ALC "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Betriebszeit ALC '
+  - index: 5963
+    type: string
+    value: "Czas pracy skretu "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Betriebszeit schwenken '
+  - index: 5985
+    type: string
+    value: "Czas pracy SMC pod pradem "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sg_info line 2
+      Original: 'Betriebszeit SMC bestromt '
+  - index: 6004
+    type: string
+    value: Sterowanie SMC, tryb sterownika, reset licznikow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Steuern SMC, SG Modus, Zähler rücksetzen'
+  - index: 6014
+    type: string
+    value: < F1 >  Przebieg referencyjny SMC i LWR lewy i prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F1 >  SMC und LWR links und rechts Referenzlauf'
+  - index: 6019
+    type: string
+    value: < F2 >  SMC lewy i prawy reczne zadanie kata
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F2 >  SMC links und rechts manuelle Winkelvorgabe'
+  - index: 6024
+    type: string
+    value: < F3 >  SMC lewy i prawy kontrola swobody ruchu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F3 >  SMC links und rechts Freigängigkeitskontrolle'
+  - index: 6034
+    type: string
+    value: < F5 >  Ustaw tryb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F5 >  Modus einstellen'
+  - index: 6039
+    type: string
+    value: < F6 >  Reset licznikow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F6 >  Zähler rücksetzen'
+  - index: 6049
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F8 >  Auswahl'
+  - index: 6054
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 6059
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 6064
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F10>  Exit'
+  - index: 6070
+    type: string
+    value: Przebieg referencyjny SMC i LWR
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'SMC und LWR Referenzlauf'
+  - index: 6075
+    type: string
+    value: Sterowanie SMC lewy reflektor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Steuern SMC linker Scheinwerfer'
+  - index: 6096
+    type: string
+    value: nie OK
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_referenz_smc_lwr
+      Original: 'nicht OKAY'
+  - index: 6097
+    type: string
+    value: OK
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_referenz_smc_lwr
+      Original: 'OKAY'
+  - index: 6098
+    type: string
+    value: Status zadania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Jobstatus'
+  - index: 6104
+    type: string
+    value: Sterowanie LWR lewy reflektor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Steuern LWR linker Scheinwerfer'
+  - index: 6125
+    type: string
+    value: nie OK
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_referenz_smc_lwr
+      Original: 'nicht OKAY'
+  - index: 6126
+    type: string
+    value: OK
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_referenz_smc_lwr
+      Original: 'Okay'
+  - index: 6127
+    type: string
+    value: Status zadania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Jobstatus'
+  - index: 6133
+    type: string
+    value: Sterowanie SMC prawy reflektor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Steuern SMC rechter Scheinwerfer'
+  - index: 6154
+    type: string
+    value: nie OK
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_referenz_smc_lwr
+      Original: 'nicht OKAY'
+  - index: 6155
+    type: string
+    value: OK
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_referenz_smc_lwr
+      Original: 'Okay'
+  - index: 6156
+    type: string
+    value: Status zadania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Jobstatus'
+  - index: 6162
+    type: string
+    value: Sterowanie LWR prawy reflektor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Steuern LWR rechter Scheinwerfer'
+  - index: 6184
+    type: string
+    value: nie OK
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_referenz_smc_lwr
+      Original: 'nicht OKAY'
+  - index: 6185
+    type: string
+    value: OK
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_referenz_smc_lwr
+      Original: 'Okay'
+  - index: 6186
+    type: string
+    value: Status zadania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_referenz_smc_lwr
+      Original: 'Jobstatus'
+  - index: 6192
+    type: string
+    value: Reczne zadanie kata SMC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_manuell
+      Original: 'Manuelle Winkelvorgabe SMC'
+  - index: 6219
+    type: string
+    value: SMC- kontrola swobody ruchu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'SMC- Freigängigkeitskontrolle'
+  - index: 6224
+    type: string
+    value: "Status zadania:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Jobstatus:'
+  - index: 6229
+    type: string
+    value: "Sterowanie SMC lewy reflektor w lewo:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Steuern SMC linker Scheinwerfer links:'
+  - index: 6255
+    type: string
+    value: "Sterowanie SMC prawy reflektor w lewo:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Steuern SMC rechter Scheinwerfer links:'
+  - index: 6282
+    type: string
+    value: "Sterowanie SMC lewy reflektor w prawo:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Steuern SMC linker Scheinwerfer rechts:'
+  - index: 6308
+    type: string
+    value: "Sterowanie SMC prawy reflektor w prawo:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Steuern SMC rechter Scheinwerfer rechts:'
+  - index: 6335
+    type: string
+    value: "Sterowanie SMC lewy reflektor srodek:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Steuern SMC linker Scheinwerfer Mitte:'
+  - index: 6361
+    type: string
+    value: "Sterowanie SMC prawy reflektor srodek:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Steuern SMC rechter Scheinwerfer Mitte:'
+  - index: 6387
+    type: string
+    value: Wartosci katow przedstawiaja normalny kat skretu reflektorow!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Die Winkelwerte stellen den normalen Schwenkwinkel der Scheinwerfer dar!'
+  - index: 6392
+    type: string
+    value: Sprawdz droge przesuwu przez Odczyt statusu < F4 > Pozycja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_freigang
+      Original: 'Überprüfung des Verfahrweges mit Status lesen < F4 > Position'
+  - index: 6397
+    type: string
+    value: Sterowanie trybami
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: 'Modi Ansteuern'
+  - index: 6407
+    type: string
+    value: < F1 >  Tryb produkcyjny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: '< F1 >  Produktionsmode'
+  - index: 6412
+    type: string
+    value: < F2 >  Tryb transportowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: '< F2 >  Transportmode'
+  - index: 6417
+    type: string
+    value: < F3 >  Tryb warsztatowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: '< F3 >  Werkstattmode'
+  - index: 6422
+    type: string
+    value: < F4 >  Wszystkie tryby wyl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: '< F4 >  Alle Modi aus'
+  - index: 6447
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 6452
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: '< F10>  Zurück'
+  - index: 6472
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi
+      Original: '<Shift> + < F10>  Exit'
+  - index: 6484
+    type: string
+    value: Tryb oszczedzania energii
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi line 0
+      Original: 'Energiesparmode'
+  - index: 6489
+    type: string
+    value: Ustawiony tryb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_modi line 0
+      Original: 'Eingestellter Modus'
+  - index: 6511
+    type: string
+    value: Reset licznikow czestosci i czasow pracy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: 'Häufigkeitszähler und Betriebszeiten rücksetzen'
+  - index: 6521
+    type: string
+    value: < F1 >  Kasuj czas pracy ALC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '< F1 >  Betriebszeit ALC löschen'
+  - index: 6526
+    type: string
+    value: < F2 >  Kasuj czas pracy SMC lewy i prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '< F2 >  Betriebszeit SMC links und rechts löschen'
+  - index: 6531
+    type: string
+    value: < F3 >  Kasuj licznik sterowania katem
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '< F3 >  Zähler Winkelansteuerung löschen'
+  - index: 6536
+    type: string
+    value: < F4 >  Kasuj licznik rozkladu temperatury
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '< F4 >  Zähler Temperaturverteilung löschen'
+  - index: 6541
+    type: string
+    value: < F5 >  Kasuj licznik utraconych krokow SMC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '< F5 >  Zähler Schrittverluste SMC löschen'
+  - index: 6561
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 6566
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '< F10>  Zurück'
+  - index: 6571
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_reset
+      Original: '<Shift> + < F10>  Exit'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_ident
+    slot: 0
+    value: Identyfikacja
+    notes: "Original: 'Identifikation'"
+  - kind: line
+    parent: s_ident
+    slot: 1
+    value: Informacje uzytkownika
+    notes: "Original: 'Anwender-Information'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Stat.ster.
+    notes: "Original: 'SG Status'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Praca
+    notes: "Original: 'Betrieb'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Pozycja
+    notes: "Original: 'Position'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Kat
+    notes: "Original: 'Winkel'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: SMC reczny
+    notes: "Original: 'SMC manuell'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: SMC swob.
+    notes: "Original: 'SMC Freigang'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: Tryb
+    notes: "Original: 'Modus'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: Licznik
+    notes: "Original: 'Zähler'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 14
+    value: SMC kat
+    notes: "Original: 'SMC Winkel'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_referenz
+    slot: 1
+    value: Stat.ster.
+    notes: "Original: 'SG Status'"
+  - kind: menu_item
+    parent: m_referenz
+    slot: 4
+    value: Odczyt PB
+    notes: "Original: 'FS lesen'"
+  - kind: menu_item
+    parent: m_referenz
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_referenz
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_referenz
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_referenz
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_referenz
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_modi
+    slot: 1
+    value: Produkcja
+    notes: "Original: 'Produktion'"
+  - kind: menu_item
+    parent: m_modi
+    slot: 3
+    value: Warsztat
+    notes: "Original: 'Werkstatt'"
+  - kind: menu_item
+    parent: m_modi
+    slot: 4
+    value: Wszyst.wyl
+    notes: "Original: 'Alle Aus'"
+  - kind: menu_item
+    parent: m_modi
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_modi
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_modi
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_reset
+    slot: 3
+    value: Kat
+    notes: "Original: 'Winkel'"
+  - kind: menu_item
+    parent: m_reset
+    slot: 4
+    value: Temperatura
+    notes: "Original: 'Temperatur'"
+  - kind: menu_item
+    parent: m_reset
+    slot: 5
+    value: Straty krok.
+    notes: "Original: 'Schrittverluste'"
+  - kind: menu_item
+    parent: m_reset
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_reset
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_reset
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"

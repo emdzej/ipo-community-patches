@@ -1,0 +1,633 @@
+inpax_patch_version: 1
+original:
+  name: VIDEOMOD.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 2da6f9534190a99f1ba4e6d7e1a4c530d22ec45a09f40726a068d01294b9de9c
+target_encoding: cp1252
+description: |-
+  English translation of VIDEOMOD.IPO, the INPA script for the E46 video module: menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:39.597Z
+patches:
+  - index: 17
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 41
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_main item 5
+      Original: 'Status lesen'
+  - index: 44
+    type: string
+    value: ATTENTION!!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_main item 5
+      Original: 'ACHTUNG!!'
+  - index: 50
+    type: string
+    value: A current status is only output after a self-test!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_main item 5
+      Original: 'Ein aktueller Status wird nur nach einem Selbsttest ausgegeben!'
+  - index: 108
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 150
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 170
+    type: string
+    value: Sleep mode
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 2
+      Original: 'Sleep Mode'
+  - index: 173
+    type: string
+    value: Sleep mode has been activated!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 2
+      Original: 'Sleep Mode wurde aktiviert!'
+  - index: 188
+    type: string
+    value: Switch on transport mode
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 3
+      Original: 'Transportmodus einschalten'
+  - index: 191
+    type: string
+    value: Switching on transport mode ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 3
+      Original: 'Der Transportmodus wird eingeschaltet! ... bitte warten'
+  - index: 208
+    type: string
+    value: Switch off transport mode
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 4
+      Original: 'Transportmodus ausschalten'
+  - index: 211
+    type: string
+    value: Switching off transport mode ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 4
+      Original: 'Der Transportmodus wird ausgeschaltet! ... bitte warten'
+  - index: 240
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 256
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 273
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 283
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 312
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 317
+    type: string
+    value: < F3 >  Read coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung lesen'
+  - index: 322
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 327
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 332
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 337
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 342
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 347
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 352
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 357
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 372
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 400
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 414
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 428
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 456
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 470
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 485
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 499
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 515
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 532
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 549
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 566
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 583
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 600
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 617
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 634
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 644
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 668
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 685
+    type: string
+    value: Info box fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in screen s_fehler line 0
+      Original: 'Info Box Fehlerspeicher'
+  - index: 688
+    type: string
+    value: Video module II no longer has a fault memory.
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_fehler line 0
+      Original: 'Das Videomodul II hat keinen Fehlerspeicher mehr.'
+  - index: 694
+    type: string
+    value: Please run the self-test with read status.
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_fehler line 0
+      Original: 'Bitte Selbsttest mit Status lesen durchführen.'
+  - index: 700
+    type: string
+    value: "Run time :"
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_fehler line 0
+      Original: 'Laufzeit :'
+  - index: 706
+    type: string
+    value: approx. 30 sec
+    notes: |-
+      usage: ui — userboxftextout#1 — in screen s_fehler line 0
+      Original: 'ca. 30 sec'
+  - index: 711
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 722
+    type: string
+    value: Status display
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Statusanzeige'
+  - index: 738
+    type: string
+    value: Video module status display
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Statusanzeige Videomodul'
+  - index: 743
+    type: string
+    value: Status RGB output red
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Status RGB Ausgang Rot'
+  - index: 760
+    type: string
+    value: Status RGB output green
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Status RGB Ausgang Grün'
+  - index: 777
+    type: string
+    value: Status RGB output blue
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Status RGB Ausgang Blau'
+  - index: 794
+    type: string
+    value: Status remote supply voltage
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Status Fernspeisespannung'
+  - index: 811
+    type: string
+    value: Status external synchronisation
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Status externe Synchronisation'
+  - index: 830
+    type: string
+    value: Video module status display
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Statusanzeige Videomodul'
+  - index: 835
+    type: string
+    value: Status rear audio
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Status Ton Fond'
+  - index: 852
+    type: string
+    value: Status output to radio
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Status Ausgang zum Radio'
+  - index: 869
+    type: string
+    value: Status input from nav computer
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Status Eingang vom Nav-Rechner'
+  - index: 886
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 898
+    type: string
+    value: < F1 >  Self-test with read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Selbsttest mit Status lesen'
+  - index: 903
+    type: string
+    value: < F2 >  Sleep mode
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Sleep Mode'
+  - index: 908
+    type: string
+    value: < F3 >  Transport mode ON
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Transportmode EIN'
+  - index: 913
+    type: string
+    value: < F4 >  Transport mode OFF
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Transportmode AUS'
+  - index: 918
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 923
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 935
+    type: string
+    value: Read coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung lesen'
+  - index: 945
+    type: string
+    value: "Coding index:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierindex:'
+  - index: 961
+    type: string
+    value: Coding not possible!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Keine Codierung möglich!'
+  - index: 967
+    type: string
+    value: "Country variant code value:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Ländervariante Codewert:'
+  - index: 979
+    type: string
+    value: "Country variant text:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Ländervariante Text:'
+  - index: 1000
+    type: string
+    value: Self-test and read status
+    notes: |-
+      usage: ui — userboxopen#5 — in statemachine WARTEZEIT
+      Original: 'Selbsttest und Status lesen'
+  - index: 1003
+    type: string
+    value: Self-test running....
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine WARTEZEIT
+      Original: 'Selbsttest läuft....'
+  - index: 1009
+    type: string
+    value: Determining test statuses.
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine WARTEZEIT
+      Original: 'Teststati werden ermittelt.'
+  - index: 1015
+    type: string
+    value: "Run time :"
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine WARTEZEIT
+      Original: 'Laufzeit :'
+  - index: 1040
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1042
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1045
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1046
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1047
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1048
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1050
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1073
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1074
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1075
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1076
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1077
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1078
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ohne
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Trp.mode ON
+    notes: "Original: 'Trp.-Mode EIN'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Trp.mode OFF
+    notes: "Original: 'Trp-Mode AUS'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: Status display at sg_status_lesen
+    notes: "Original: 'Statusanzeige bei sg_status_lesen'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Status display at sg_status_lesen
+    notes: "Original: 'Statusanzeige bei sg_status_lesen'"

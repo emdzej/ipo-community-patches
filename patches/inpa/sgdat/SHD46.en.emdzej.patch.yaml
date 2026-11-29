@@ -1,0 +1,963 @@
+inpax_patch_version: 1
+original:
+  name: SHD46.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 08baa7bec7fcee1784c85c4246dc28f66018160423d68b68a132254c8b7b19b6
+target_encoding: cp1252
+description: |-
+  English translation of SHD46.IPO, the INPA script for the E46 sunroof module (SHD): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:26.693Z
+patches:
+  - index: 161
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 235
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 244
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 247
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 260
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 273
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 276
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 307
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 310
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 323
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 335
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 349
+    type: string
+    value: Activate digital
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_steuern_digital
+      Original: 'Steuern digital'
+  - index: 358
+    type: string
+    value: ACTIVATED DIGITAL VALUE
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_steuern_digital state 0
+      Original: 'ANGESTEUERTER DIGITALWERT'
+  - index: 360
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_steuern_digital state 1
+      Original: 'Steuern'
+  - index: 363
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 379
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 396
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 406
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 435
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 440
+    type: string
+    value: < F3 >  Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 445
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 450
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 455
+    type: string
+    value: < F6 >  Activate
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 460
+    type: string
+    value: < F7 >  Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 465
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 470
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 475
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 480
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 485
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 500
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 528
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 542
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 556
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 584
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 598
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 613
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 627
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 643
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 660
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 677
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 694
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 711
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 728
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 745
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 762
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 772
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 796
+    type: string
+    value: Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung'
+  - index: 814
+    type: string
+    value: Data record (hex)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Datensatz (hex)'
+  - index: 830
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 842
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 847
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 852
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 857
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 867
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 883
+    type: string
+    value: Sunroof
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Schiebehebedach'
+  - index: 888
+    type: string
+    value: Switch
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Schalter'
+  - index: 893
+    type: string
+    value: Jog mode
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Tipp-Betrieb'
+  - index: 898
+    type: string
+    value: Relay
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Relais'
+  - index: 903
+    type: string
+    value: Open
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Öffnen'
+  - index: 908
+    type: string
+    value: Close
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Schließen'
+  - index: 913
+    type: string
+    value: Tilt
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Heben'
+  - index: 922
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 923
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 928
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 929
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 934
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 935
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 940
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 941
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 946
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 947
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 952
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 953
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 958
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 959
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 964
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 965
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 968
+    type: string
+    value: "Comfort function :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Komfort-Funktion :'
+  - index: 975
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 976
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 979
+    type: string
+    value: "Anti-trap enabled :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Einklemmschutz enablen :'
+  - index: 986
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 987
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 990
+    type: string
+    value: "SHD normalised :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'SHD normiert :'
+  - index: 997
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 998
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 1008
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 1009
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 1012
+    type: string
+    value: "in safety zone :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'im Sicherheitsbereich :'
+  - index: 1019
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 1020
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 1023
+    type: string
+    value: "Reversing from closing direction :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Reversieren aus Richtung Schließen :'
+  - index: 1030
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'JA     '
+  - index: 1031
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'NEIN  '
+  - index: 1040
+    type: string
+    value: Sunroof position
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Position Schiebehebedach'
+  - index: 1045
+    type: string
+    value: "[motor revolutions]"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: '[Motor-Umdrehungen]'
+  - index: 1065
+    type: string
+    value: "Incremental encoder master :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Inkrementgeber Master :'
+  - index: 1072
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 2
+      Original: 'JA     '
+  - index: 1073
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 2
+      Original: 'NEIN  '
+  - index: 1076
+    type: string
+    value: "Incremental encoder slave :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Inkrementgeber Slave :'
+  - index: 1083
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 2
+      Original: 'JA     '
+  - index: 1084
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 2
+      Original: 'NEIN  '
+  - index: 1087
+    type: string
+    value: "Electronic thermal protection :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Elektronischer Thermoschutz :'
+  - index: 1094
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 2
+      Original: 'JA     '
+  - index: 1095
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 2
+      Original: 'NEIN  '
+  - index: 1098
+    type: string
+    value: "Undervoltage detection :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Unterspannungserkennung :'
+  - index: 1105
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 2
+      Original: 'JA     '
+  - index: 1106
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 2
+      Original: 'NEIN  '
+  - index: 1109
+    type: string
+    value: "Overvoltage detection :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Überspannungserkennung :'
+  - index: 1116
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 2
+      Original: 'JA     '
+  - index: 1117
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 2
+      Original: 'NEIN  '
+  - index: 1118
+    type: string
+    value: "Activate sunroof:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Steuern Schiebehebedach:'
+  - index: 1128
+    type: string
+    value: < F1 >  Selection
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F1 >  Auswahl'
+  - index: 1133
+    type: string
+    value: < F4 >  without acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F4 >  ohne Quittierung'
+  - index: 1138
+    type: string
+    value: < F5 >  with acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F5 >  mit Quittierung'
+  - index: 1144
+    type: string
+    value: "Status : without acknowledgement     "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : ohne Quittierung     '
+  - index: 1149
+    type: string
+    value: "Status : with acknowledgement      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : mit Quittierung      '
+  - index: 1154
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 1180
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 1197
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Startadresse'
+  - index: 1211
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Anzahl'
+  - index: 1225
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Daten'
+  - index: 1254
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1256
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1259
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1260
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1261
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1262
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1264
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1292
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1293
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1294
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1295
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1296
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1297
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Activate
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: w/o Quit
+    notes: "Original: 'ohne Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: with Quit
+    notes: "Original: 'mit Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: Digital signals sunroof
+    notes: "Original: 'Digitalsignale Schiebehebedach'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Analog signals sunroof
+    notes: "Original: 'Analogsignale Schiebehebedach'"
+  - kind: line
+    parent: s_status
+    slot: 2
+    value: Digital signals sunroof
+    notes: "Original: 'Digitalsignale Schiebehebedach'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 0
+    value: Sunroof switch open
+    notes: "Original: 'Schalter Schiebehebedach Öffnen'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 1
+    value: Sunroof switch close
+    notes: "Original: 'Schalter Schiebehebedach Schließen'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 2
+    value: Sunroof switch tilt
+    notes: "Original: 'Schalter Schiebehebedach Heben'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 3
+    value: Sunroof jog mode open
+    notes: "Original: 'Tipp-Betrieb Schiebehebedach Öffnen'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 4
+    value: Sunroof jog mode close
+    notes: "Original: 'Tipp-Betrieb Schiebehebedach Schließen'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 5
+    value: Sunroof jog mode tilt
+    notes: "Original: 'Tipp-Betrieb Schiebehebedach Heben'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 6
+    value: Sunroof relay close
+    notes: "Original: 'Relais Schiebehebedach Schließen'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 7
+    value: Sunroof not initialised
+    notes: "Original: 'Schiebehebedach entnormiert'"

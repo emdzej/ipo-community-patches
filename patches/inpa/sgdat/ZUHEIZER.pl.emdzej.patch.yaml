@@ -1,0 +1,956 @@
+inpax_patch_version: 1
+original:
+  name: ZUHEIZER.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: d66d75a2b61c3ccf32ec473564210e8832b8344f00dfb16217ce544896e9e2b4
+target_encoding: cp1252
+description: |-
+  Polish translation of ZUHEIZER.IPO, the INPA script for the E46 diesel auxiliary heater: menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:32.909Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 151
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 158
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Code'
+  - index: 230
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 239
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 242
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 255
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 268
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 271
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 302
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 305
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 318
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 330
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 339
+    type: string
+    value: Pompa dozujaca
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 1
+      Original: 'Dosierpumpe'
+  - index: 342
+    type: string
+    value: Sterowanie trwa... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 1
+      Original: 'Ansteuerung läuft... bitte warten'
+  - index: 348
+    type: string
+    value: "Czas: ok. 45 s"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 1
+      Original: 'Dauer: ca 45 s'
+  - index: 391
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 443
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 460
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 470
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 494
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 499
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 505
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 510
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 515
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 520
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 525
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 530
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 535
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 540
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 545
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 550
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 555
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 560
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 574
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 588
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 602
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 616
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 630
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 644
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 658
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 673
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 687
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_backup
+      Original: 'Identifikation'
+  - index: 770
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 786
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 803
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 820
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 837
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 854
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 871
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 888
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 905
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 915
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 939
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung'
+  - index: 955
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Code'
+  - index: 974
+    type: string
+    value: Test przerwy pompy wody
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Unterbrechungstest der Wasserpumpe'
+  - index: 979
+    type: string
+    value: tylko przy starcie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'nur bei Start'
+  - index: 998
+    type: string
+    value: Paliwo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Brennstoff'
+  - index: 1017
+    type: string
+    value: Wlaczanie przez K-Bus
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Einschalten mit K-Bus'
+  - index: 1034
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1046
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1051
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1056
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1061
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1066
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1071
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 1083
+    type: string
+    value: < F1 >  Pompa dozujaca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Dosierpumpe'
+  - index: 1088
+    type: string
+    value: < F2 >  Dogrzewacz WL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Zuheizer EIN'
+  - index: 1093
+    type: string
+    value: < F3 >  Dogrzewacz WYL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Zuheizer AUS'
+  - index: 1098
+    type: string
+    value: < F4 >  Zapisz licznik uruchomien
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Startzähler speichern'
+  - index: 1103
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1108
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 1113
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1118
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1131
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: 'Klemme 30'
+  - index: 1134
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: '[Volt]'
+  - index: 1146
+    type: string
+    value: Temperatura cieczy chlodzacej
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: 'Kühlwassertemperatur'
+  - index: 1149
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 0
+      Original: '[Grad C]'
+  - index: 1163
+    type: string
+    value: Temperatura swiecy zarowej
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 1
+      Original: 'Temperatur Glühstift'
+  - index: 1166
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 1
+      Original: '[Grad C]'
+  - index: 1178
+    type: string
+    value: Moc swiecy zarowej
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 1
+      Original: 'Leistung Glühstift'
+  - index: 1195
+    type: string
+    value: Moc pompy dozujacej
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 2
+      Original: 'Leistung Dosierpumpe'
+  - index: 1210
+    type: string
+    value: Moc dmuchawy powietrza spalania
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 2
+      Original: 'Leistung Brennluftgebläse'
+  - index: 1227
+    type: string
+    value: Sygnal wlaczenia
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Einschaltsignal'
+  - index: 1236
+    type: string
+    value: Dogrzewacz
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Zuheizer'
+  - index: 1245
+    type: string
+    value: Linia zwrotna
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Rueckmeldeleitung'
+  - index: 1254
+    type: string
+    value: Plomien wykryty
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Flamme ist erkannt'
+  - index: 1257
+    type: string
+    value: wazne od trybu spalania
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'gültig ab Brennbetrieb'
+  - index: 1266
+    type: string
+    value: Przegrzanie
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Überhitzung'
+  - index: 1275
+    type: string
+    value: Pompa wody
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Wasserpumpe'
+  - index: 1284
+    type: string
+    value: Dmuchawa powietrza spalania
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Brennluftgebläse'
+  - index: 1293
+    type: string
+    value: Swieca zarowa
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Glühstift'
+  - index: 1302
+    type: string
+    value: Pompa dozujaca
+    notes: |-
+      usage: ui — text#2 — in screen s_status line 3
+      Original: 'Dosierpumpe'
+  - index: 1311
+    type: string
+    value: Stan pracy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Betriebszustand'
+  - index: 1335
+    type: string
+    value: Czas spalania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Brenndauer'
+  - index: 1363
+    type: string
+    value: Licznik uruchomien lacznie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 6
+      Original: 'Startzähler gesamt'
+  - index: 1381
+    type: string
+    value: Licznik uruchomien kopia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 6
+      Original: 'Startzähler Kopie'
+  - index: 1399
+    type: string
+    value: Licznik uruchomien roznica
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 6
+      Original: 'Startzähler Differenz'
+  - index: 1417
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_backup
+      Original: 'Status lesen'
+  - index: 1435
+    type: string
+    value: Sygnal wlaczenia
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 0
+      Original: 'Einschaltsignal'
+  - index: 1444
+    type: string
+    value: Stan pracy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_backup line 1
+      Original: 'Betriebszustand'
+  - index: 1466
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 2
+      Original: 'Klemme 30'
+  - index: 1469
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 2
+      Original: '[Volt]'
+  - index: 1481
+    type: string
+    value: Temperatura cieczy chlodzacej
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 2
+      Original: 'Kühlwassertemperatur'
+  - index: 1484
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 2
+      Original: '[Grad C]'
+  - index: 1498
+    type: string
+    value: Dmuchawa powietrza spalania
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 3
+      Original: 'Brennluftgebläse'
+  - index: 1513
+    type: string
+    value: Swieca zarowa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 3
+      Original: 'Glühstift'
+  - index: 1530
+    type: string
+    value: Pompa dozujaca
+    notes: |-
+      usage: ui — text#2 — in screen s_status_backup line 4
+      Original: 'Dosierpumpe'
+  - index: 1545
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 1553
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1555
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1558
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1559
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1560
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1561
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1563
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1568
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 1591
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1592
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1593
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1594
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1595
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1596
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Pompa
+    notes: "Original: 'Pumpe'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: WL
+    notes: "Original: 'EIN'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: WYL
+    notes: "Original: 'AUS'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Licznik
+    notes: "Original: 'Zähler'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_code
+    slot: 0
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: line
+    parent: s_code
+    slot: 1
+    value: Pompa wody
+    notes: "Original: 'Wasserpumpe'"
+  - kind: line
+    parent: s_code
+    slot: 2
+    value: Paliwo
+    notes: "Original: 'Brennstoff'"
+  - kind: line
+    parent: s_code
+    slot: 3
+    value: Wlaczanie
+    notes: "Original: 'Einschalten'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: Zacisk 30, temperatura plynu chlodzacego
+    notes: "Original: 'Klemme 30, Kühlwassertemperatur'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Swieca zarowa
+    notes: "Original: 'Glühstift'"
+  - kind: line
+    parent: s_status
+    slot: 2
+    value: Pompa dozujaca, dmuchawa powietrza spalania
+    notes: "Original: 'Dosierpumpe, Brennluftgebläse'"
+  - kind: line
+    parent: s_status
+    slot: 3
+    value: Cyfrowe
+    notes: "Original: 'Digital'"
+  - kind: line
+    parent: s_status
+    slot: 4
+    value: Stan pracy
+    notes: "Original: 'Betriebszustand'"
+  - kind: line
+    parent: s_status
+    slot: 5
+    value: Czas spalania
+    notes: "Original: 'Brenndauer'"
+  - kind: line
+    parent: s_status
+    slot: 6
+    value: Licznik uruchomien
+    notes: "Original: 'Startzähler'"
+  - kind: line
+    parent: s_status_backup
+    slot: 0
+    value: Sygnal wlaczenia
+    notes: "Original: 'Einschaltsignal'"
+  - kind: line
+    parent: s_status_backup
+    slot: 1
+    value: Stan pracy
+    notes: "Original: 'Betriebszustand'"
+  - kind: line
+    parent: s_status_backup
+    slot: 2
+    value: Zacisk 30, temperatura plynu chlodzacego
+    notes: "Original: 'Klemme 30, Kühlwassertemperatur'"
+  - kind: line
+    parent: s_status_backup
+    slot: 3
+    value: Dmuchawa powietrza spalania, swieca zarowa
+    notes: "Original: 'Brennluftgebläse, Glühstift'"
+  - kind: line
+    parent: s_status_backup
+    slot: 4
+    value: Pompa dozujaca
+    notes: "Original: 'Dosierpumpe'"

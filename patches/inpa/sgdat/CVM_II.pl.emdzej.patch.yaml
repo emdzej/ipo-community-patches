@@ -1,0 +1,1555 @@
+inpax_patch_version: 1
+original:
+  name: CVM_II.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: f2ee3af5d0342d4603e3fac1d5723defae2c0135c5fb2947410b57db03a4875f
+target_encoding: cp1252
+description: |-
+  Polish translation of CVM_II.IPO, the INPA script for the E46 convertible soft-top module (CVM II): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:18.920Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 158
+    type: string
+    value: Komunikat
+    notes: |-
+      usage: ui — userboxopen#5 — in function message_box_open
+      Original: 'Meldung'
+  - index: 179
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 190
+    type: string
+    value: Odczyt danych kodowania
+    notes: |-
+      usage: ui — inputint#1 — in menu m_main item 3
+      Original: 'Codierdaten auslesen'
+  - index: 191
+    type: string
+    value: Prosze podac zadany numer bloku
+    notes: |-
+      usage: ui — inputint#2 — in menu m_main item 3
+      Original: 'Bitte geben Sie die gewünschte Blocknummer ein'
+  - index: 257
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_cvm_iii
+      Original: 'Hauptmenü'
+  - index: 319
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 328
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 331
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 344
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 357
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 360
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 373
+    type: string
+    value: Odczyt pamieci shadow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 376
+    type: string
+    value: Odczyt pamieci shadow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 389
+    type: string
+    value: Odczyt pamieci shadow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 413
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 416
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 429
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 444
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 499
+    type: string
+    value: Sterowanie dachu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_verdeck
+      Original: 'Verdecksteuerung'
+  - index: 568
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 584
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 601
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 611
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 635
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 640
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 645
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 650
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 655
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 660
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 665
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 670
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 675
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 680
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 685
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 690
+    type: string
+    value: <Shift> + < F5 >  Wartosci analizy cisnienia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F5 >  Druckanalysewerte'
+  - index: 695
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 700
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 706
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii
+      Original: 'Hauptmenü'
+  - index: 722
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: 'BMW Teilenummer'
+  - index: 739
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: 'Herstelldatum'
+  - index: 749
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: 'KW / Jahr'
+  - index: 773
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F1 >  Information'
+  - index: 778
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F2 >  Identifikation'
+  - index: 783
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 788
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F5 >  Status lesen'
+  - index: 793
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 798
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F8 >  Auswahl'
+  - index: 803
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 808
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '< F10>  Ende'
+  - index: 813
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 818
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 823
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_cvm_iii line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 828
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 833
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 847
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 861
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 875
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 889
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 903
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 917
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 931
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 946
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 960
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 976
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 993
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 1010
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 1027
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 1044
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 1061
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1078
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1095
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1105
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1131
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 1148
+    type: string
+    value: "Liczba danych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Anzahl Daten: '
+  - index: 1157
+    type: string
+    value: "od adresu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'ab Adresse: '
+  - index: 1166
+    type: string
+    value: "Dane: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Daten: '
+  - index: 1195
+    type: string
+    value: Blad komunikacji!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Kommunikationsfehler!'
+  - index: 1202
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1214
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1219
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1224
+    type: string
+    value: < F3 >  Odczyt pamieci shadow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Shadowspeicher lesen'
+  - index: 1229
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1234
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1239
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1244
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1261
+    type: string
+    value: Blad komunikacji ze sterownikiem
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Kommunikationsfehler Steuergerät'
+  - index: 1266
+    type: string
+    value: Job jest ponownie uruchamiany
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Job wird neu gestartet'
+  - index: 1282
+    type: string
+    value: Status systemu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Systemstatus'
+  - index: 1287
+    type: string
+    value: "Pokrywa dachu zablokowana: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdeckklappe verriegelt: '
+  - index: 1298
+    type: string
+    value: Pokrywa bagaznika otwarta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Heckklappe geoeffnet'
+  - index: 1309
+    type: string
+    value: "Pojazd jedzie: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Fahrzeug faehrt: '
+  - index: 1320
+    type: string
+    value: co najmniej jedna szyba zamknieta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'mindestens ein Fenster geschlossen'
+  - index: 1331
+    type: string
+    value: "Ruch dachu mozliwy niezaleznie od temperatury pompy: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdecklauf unabhaengig von Pumpentemperatur moeglich: '
+  - index: 1342
+    type: string
+    value: Ruch dachu mozliwy tylko do nastepnego polozenia krancowego (pre-alarm)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdecklauf nur bis zur naechsten Endlage moeglich (Pre-Alarm)'
+  - index: 1353
+    type: string
+    value: "Ruch dachu zabroniony z powodu przegrzania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Verdecklauf wegen Uebertemperatur verboten: '
+  - index: 1364
+    type: string
+    value: Pomiar temperatury uszkodzony, ale ruch dachu dozwolony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Temperaturmessung defekt aber Verdecklauf erlaubt'
+  - index: 1375
+    type: string
+    value: odczytane informacje statusu dotycza CVM_II
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'gelesene Statusinformationen gelten fuer CVM_II'
+  - index: 1386
+    type: string
+    value: "Liczba otwarc dachu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Anzahl der Oeffnungsvorgaenge Verdeck:'
+  - index: 1398
+    type: string
+    value: "Liczba zamkniec dachu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Anzahl der Schliessvorgaenge Verdeck:'
+  - index: 1412
+    type: string
+    value: Zaciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Klemmen'
+  - index: 1417
+    type: string
+    value: "Zacisk R > 8 V: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Klemme R > 8 Volt: '
+  - index: 1428
+    type: string
+    value: "Zacisk 30 > 8 V: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Klemme 30 > 8 Volt: '
+  - index: 1441
+    type: string
+    value: Przycisk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Taster'
+  - index: 1446
+    type: string
+    value: "Przycisk 'otworz dach': "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: "Taster 'Verdeck oeffnen': "
+  - index: 1457
+    type: string
+    value: Przycisk 'zamknij dach'
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: "Taster 'Verdeck schliessen'"
+  - index: 1470
+    type: string
+    value: Mikroprzelaczniki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Mikroschalter'
+  - index: 1475
+    type: string
+    value: Zamek ramy szyby zamkniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verriegelung Windlauf geschlossen'
+  - index: 1486
+    type: string
+    value: Zamek dachu otwarty
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckverriegelung geöffnet'
+  - index: 1497
+    type: string
+    value: Hardtop jest zalozony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Hardtop ist aufgesetzt'
+  - index: 1508
+    type: string
+    value: Pokrywa dachu calkowicie otwarta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckklappe ganz geöffnet'
+  - index: 1519
+    type: string
+    value: Dno schowka dachu w dole
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckkastenboden unten'
+  - index: 1530
+    type: string
+    value: Pokrywa dachu w dole do zablokowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Verdeckklappe unten zum Verriegeln'
+  - index: 1535
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'links'
+  - index: 1546
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'rechts'
+  - index: 1559
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventile'
+  - index: 1564
+    type: string
+    value: Zawor ruchu pokrywy dachu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Verdeckklappenbewegung'
+  - index: 1575
+    type: string
+    value: Zawor ruchu slupka glownego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Hauptsaeulenbewegung'
+  - index: 1586
+    type: string
+    value: Zawor palak napinajacy wsun
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Spannbuegel einfahren'
+  - index: 1597
+    type: string
+    value: Zawor palak napinajacy wysun
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Spannbuegel ausfahren'
+  - index: 1608
+    type: string
+    value: Zawor hydraulika bez cisnienia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Ventil Hydraulik drucklos'
+  - index: 1619
+    type: string
+    value: Przekaznik sterowania pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Relais Pumpenansteuerung'
+  - index: 1632
+    type: string
+    value: Wartosci analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Analogwerte'
+  - index: 1637
+    type: string
+    value: Napiecie potencjometru palaka napinajacego [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Spannung Spannbuegelpotentiometer [Volt]'
+  - index: 1651
+    type: string
+    value: Wartosci segmentow potencjometru palaka napinajacego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Segmentwerte Spannbuegelpotentiometer'
+  - index: 1664
+    type: string
+    value: Zakres kata palaka napinajacego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Winkelbereich Spannbuegel'
+  - index: 1685
+    type: string
+    value: Napiecie potencjometru slupka glownego [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Spannung Hauptsaeulenpotentiometer [Volt]'
+  - index: 1699
+    type: string
+    value: Wartosci segmentow potencjometru slupka glownego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Segmentwerte Hauptsaeulenpotentiometer'
+  - index: 1711
+    type: string
+    value: Zakres kata slupka glownego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Winkelbereich Hauptsaeule'
+  - index: 1732
+    type: string
+    value: Temperatura pompy hydraulicznej [st. C]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Temperatur Hydraulikpumpe [Grad C]'
+  - index: 1746
+    type: string
+    value: Temperatura zewnetrzna z K-Bus [st. C]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Aussentemperatur vom K-Bus [Grad C]'
+  - index: 1760
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii
+      Original: 'Status lesen'
+  - index: 1777
+    type: string
+    value: Blad komunikacji ze sterownikiem
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii
+      Original: 'Kommunikationsfehler Steuergerät'
+  - index: 1782
+    type: string
+    value: Job jest ponownie uruchamiany
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii
+      Original: 'Job wird neu gestartet'
+  - index: 1798
+    type: string
+    value: Status systemu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Systemstatus'
+  - index: 1803
+    type: string
+    value: "Pojazd jedzie: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Fahrzeug faehrt: '
+  - index: 1814
+    type: string
+    value: co najmniej jedna szyba zamknieta
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'mindestens ein Fenster geschlossen'
+  - index: 1825
+    type: string
+    value: Informacje statusu dotycza CVM_III
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Statusinfos. gelten fuer CVM_III'
+  - index: 1836
+    type: string
+    value: "Ogrzewanie tylnej szyby lub HiFi zezwolone:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Heckscheibenheizung oder HiFi freigegeben:'
+  - index: 1847
+    type: string
+    value: "Liczba otwarc dachu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Anzahl der Oeffnungsvorgaenge Verdeck:'
+  - index: 1859
+    type: string
+    value: "Liczba zamkniec dachu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 0
+      Original: 'Anzahl der Schliessvorgaenge Verdeck:'
+  - index: 1873
+    type: string
+    value: Zaciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 1
+      Original: 'Klemmen'
+  - index: 1878
+    type: string
+    value: "Zacisk R > 8 V: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 1
+      Original: 'Klemme R > 8 Volt: '
+  - index: 1889
+    type: string
+    value: "Zacisk 30 > 8 V: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 1
+      Original: 'Klemme 30 > 8 Volt: '
+  - index: 1902
+    type: string
+    value: Przycisk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 2
+      Original: 'Taster'
+  - index: 1907
+    type: string
+    value: "Przycisk 'otworz dach': "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 2
+      Original: "Taster 'Verdeck oeffnen': "
+  - index: 1918
+    type: string
+    value: Przycisk 'zamknij dach'
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 2
+      Original: "Taster 'Verdeck schliessen'"
+  - index: 1931
+    type: string
+    value: Mikroprzelaczniki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Mikroschalter'
+  - index: 1936
+    type: string
+    value: Zamek ramy szyby zamkniety
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verriegelung Windlauf geschlossen'
+  - index: 1947
+    type: string
+    value: Zamek ramy szyby otwarty
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verriegelung Windlauf geöffnet'
+  - index: 1958
+    type: string
+    value: Hardtop zalozony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Hardtop aufgesetzt'
+  - index: 1969
+    type: string
+    value: Przelacznik rozpoznania hardtopu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Schalter Hardtoperkennung'
+  - index: 1980
+    type: string
+    value: Dach calkowicie zlozony
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verdeck vollständig abgelegt'
+  - index: 1991
+    type: string
+    value: Dach z przodu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verdeck vorne'
+  - index: 2002
+    type: string
+    value: Dach w dole do zablokowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Verdeck unten zum Verriegeln'
+  - index: 2013
+    type: string
+    value: Czujnik uchwytu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Sensor Griffschale'
+  - index: 2024
+    type: string
+    value: Silnik ramy szyby otwiera
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Windlaufmotor öffnet'
+  - index: 2035
+    type: string
+    value: Silnik ramy szyby zamyka
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 3
+      Original: 'Windlaufmotor schließt'
+  - index: 2048
+    type: string
+    value: Przekaznik pompy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 4
+      Original: 'Pumpenrelais'
+  - index: 2053
+    type: string
+    value: "Przekaznik sterowania pompy: otwieranie"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 4
+      Original: 'Relais Pumpenansteuerung: öffnen'
+  - index: 2064
+    type: string
+    value: "Przekaznik sterowania pompy: zamykanie"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 4
+      Original: 'Relais Pumpenansteuerung: schließen'
+  - index: 2077
+    type: string
+    value: Wartosci analogowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 5
+      Original: 'Analogwerte'
+  - index: 2082
+    type: string
+    value: Temperatura zewnetrzna z K-Bus [st. C]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_cvm_iii line 5
+      Original: 'Aussentemperatur vom K-Bus [Grad C]'
+  - index: 2098
+    type: string
+    value: Wartosci do analizy cisnienia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_druckanalyse
+      Original: 'Werte fuer die Druckanalyse'
+  - index: 2116
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_druckanalyse line 0
+      Original: 'Anzahl'
+  - index: 2133
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_druckanalyse line 0
+      Original: 'Daten'
+  - index: 2171
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 2183
+    type: string
+    value: < F1 >  Zawor 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Ventil 1'
+  - index: 2188
+    type: string
+    value: < F2 >  Zawor 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Ventil 2'
+  - index: 2193
+    type: string
+    value: < F3 >  Zawor 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Ventil 3'
+  - index: 2198
+    type: string
+    value: < F4 >  Zawor 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Ventil 4'
+  - index: 2203
+    type: string
+    value: < F5 >  Zawor 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F5 >  Ventil 5'
+  - index: 2208
+    type: string
+    value: < F6 >  Przekaznik pompy hydraulicznej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F6 >  Relais Hydropumpe'
+  - index: 2213
+    type: string
+    value: < F7 >  Ogrzewanie tylnej szyby
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F7 >  Heckscheibenheizung'
+  - index: 2218
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2223
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2228
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2233
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii
+      Original: 'Ansteuern'
+  - index: 2245
+    type: string
+    value: < F1 >  Zawor 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F1 >  Ventil 1'
+  - index: 2250
+    type: string
+    value: < F2 >  Zawor 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F2 >  Ventil 2'
+  - index: 2255
+    type: string
+    value: < F3 >  Zawor 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F3 >  Ventil 3'
+  - index: 2260
+    type: string
+    value: < F4 >  Zawor 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F4 >  Ventil 4'
+  - index: 2265
+    type: string
+    value: < F5 >  Zawor 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F5 >  Ventil 5'
+  - index: 2270
+    type: string
+    value: < F6 >  Przekaznik pompy hydraulicznej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F6 >  Relais Hydropumpe'
+  - index: 2275
+    type: string
+    value: < F7 >  Ogrzewanie tylnej szyby
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F7 >  Heckscheibenheizung'
+  - index: 2280
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2285
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '< F10>  Zurück'
+  - index: 2290
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_cvm_iii line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2297
+    type: string
+    value: Odczyt danych kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierdaten lesen'
+  - index: 2313
+    type: string
+    value: "zadany blok danych: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'angeforderter Datenblock: '
+  - index: 2322
+    type: string
+    value: "Dane: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Daten: '
+  - index: 2351
+    type: string
+    value: Blad komunikacji!
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Kommunikationsfehler!'
+  - index: 2360
+    type: string
+    value: Sterowanie dachu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Verdeckansteuerung'
+  - index: 2365
+    type: string
+    value: nacisnij klawisz, aby rozpoczac
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'zum Starten Taste betätigen'
+  - index: 2370
+    type: string
+    value: nacisnij klawisz ponownie, aby zatrzymac
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'zum Anhalten Taste erneut betätigen'
+  - index: 2390
+    type: string
+    value: Przycisk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Taste'
+  - index: 2395
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Ansteuerung'
+  - index: 2400
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_verdeck_bewegen
+      Original: 'Anzahl'
+  - index: 2433
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2435
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2438
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2439
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2440
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2441
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2443
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2448
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2471
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2472
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2473
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2474
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2475
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2476
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 15
+    value: Analiza
+    notes: "Original: 'Analyse'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 15
+    value: Analiza
+    notes: "Original: 'Analyse'"
+  - kind: menu_item
+    parent: m_main_cvm_iii
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Zawor 1
+    notes: "Original: 'Ventil 1'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Zawor 2
+    notes: "Original: 'Ventil 2'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Zawor 3
+    notes: "Original: 'Ventil 3'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Zawor 4
+    notes: "Original: 'Ventil 4'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: Zawor 5
+    notes: "Original: 'Ventil 5'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: Przekaznik
+    notes: "Original: 'Relais'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_verdeck
+    slot: 2
+    value: Otworz
+    notes: "Original: 'Auf'"
+  - kind: menu_item
+    parent: m_verdeck
+    slot: 3
+    value: Zamknij
+    notes: "Original: 'Zu'"
+  - kind: menu_item
+    parent: m_verdeck
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_verdeck
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: Status systemu
+    notes: "Original: 'Systemstatus'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Zaciski
+    notes: "Original: 'Klemmen'"
+  - kind: line
+    parent: s_status
+    slot: 2
+    value: Przycisk
+    notes: "Original: 'Taster'"
+  - kind: line
+    parent: s_status
+    slot: 3
+    value: Mikroprzelaczniki
+    notes: "Original: 'Mikroschalter'"
+  - kind: line
+    parent: s_status
+    slot: 4
+    value: Zawory
+    notes: "Original: 'Ventile'"
+  - kind: line
+    parent: s_status
+    slot: 5
+    value: Wartosci analogowe
+    notes: "Original: 'Analogwerte'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 0
+    value: Status systemu
+    notes: "Original: 'Systemstatus'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 1
+    value: Zaciski
+    notes: "Original: 'Klemmen'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 2
+    value: Przycisk
+    notes: "Original: 'Taster'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 3
+    value: Mikroprzelaczniki
+    notes: "Original: 'Mikroschalter'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 4
+    value: Przekaznik pompy
+    notes: "Original: 'Pumpenrelais'"
+  - kind: line
+    parent: s_status_cvm_iii
+    slot: 5
+    value: Wartosci analogowe
+    notes: "Original: 'Analogwerte'"

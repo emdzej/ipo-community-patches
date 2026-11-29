@@ -1,0 +1,1068 @@
+inpax_patch_version: 1
+original:
+  name: EKP_DS2.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 70eedf1e9dc1cbc112e5e15bcae11f4596ce52078d52ce7e27841ac30b0d0d89
+target_encoding: cp1252
+description: |-
+  English translation of EKP_DS2.IPO, the INPA script for the E46 fuel pump control module (EKP): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:11.869Z
+patches:
+  - index: 141
+    type: string
+    value: Electric fuel pump EKP E46/M56
+    notes: |-
+      usage: ui — ftextout#0, settitle#0 — in function __inpa_startup__
+      Original: 'Elektrische Kraftstoffpumpe EKP E46/M56'
+  - index: 221
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 276
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 292
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 309
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 319
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 348
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 353
+    type: string
+    value: < F3 >  Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 358
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 363
+    type: string
+    value: < F5 >  Info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Infospeicher'
+  - index: 368
+    type: string
+    value: < F6 >  EKP data  & target delivery preset
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  EKP Daten  & Vorgabe Sollfördermenge'
+  - index: 373
+    type: string
+    value: < F7 >  Test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Prüfstempel'
+  - index: 378
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 383
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 393
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 421
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 435
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 449
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 477
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 491
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 506
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 520
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 536
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 553
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 570
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 587
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 604
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 621
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 638
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 655
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 665
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 689
+    type: string
+    value: Test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_pruefstempel
+      Original: 'Prüfstempel'
+  - index: 699
+    type: string
+    value: Test stamp
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_pruefstempel
+      Original: 'Prüfstempel'
+  - index: 712
+    type: string
+    value: "Test stamp 1st byte:"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_pruefstempel item 1
+      Original: 'Prüfstempel 1. Byte:'
+  - index: 721
+    type: string
+    value: "Test stamp 2nd byte:"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_pruefstempel item 1
+      Original: 'Prüfstempel 2. Byte:'
+  - index: 730
+    type: string
+    value: "Test stamp 3rd byte:"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_pruefstempel item 1
+      Original: 'Prüfstempel 3. Byte:'
+  - index: 746
+    type: string
+    value: Write test stamp. Input is in hex
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_pruefstempel item 2
+      Original: 'Prüfstempel schreiben. Eingabe erfolgt in hex'
+  - index: 750
+    type: string
+    value: Write test stamp. Input is in hex
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_pruefstempel item 2
+      Original: 'Prüfstempel schreiben. Eingabe erfolgt in hex'
+  - index: 754
+    type: string
+    value: Write test stamp. Input is in hex
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_pruefstempel item 2
+      Original: 'Prüfstempel schreiben. Eingabe erfolgt in hex'
+  - index: 763
+    type: string
+    value: selected test stamp (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in menu m_pruefstempel item 2
+      Original: 'gewählter Prüfstempel (ja/nein) ?'
+  - index: 764
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in menu m_pruefstempel item 2
+      Original: 'ja'
+  - index: 765
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in menu m_pruefstempel item 2
+      Original: 'nein'
+  - index: 774
+    type: string
+    value: "The following test stamp was written :"
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_pruefstempel item 2
+      Original: 'Folgender Prüfstempel wurde geschrieben :'
+  - index: 775
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_pruefstempel item 2
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 776
+    type: string
+    value: Write test stamp
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_pruefstempel item 2
+      Original: 'Prüfstempel schreiben'
+  - index: 777
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_pruefstempel item 2
+      Original: 'abgebrochen !'
+  - index: 778
+    type: string
+    value: Read EKP data & target delivery preset
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Sollwertvorgabe
+      Original: 'EKP Daten lesen & Vorgabe Sollfördermenge'
+  - index: 794
+    type: string
+    value: < F2 >  EKP data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Sollwertvorgabe line 0
+      Original: '< F2 >  EKP Daten'
+  - index: 799
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Sollwertvorgabe line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 804
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Sollwertvorgabe line 0
+      Original: '< F10>  Ende'
+  - index: 814
+    type: string
+    value: "Enter (0-130 litres):"
+    notes: |-
+      usage: ui — inputint#2 — in menu m_Sollwertvorgabe item 1
+      Original: 'Eingeben(0-130Liter):'
+  - index: 824
+    type: string
+    value: Diagnostic mode
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_Sollwertvorgabe item 1
+      Original: 'Diagnosemodus'
+  - index: 825
+    type: string
+    value: Diagnostic mode length 25 s. Abort with F3 possible. Restart of the 25 s with F2. Falling below the working range due to too low a preset is possible
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_Sollwertvorgabe item 1
+      Original: 'Länge des Diagnosemodus 25sec. Abbruch durch F3 möglich. Neustart der 25sec. durch F2. Unterschreiten des Arbeitsbereiches, durch zu geringe Vorgabe, möglich'
+  - index: 850
+    type: string
+    value: "EKP data  & setpoint preset "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben
+      Original: 'EKP Daten  & Sollwertvorgabe '
+  - index: 868
+    type: string
+    value: Target delivery  [litres/h]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 0
+      Original: 'Soll Fördermenge  [Liter/h]'
+  - index: 882
+    type: string
+    value: Actual pump speed  [rpm]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 1
+      Original: 'Istdrehzahl Pumpe  [U/min]'
+  - index: 896
+    type: string
+    value: Target pump speed  [rpm]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 2
+      Original: 'Solldrehzahl Pumpe  [U/min]'
+  - index: 907
+    type: string
+    value: "Speed difference too high       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 2
+      Original: 'Drehzahldifferenz zu hoch       '
+  - index: 918
+    type: string
+    value: Speed difference OK
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 2
+      Original: 'Drehzahldifferenz in Ordnung'
+  - index: 924
+    type: string
+    value: "CAN activation faulty        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 2
+      Original: 'CAN-Ansteuerung Fehlerhaft        '
+  - index: 930
+    type: string
+    value: "CAN activation OK        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 2
+      Original: 'CAN-Ansteuerung in Ordnung        '
+  - index: 944
+    type: string
+    value: Pump motor current  [I/A]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 3
+      Original: 'Motorstrom Pumpe  [I/A]'
+  - index: 962
+    type: string
+    value: "Pump activation  OK                    "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 3
+      Original: 'Pumpenansteuerung  in Ordnung                    '
+  - index: 969
+    type: string
+    value: Pump activation is not OK
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 3
+      Original: 'Pumpenansteuerung ist nicht in Ordnung'
+  - index: 978
+    type: string
+    value: Pump motor voltage  [U/V]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 4
+      Original: 'Motorspannung Pumpe  [U/V]'
+  - index: 996
+    type: string
+    value: Voltage term. 30  [U/V]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 5
+      Original: 'Spannung Kl.30  [U/V]'
+  - index: 1014
+    type: string
+    value: Voltage term. 15  [U/V]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 6
+      Original: 'Spannung Kl.15  [U/V]'
+  - index: 1037
+    type: string
+    value: "Overtemperature HIGHSIDE exceeded "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 7
+      Original: 'Übertemperatur HIGHSIDE ist überschritten '
+  - index: 1043
+    type: string
+    value: "Overtemperature HIGHSIDE OK           "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 7
+      Original: 'Übertemperatur HIGHSIDE in Ordnung           '
+  - index: 1057
+    type: string
+    value: "Overtemperature LOWSIDE exceeded "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 8
+      Original: 'Übertemperatur LOWSIDE ist überschritten '
+  - index: 1063
+    type: string
+    value: "Overtemperature LOWSIDE OK      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_vorgeben line 8
+      Original: 'Übertemperatur LOWSIDE in Ordnung      '
+  - index: 1072
+    type: string
+    value: Settling time at setpoint preset[t/ms]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_vorgeben line 9
+      Original: 'Einregelzeit bei Sollwertvorgabe[t/ms]'
+  - index: 1284
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1293
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 1296
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 1309
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 1328
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 1331
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 1344
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 1356
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1368
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1373
+    type: string
+    value: < F2 >  Clear fault & info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehler- & Infospeicher löschen'
+  - index: 1378
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1383
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1393
+    type: string
+    value: Info memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_info
+      Original: 'Infospeicher'
+  - index: 1402
+    type: string
+    value: Read info memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_info item 1
+      Original: 'Infospeicher lesen'
+  - index: 1405
+    type: string
+    value: Reading the info memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_info item 1
+      Original: 'Der Infospeicher wird gelesen! ... bitte warten'
+  - index: 1418
+    type: string
+    value: Read info memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_info item 1
+      Original: 'Infospeicher lesen'
+  - index: 1430
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_info item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 1433
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_info item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 1446
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_info item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 1458
+    type: string
+    value: Info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Info
+      Original: 'Infospeicher'
+  - index: 1470
+    type: string
+    value: < F1 >  Read info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Info line 0
+      Original: '< F1 >  Infospeicher lesen'
+  - index: 1475
+    type: string
+    value: < F9 >  Print info memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Info line 0
+      Original: '< F9 >  Inforspeicher drucken'
+  - index: 1480
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Info line 0
+      Original: '< F10>  Zurück'
+  - index: 1500
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1502
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1503
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1504
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1505
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1506
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1508
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1531
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1532
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1533
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1534
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1535
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1536
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1538
+    type: string
+    value: Read coding
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_Codierung
+      Original: 'Codierung lesen'
+  - index: 1547
+    type: string
+    value: Raw data
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: 'Rohdaten'
+  - index: 1563
+    type: string
+    value: Control parameters/motor data
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: 'Regelparameter/Motordaten'
+  - index: 1580
+    type: string
+    value: "       P controller"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: '       P-Regler'
+  - index: 1603
+    type: string
+    value: "       I controller"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: '       I-Regler'
+  - index: 1626
+    type: string
+    value: "         D controller"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: '         D-Regler'
+  - index: 1647
+    type: string
+    value: "         Number of poles"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: '         Polzahl'
+  - index: 1681
+    type: string
+    value: "         Bandpass config"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: '         Bandpass-Config'
+  - index: 1698
+    type: string
+    value: "       I conversion"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 1
+      Original: '       I-Umrechnung'
+  - index: 1845
+    type: string
+    value: "Raw data:"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: 'Rohdaten:'
+  - index: 1861
+    type: string
+    value: " Delivery/speed characteristic "
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Förder/Drehzahlkennlinie '
+  - index: 1876
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 1916
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 1956
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 1990
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 2030
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 2070
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 2110
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 2150
+    type: string
+    value: " Litres"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 2
+      Original: ' Liter'
+  - index: 2190
+    type: string
+    value: "Raw data:"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'Rohdaten:'
+  - index: 2206
+    type: string
+    value: Fault limits
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'Fehlerlimits'
+  - index: 2226
+    type: string
+    value: V  max. motor voltage
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'V  max. Motorspannung'
+  - index: 2252
+    type: string
+    value: V    min. motor voltage
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'V    min. Motorspannung'
+  - index: 2278
+    type: string
+    value: A  max. motor current
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'A  max. Motorstrom'
+  - index: 2304
+    type: string
+    value: A    min. motor current
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'A    min. Motorstrom'
+  - index: 2330
+    type: string
+    value: A    no motor current
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'A    kein Motorstrom'
+  - index: 2399
+    type: string
+    value: "     no engine speed"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: '     keine Drehzahl'
+  - index: 2425
+    type: string
+    value: V  max. voltage term. 15
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'V  max. Spannung Kl.15'
+  - index: 2451
+    type: string
+    value: V    min. voltage term. 15
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'V    min. Spannung Kl.15'
+  - index: 2477
+    type: string
+    value: V  max. voltage term. 30
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'V  max. Spannung Kl.30'
+  - index: 2503
+    type: string
+    value: V    min. voltage term. 30
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'V    min. Spannung Kl.30'
+  - index: 2529
+    type: string
+    value: V    no voltage term. 30
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: 'V    keine Spannung Kl.30'
+  - index: 2552
+    type: string
+    value: "     Overheating"
+    notes: |-
+      usage: ui — ftextout#0 — in menu m_Codierung item 3
+      Original: '     Übertemperatur'
+  - index: 2572
+    type: string
+    value: Print coding
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_Codierung item 9
+      Original: 'Codierung drucken'
+  - index: 2575
+    type: string
+    value: Reading the coding ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_Codierung item 9
+      Original: 'Die Codierung wird gelesen! ... bitte warten'
+  - index: 2588
+    type: string
+    value: Print coding
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_Codierung item 9
+      Original: 'Codierung drucken'
+  - index: 2598
+    type: string
+    value: Read coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_Codierung
+      Original: 'Codierung lesen'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 2
+    value: Identification
+    notes: "Original: 'Identifikation'"
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Coding
+    notes: "Original: 'Codierung'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Fault mem.
+    notes: "Original: 'Fehlersp.'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Test stamp
+    notes: "Original: 'Prüfstempel'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Pump data
+    notes: "Original: 'EKP Daten'"
+  - kind: menu_item
+    parent: m_main
+    slot: 5
+    value: Info memory
+    notes: "Original: 'Infospeicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_pruefstempel
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_pruefstempel
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_pruefstempel
+    slot: 2
+    value: Write
+    notes: "Original: 'Schreiben'"
+  - kind: menu_item
+    parent: m_Sollwertvorgabe
+    slot: 1
+    value: Preset
+    notes: "Original: 'Vorgabe'"
+  - kind: menu_item
+    parent: m_Sollwertvorgabe
+    slot: 2
+    value: Maintain
+    notes: "Original: 'Aufrecht'"
+  - kind: menu_item
+    parent: m_Sollwertvorgabe
+    slot: 3
+    value: Abort
+    notes: "Original: 'Abbruch'"
+  - kind: menu_item
+    parent: m_Sollwertvorgabe
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_Sollwertvorgabe
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 0
+    value: Target delivery rate
+    notes: "Original: 'Soll Fördermenge'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 1
+    value: Pump actual speed
+    notes: "Original: 'Istdrehzahl Pumpe'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 2
+    value: Pump target speed
+    notes: "Original: 'Solldrehzahl Pumpe'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 3
+    value: Pump motor current
+    notes: "Original: 'Motorstrom Pumpe'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 4
+    value: Pump motor voltage
+    notes: "Original: 'Motorspannung Pumpe'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 5
+    value: Voltage Kl.30
+    notes: "Original: 'Spannung Kl.30'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 6
+    value: Voltage Kl.15
+    notes: "Original: 'Spannung Kl.15'"
+  - kind: line
+    parent: s_status_vorgeben
+    slot: 9
+    value: Settling time at target preset
+    notes: "Original: 'Einregelzeit bei Sollwertvorgabe'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_info
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_info
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_info
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_Codierung
+    slot: 1
+    value: Read block1
+    notes: "Original: 'Block1 lesen'"
+  - kind: menu_item
+    parent: m_Codierung
+    slot: 2
+    value: Read block2
+    notes: "Original: 'Block2 lesen'"
+  - kind: menu_item
+    parent: m_Codierung
+    slot: 3
+    value: Read block3
+    notes: "Original: 'Block3 lesen'"
+  - kind: menu_item
+    parent: m_Codierung
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_Codierung
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"

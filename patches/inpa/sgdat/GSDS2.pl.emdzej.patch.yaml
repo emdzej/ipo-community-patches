@@ -1,0 +1,4057 @@
+inpax_patch_version: 1
+original:
+  name: GSDS2.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 631b4d2e819b7badc678556adfec95feb21e83459c781884e4cb7117e599066d
+target_encoding: cp1252
+description: |-
+  Polish translation of GSDS2.IPO, the INPA script for the E46 automatic transmission control (GS 8.xx / GS 20): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:12.506Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 176
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in function ansteuerung
+      Original: 'Steuern'
+  - index: 204
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in function ansteuercan
+      Original: 'Steuern'
+  - index: 206
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 277
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_nocode
+      Original: 'Hauptmenü'
+  - index: 336
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 345
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 348
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 361
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 374
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 377
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 408
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 411
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 424
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 438
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 497
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 550
+    type: string
+    value: Wartosci adaptacji
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_steuern item 3
+      Original: 'Adaptionswerte'
+  - index: 551
+    type: string
+    value: Wartosci adaptacji zostaly skasowane!
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_steuern item 3
+      Original: 'Die Adaptionswerte wurden gelöscht!'
+  - index: 571
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_ventile_732
+      Original: 'Ventile'
+  - index: 574
+    type: string
+    value: Elektrozawor 1
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_732 item 1
+      Original: 'Magnetventil 1'
+  - index: 578
+    type: string
+    value: Elektrozawor 2
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_732 item 2
+      Original: 'Magnetventil 2'
+  - index: 582
+    type: string
+    value: Elektrozawor 3
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_732 item 3
+      Original: 'Magnetventil 3'
+  - index: 586
+    type: string
+    value: Elektrozawor 4
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_732 item 4
+      Original: 'Magnetventil 4'
+  - index: 590
+    type: string
+    value: Elektrozawor 5
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_732 item 5
+      Original: 'Magnetventil 5'
+  - index: 594
+    type: string
+    value: Elektrozawor 6
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_732 item 6
+      Original: 'Magnetventil 6'
+  - index: 611
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_ventile_922
+      Original: 'Ventile'
+  - index: 614
+    type: string
+    value: Elektrozawor 1
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_922 item 1
+      Original: 'Magnetventil 1'
+  - index: 618
+    type: string
+    value: Elektrozawor 2
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_922 item 2
+      Original: 'Magnetventil 2'
+  - index: 622
+    type: string
+    value: Elektrozawor 3
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_922 item 3
+      Original: 'Magnetventil 3'
+  - index: 648
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_ventile_8XX
+      Original: 'Ventile'
+  - index: 651
+    type: string
+    value: Elektrozawor 1
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_8XX item 1
+      Original: 'Magnetventil 1'
+  - index: 655
+    type: string
+    value: Elektrozawor 2
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_8XX item 2
+      Original: 'Magnetventil 2'
+  - index: 659
+    type: string
+    value: Elektrozawor 3
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_8XX item 3
+      Original: 'Magnetventil 3'
+  - index: 663
+    type: string
+    value: Elektrozawor 4
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_8XX item 4
+      Original: 'Magnetventil 4'
+  - index: 667
+    type: string
+    value: Elektrozawor 5
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_8XX item 5
+      Original: 'Magnetventil 5'
+  - index: 671
+    type: string
+    value: Elektrozawor shift lock
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_8XX item 6
+      Original: 'Magnetventil Shift Lock'
+  - index: 688
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_ventile_832_M
+      Original: 'Ventile'
+  - index: 691
+    type: string
+    value: Elektrozawor 1
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_832_M item 1
+      Original: 'Magnetventil 1'
+  - index: 695
+    type: string
+    value: Elektrozawor 2
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_832_M item 2
+      Original: 'Magnetventil 2'
+  - index: 699
+    type: string
+    value: Elektrozawor 3
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_832_M item 3
+      Original: 'Magnetventil 3'
+  - index: 703
+    type: string
+    value: Elektrozawor 4
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_832_M item 4
+      Original: 'Magnetventil 4'
+  - index: 707
+    type: string
+    value: Elektrozawor 5
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_832_M item 5
+      Original: 'Magnetventil 5'
+  - index: 711
+    type: string
+    value: Elektrozawor 6
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_832_M item 6
+      Original: 'Magnetventil 6'
+  - index: 728
+    type: string
+    value: Zawory itp.
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_ventile_860_20
+      Original: 'Ventile usw.'
+  - index: 731
+    type: string
+    value: Elektrozawor 1
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_860_20 item 1
+      Original: 'Magnetventil 1'
+  - index: 735
+    type: string
+    value: Elektrozawor 2
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_860_20 item 2
+      Original: 'Magnetventil 2'
+  - index: 739
+    type: string
+    value: Elektrozawor 3
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_860_20 item 3
+      Original: 'Magnetventil 3'
+  - index: 743
+    type: string
+    value: Elektrozawor shift lock
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_860_20 item 4
+      Original: 'Magnetventil Shift Lock'
+  - index: 747
+    type: string
+    value: Ingerencja w silnik
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_860_20 item 5
+      Original: 'Motoreingriff'
+  - index: 751
+    type: string
+    value: Swiatlo cofania
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_860_20 item 6
+      Original: 'Rückfahrlicht'
+  - index: 768
+    type: string
+    value: Zawory itp.
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_ventile_834
+      Original: 'Ventile usw.'
+  - index: 771
+    type: string
+    value: Elektrozawor 1-2
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_834 item 1
+      Original: 'Magnetventil 1-2'
+  - index: 775
+    type: string
+    value: Elektrozawor 2-3
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_834 item 2
+      Original: 'Magnetventil 2-3'
+  - index: 779
+    type: string
+    value: Elektrozawor sprzegla przemiennika
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_834 item 3
+      Original: 'Magnetventil Wandlerkupplung'
+  - index: 783
+    type: string
+    value: Elektrozawor shift lock
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_834 item 4
+      Original: 'Magnetventil Shift Lock'
+  - index: 787
+    type: string
+    value: Elektrozawor 3-2
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_ventile_834 item 5
+      Original: 'Magnetventil 3-2'
+  - index: 807
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_732
+      Original: 'Sonstige'
+  - index: 826
+    type: string
+    value: Zestaw wskaznikow
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_732 item 6
+      Original: 'Instrumentenkombi'
+  - index: 845
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_922
+      Original: 'Sonstige'
+  - index: 868
+    type: string
+    value: Zestaw wskaznikow
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_922 item 6
+      Original: 'Instrumentenkombi'
+  - index: 887
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_8XX
+      Original: 'Sonstige'
+  - index: 904
+    type: string
+    value: Zestaw wskaznikow
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_8XX item 5
+      Original: 'Instrumentenkombi'
+  - index: 927
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_832_M
+      Original: 'Sonstige'
+  - index: 943
+    type: string
+    value: Zestaw wskaznikow
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_832_M item 5
+      Original: 'Instrumentenkombi'
+  - index: 965
+    type: string
+    value: EDS itp.
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_8600
+      Original: 'EDS usw.'
+  - index: 987
+    type: string
+    value: Zestaw wskaznikow dzwignia wyboru
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_8600 item 6
+      Original: 'Instrumentenkombi-Wählhebel'
+  - index: 991
+    type: string
+    value: Zestaw wskaznikow program
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_8600 item 7
+      Original: 'Instrumentenkombi-Programm'
+  - index: 995
+    type: string
+    value: Wskaznik usterki
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_8600 item 8
+      Original: 'Störanzeige'
+  - index: 1006
+    type: string
+    value: EDS itp.
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_86023
+      Original: 'EDS usw.'
+  - index: 1029
+    type: string
+    value: Zestaw wskaznikow dzwignia wyboru
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_86023 item 6
+      Original: 'Instrumentenkombi-Wählhebel'
+  - index: 1033
+    type: string
+    value: Zestaw wskaznikow program
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_86023 item 7
+      Original: 'Instrumentenkombi-Programm'
+  - index: 1037
+    type: string
+    value: Wskaznik usterki
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_86023 item 8
+      Original: 'Störanzeige'
+  - index: 1048
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_834
+      Original: 'Sonstige'
+  - index: 1061
+    type: string
+    value: Ingerencja w silnik
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_834 item 4
+      Original: 'Motoreingriff'
+  - index: 1065
+    type: string
+    value: Zestaw wskaznikow/swiatlo cofania
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_834 item 5
+      Original: 'Instrumentenkombi/Rückfahrlicht'
+  - index: 1088
+    type: string
+    value: EDS itp.
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonstige_20
+      Original: 'EDS usw.'
+  - index: 1108
+    type: string
+    value: Zestaw wskaznikow dzwignia wyboru
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_20 item 6
+      Original: 'Instrumentenkombi-Wählhebel'
+  - index: 1112
+    type: string
+    value: Zestaw wskaznikow program
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_20 item 7
+      Original: 'Instrumentenkombi-Programm'
+  - index: 1116
+    type: string
+    value: Wskaznik usterki
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_sonstige_20 item 8
+      Original: 'Störanzeige'
+  - index: 1127
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher
+      Original: 'Speicher lesen'
+  - index: 1179
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher_860
+      Original: 'Speicher lesen'
+  - index: 1240
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher_20
+      Original: 'Speicher lesen'
+  - index: 1281
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher_834
+      Original: 'Speicher lesen'
+  - index: 1333
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 1349
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 1364
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 1374
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 1394
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 1399
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1406
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 1411
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1416
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1421
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 1426
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 1431
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1436
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1441
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 1446
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1451
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1456
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1461
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 1466
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 1480
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 1494
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 1508
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 1522
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 1536
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 1550
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 1564
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 1579
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 1593
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 1609
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 1626
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 1643
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 1660
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1677
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1694
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1704
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1728
+    type: string
+    value: Indeks zmian
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Aenderungsindex'
+  - index: 1743
+    type: string
+    value: Numer produkcyjny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Produktionsnummer'
+  - index: 1758
+    type: string
+    value: Dane kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierdaten'
+  - index: 1774
+    type: string
+    value: Numer nadwozia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fahrgestellnummer'
+  - index: 1789
+    type: string
+    value: Data wytworzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Fertigungsdatum'
+  - index: 1804
+    type: string
+    value: Indeks zmian
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Änderungsindex'
+  - index: 1819
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Softwarenummer'
+  - index: 1834
+    type: string
+    value: Numer homologacji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Behördennummer'
+  - index: 1849
+    type: string
+    value: Numer montazowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Zus.-Baunummer'
+  - index: 1864
+    type: string
+    value: Adres bazowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Basisadresse'
+  - index: 1879
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 1891
+    type: string
+    value: < F1 >  Odczyt RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F1 >  RAM lesen'
+  - index: 1896
+    type: string
+    value: < F2 >  Odczyt ROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F2 >  ROM lesen'
+  - index: 1901
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1906
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '< F10>  Zurück'
+  - index: 1911
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1916
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860
+      Original: 'Speicher lesen'
+  - index: 1928
+    type: string
+    value: < F1 >  Odczyt RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F1 >  RAM lesen'
+  - index: 1933
+    type: string
+    value: < F2 >  Odczyt ROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F2 >  ROM lesen'
+  - index: 1938
+    type: string
+    value: < F3 >  Odczyt adaptacji 80
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F3 >  Adaptionswerte 80 lesen'
+  - index: 1943
+    type: string
+    value: < F4 >  Odczyt adaptacji 81
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F4 >  Adaptionswerte 81 lesen'
+  - index: 1948
+    type: string
+    value: < F5 >  Odczyt adaptacji 82
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F5 >  Adaptionswerte 82 lesen'
+  - index: 1953
+    type: string
+    value: < F7 >  Odczyt adaptacji 84
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F7 >  Adaptionswerte 84 lesen'
+  - index: 1958
+    type: string
+    value: < F8 >  Odczyt adaptacji 85
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F8 >  Adaptionswerte 85 lesen'
+  - index: 1963
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1968
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '< F10>  Zurück'
+  - index: 1973
+    type: string
+    value: <Shift> + < F1>  Odczyt adaptacji 86
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '<Shift> + < F1>  Adaptionswerte 86 lesen'
+  - index: 1978
+    type: string
+    value: <Shift> + < F2>  Odczyt adaptacji 87
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '<Shift> + < F2>  Adaptionswerte 87 lesen'
+  - index: 1983
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_860 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1988
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20
+      Original: 'Speicher lesen'
+  - index: 2000
+    type: string
+    value: < F1 >  Odczyt RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '< F1 >  RAM lesen'
+  - index: 2005
+    type: string
+    value: < F3 >  Odczyt adaptacji 80
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '< F3 >  Adaptionswerte 80 lesen'
+  - index: 2010
+    type: string
+    value: < F4 >  Odczyt adaptacji 81
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '< F4 >  Adaptionswerte 81 lesen'
+  - index: 2015
+    type: string
+    value: < F5 >  Odczyt adaptacji 82
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '< F5 >  Adaptionswerte 82 lesen'
+  - index: 2020
+    type: string
+    value: < F6 >  Odczyt adaptacji 83
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '< F6 >  Adaptionswerte 83 lesen'
+  - index: 2025
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2030
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '< F10>  Zurück'
+  - index: 2035
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_20 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2040
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_834
+      Original: 'Speicher lesen'
+  - index: 2052
+    type: string
+    value: < F1 >  Odczyt RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_834 line 0
+      Original: '< F1 >  RAM lesen'
+  - index: 2057
+    type: string
+    value: < F2 >  Odczyt ROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_834 line 0
+      Original: '< F2 >  ROM lesen'
+  - index: 2062
+    type: string
+    value: < F3 >  Odczyt adaptacji 80
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_834 line 0
+      Original: '< F3 >  Adaptionswerte 80 lesen'
+  - index: 2067
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_834 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2072
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_834 line 0
+      Original: '< F10>  Zurück'
+  - index: 2077
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_834 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2082
+    type: string
+    value: Odczyt RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram
+      Original: 'RAM lesen'
+  - index: 2100
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram line 0
+      Original: 'Startadresse'
+  - index: 2114
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram line 0
+      Original: 'Anzahl'
+  - index: 2128
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram line 0
+      Original: 'Daten'
+  - index: 2147
+    type: string
+    value: Odczyt ROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom
+      Original: 'ROM lesen'
+  - index: 2165
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Startadresse'
+  - index: 2179
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Anzahl'
+  - index: 2193
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Daten'
+  - index: 2212
+    type: string
+    value: Odczyt adaptacji 80
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt80
+      Original: 'Adaptionswerte 80 lesen'
+  - index: 2230
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt80 line 0
+      Original: 'Daten'
+  - index: 2250
+    type: string
+    value: Odczyt adaptacji 81
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt81
+      Original: 'Adaptionswerte 81 lesen'
+  - index: 2268
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt81 line 0
+      Original: 'Daten'
+  - index: 2288
+    type: string
+    value: Odczyt adaptacji 82
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt82
+      Original: 'Adaptionswerte 82 lesen'
+  - index: 2306
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt82 line 0
+      Original: 'Daten'
+  - index: 2326
+    type: string
+    value: Odczyt adaptacji 83
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt83
+      Original: 'Adaptionswerte 83 lesen'
+  - index: 2344
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt83 line 0
+      Original: 'Daten'
+  - index: 2364
+    type: string
+    value: Odczyt adaptacji 84
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt84
+      Original: 'Adaptionswerte 84 lesen'
+  - index: 2382
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt84 line 0
+      Original: 'Daten'
+  - index: 2402
+    type: string
+    value: Odczyt adaptacji 85
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt85
+      Original: 'Adaptionswerte 85 lesen'
+  - index: 2420
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt85 line 0
+      Original: 'Daten'
+  - index: 2440
+    type: string
+    value: Odczyt adaptacji 86
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt86
+      Original: 'Adaptionswerte 86 lesen'
+  - index: 2458
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt86 line 0
+      Original: 'Daten'
+  - index: 2478
+    type: string
+    value: Odczyt adaptacji 87
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt87
+      Original: 'Adaptionswerte 87 lesen'
+  - index: 2496
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_adapt87 line 0
+      Original: 'Daten'
+  - index: 2516
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 2528
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 2533
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 2538
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 2543
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 2548
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2553
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 2565
+    type: string
+    value: "< F1 >  Przelaczniki "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Schalter '
+  - index: 2570
+    type: string
+    value: < F2 >  Przewody L1-L4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Leitungen L1-L4'
+  - index: 2575
+    type: string
+    value: < F3 >  Elektrozawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Magnetventile'
+  - index: 2580
+    type: string
+    value: < F4 >  Stany wewnetrzne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Interne Stati'
+  - index: 2585
+    type: string
+    value: < F5 >  Stany zmiany biegow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Schaltungszustände'
+  - index: 2590
+    type: string
+    value: < F6 >  Ustawienia systemu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F6 >  Systemstellungen'
+  - index: 2595
+    type: string
+    value: < F7 >  Wartosci analogowe 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F7 >  Analogwerte 1'
+  - index: 2600
+    type: string
+    value: <Shift> + < F7 >  Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F7 >  Analogwerte 2'
+  - index: 2605
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2610
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2615
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2620
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Zurück'
+  - index: 2625
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2630
+    type: string
+    value: "Przelacznik "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_schalter
+      Original: 'Schalter '
+  - index: 2649
+    type: string
+    value: Wylacznik swiatel stopu
+    notes: |-
+      usage: ui — text#2 — in screen s_schalter line 0
+      Original: 'Bremslichtschalter'
+  - index: 2653
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_schalter line 0
+      Original: ' EIN  '
+  - index: 2654
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_schalter line 0
+      Original: ' AUS  '
+  - index: 2657
+    type: string
+    value: Przycisk ASC
+    notes: |-
+      usage: ui — text#2 — in screen s_schalter line 0
+      Original: 'ASC-Taster'
+  - index: 2661
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_schalter line 0
+      Original: ' EIN  '
+  - index: 2662
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_schalter line 0
+      Original: ' AUS  '
+  - index: 2665
+    type: string
+    value: Przelacznik kickdown
+    notes: |-
+      usage: ui — text#2 — in screen s_schalter line 0
+      Original: 'Kickdownschalter'
+  - index: 2669
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_schalter line 0
+      Original: ' EIN  '
+  - index: 2670
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_schalter line 0
+      Original: ' AUS  '
+  - index: 2671
+    type: string
+    value: Przewody
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_leitungen
+      Original: 'Leitungen'
+  - index: 2690
+    type: string
+    value: Przewod L1
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Leitung L1'
+  - index: 2694
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_leitungen line 0
+      Original: ' EIN  '
+  - index: 2695
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_leitungen line 0
+      Original: ' AUS  '
+  - index: 2699
+    type: string
+    value: Przewod L3
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Leitung L3'
+  - index: 2703
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_leitungen line 0
+      Original: ' EIN  '
+  - index: 2704
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_leitungen line 0
+      Original: ' AUS  '
+  - index: 2707
+    type: string
+    value: Przewod L2
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Leitung L2'
+  - index: 2711
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_leitungen line 0
+      Original: ' EIN  '
+  - index: 2712
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_leitungen line 0
+      Original: ' AUS  '
+  - index: 2716
+    type: string
+    value: Przewod L4
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Leitung L4'
+  - index: 2720
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_leitungen line 0
+      Original: ' EIN  '
+  - index: 2721
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_leitungen line 0
+      Original: ' AUS  '
+  - index: 2724
+    type: string
+    value: Przewod L3
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Leitung L3'
+  - index: 2728
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_leitungen line 0
+      Original: ' EIN  '
+  - index: 2729
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_leitungen line 0
+      Original: ' AUS  '
+  - index: 2733
+    type: string
+    value: Przewod L5
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Leitung L5'
+  - index: 2737
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_leitungen line 0
+      Original: ' EIN  '
+  - index: 2738
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_leitungen line 0
+      Original: ' AUS  '
+  - index: 2741
+    type: string
+    value: Przewod L4
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Leitung L4'
+  - index: 2745
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_leitungen line 0
+      Original: ' EIN  '
+  - index: 2746
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_leitungen line 0
+      Original: ' AUS  '
+  - index: 2749
+    type: string
+    value: Pozycja dzwigni wyboru
+    notes: |-
+      usage: ui — text#2 — in screen s_leitungen line 0
+      Original: 'Waehlhebelposition'
+  - index: 2755
+    type: string
+    value: Elektrozawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ventile
+      Original: 'Magnetventile'
+  - index: 2774
+    type: string
+    value: Elektrozawor 1
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Magnetventil 1'
+  - index: 2778
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2779
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2782
+    type: string
+    value: Elektrozawor 2
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Magnetventil 2'
+  - index: 2786
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2787
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2790
+    type: string
+    value: Elektrozawor 3
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Magnetventil 3'
+  - index: 2794
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2795
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2804
+    type: string
+    value: Elektrozawor 4
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Magnetventil 4'
+  - index: 2808
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2809
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2817
+    type: string
+    value: Elektrozawor 5
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Magnetventil 5'
+  - index: 2821
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2822
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2829
+    type: string
+    value: Elektrozawor 6
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Magnetventil 6'
+  - index: 2833
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2834
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2838
+    type: string
+    value: Sprzeglo przemiennika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Wandlerkupplung'
+  - index: 2842
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2843
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2846
+    type: string
+    value: Elektrozawor shift lock
+    notes: |-
+      usage: ui — text#2 — in screen s_status_ventile line 0
+      Original: 'Magnetventil Shift Lock'
+  - index: 2850
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ventile line 0
+      Original: ' EIN  '
+  - index: 2851
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ventile line 0
+      Original: ' AUS  '
+  - index: 2852
+    type: string
+    value: Stany wewnetrzne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_interne_stati
+      Original: 'Interne Stati'
+  - index: 2871
+    type: string
+    value: Program awaryjny
+    notes: |-
+      usage: ui — text#2 — in screen s_interne_stati line 0
+      Original: 'Notprogramm'
+  - index: 2875
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_interne_stati line 0
+      Original: ' EIN  '
+  - index: 2876
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_interne_stati line 0
+      Original: ' AUS  '
+  - index: 2879
+    type: string
+    value: Regulacja ASC
+    notes: |-
+      usage: ui — text#2 — in screen s_interne_stati line 0
+      Original: 'ASC-Regelung'
+  - index: 2883
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_interne_stati line 0
+      Original: ' EIN  '
+  - index: 2884
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_interne_stati line 0
+      Original: ' AUS  '
+  - index: 2887
+    type: string
+    value: Blad jazdy w zakrecie
+    notes: |-
+      usage: ui — text#2 — in screen s_interne_stati line 0
+      Original: 'Kurvenfahrtfehler'
+  - index: 2891
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_interne_stati line 0
+      Original: ' EIN  '
+  - index: 2892
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_interne_stati line 0
+      Original: ' AUS  '
+  - index: 2893
+    type: string
+    value: Stany zmiany biegow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_schaltungs_zustaende
+      Original: 'Schaltungszustände'
+  - index: 2912
+    type: string
+    value: Zmiana biegu w toku
+    notes: |-
+      usage: ui — text#2 — in screen s_schaltungs_zustaende line 0
+      Original: 'Laufende Schaltung'
+  - index: 2916
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_schaltungs_zustaende line 0
+      Original: ' EIN  '
+  - index: 2917
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_schaltungs_zustaende line 0
+      Original: ' AUS  '
+  - index: 2920
+    type: string
+    value: Wlaczanie biegu
+    notes: |-
+      usage: ui — text#2 — in screen s_schaltungs_zustaende line 0
+      Original: 'Gang einlegen'
+  - index: 2924
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_schaltungs_zustaende line 0
+      Original: ' EIN  '
+  - index: 2925
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_schaltungs_zustaende line 0
+      Original: ' AUS  '
+  - index: 2928
+    type: string
+    value: Zmiana w gore
+    notes: |-
+      usage: ui — text#2 — in screen s_schaltungs_zustaende line 0
+      Original: 'Hochschaltung'
+  - index: 2932
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_schaltungs_zustaende line 0
+      Original: ' EIN  '
+  - index: 2933
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_schaltungs_zustaende line 0
+      Original: ' AUS  '
+  - index: 2936
+    type: string
+    value: Zmiana w dol
+    notes: |-
+      usage: ui — text#2 — in screen s_schaltungs_zustaende line 0
+      Original: 'Rückschaltung'
+  - index: 2940
+    type: string
+    value: " WL  "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_schaltungs_zustaende line 0
+      Original: ' EIN  '
+  - index: 2941
+    type: string
+    value: " WYL  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_schaltungs_zustaende line 0
+      Original: ' AUS  '
+  - index: 2942
+    type: string
+    value: Ustawienia systemu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_system_stellungen
+      Original: 'Systemstellungen'
+  - index: 2961
+    type: string
+    value: Pozycja przycisku programu
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'Stellung Programmtaster'
+  - index: 2970
+    type: string
+    value: Status systemu tempomatu
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'FGR-System-Status'
+  - index: 2979
+    type: string
+    value: Zaadaptowany program jazdy
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'adaptiertes Fahrprogramm'
+  - index: 2987
+    type: string
+    value: Wlaczony bieg
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'eingelegter Gang'
+  - index: 2995
+    type: string
+    value: . bieg
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: '. Gang'
+  - index: 2998
+    type: string
+    value: Ostatni program zmiany biegow
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'letztes Schaltprogramm'
+  - index: 3006
+    type: string
+    value: Aktualny program zmiany biegow
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'aktuelles Schaltprogramm'
+  - index: 3015
+    type: string
+    value: Tryb programu (przelacznik wyboru)
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'Programm-Modus (Wahlschalter)'
+  - index: 3024
+    type: string
+    value: Interfejs zestawu wsk.
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'Kombischnittstelle'
+  - index: 3033
+    type: string
+    value: Przelacznik skrzyni biegow
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'Getriebeschalter'
+  - index: 3042
+    type: string
+    value: Shift lock zamontowany
+    notes: |-
+      usage: ui — text#2 — in screen s_system_stellungen line 0
+      Original: 'Shift-Lock verbaut'
+  - index: 3046
+    type: string
+    value: " TAK   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_system_stellungen line 0
+      Original: ' JA   '
+  - index: 3047
+    type: string
+    value: " NIE "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_system_stellungen line 0
+      Original: ' NEIN '
+  - index: 3048
+    type: string
+    value: Wartosci analogowe 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_analog_1
+      Original: 'Analogwerte 1'
+  - index: 3066
+    type: string
+    value: "Obroty silnika "
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 0
+      Original: 'Motordrehzahl '
+  - index: 3069
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 0
+      Original: '[1/min]'
+  - index: 3081
+    type: string
+    value: Obroty wyjsciowe
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 0
+      Original: 'Abtriebsdrehzahl'
+  - index: 3084
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 0
+      Original: '[1/min]'
+  - index: 3102
+    type: string
+    value: Obroty jarzma
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 1
+      Original: 'Stegdrehzahl'
+  - index: 3105
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 1
+      Original: '[1/min]'
+  - index: 3124
+    type: string
+    value: Obroty turbiny
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 1
+      Original: 'Turbinendrehzahl'
+  - index: 3127
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 1
+      Original: '[1/min]'
+  - index: 3140
+    type: string
+    value: Obroty turbiny
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 1
+      Original: 'Turbinendrehzahl'
+  - index: 3143
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 1
+      Original: '[1/min]'
+  - index: 3157
+    type: string
+    value: Kat przepustnicy
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 2
+      Original: 'Drosselklappenwinkel'
+  - index: 3177
+    type: string
+    value: Sygnal obciazenia
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 3
+      Original: 'Lastsignal'
+  - index: 3193
+    type: string
+    value: Starzenie oleju
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 3
+      Original: 'Ölalterung'
+  - index: 3210
+    type: string
+    value: Temperatura silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 4
+      Original: 'Motortemperatur'
+  - index: 3213
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 4
+      Original: '[Grad C]'
+  - index: 3225
+    type: string
+    value: Temperatura skrzyni biegow
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 4
+      Original: 'Getriebetemperatur'
+  - index: 3228
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_analog_1 line 4
+      Original: '[Grad C]'
+  - index: 3238
+    type: string
+    value: Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ana2_732_832_851
+      Original: 'Analogwerte 2'
+  - index: 3256
+    type: string
+    value: Predkosc kola LP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 0
+      Original: 'Raddrehzahl VL'
+  - index: 3259
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 0
+      Original: '[1/min]'
+  - index: 3271
+    type: string
+    value: Predkosc kola PP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 0
+      Original: 'Raddrehzahl VR'
+  - index: 3274
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 0
+      Original: '[1/min]'
+  - index: 3288
+    type: string
+    value: Predkosc kola LT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 1
+      Original: 'Raddrehzahl HL'
+  - index: 3291
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 1
+      Original: '[1/min]'
+  - index: 3303
+    type: string
+    value: Predkosc kola PT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 1
+      Original: 'Raddrehzahl HR'
+  - index: 3306
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 1
+      Original: '[1/min]'
+  - index: 3320
+    type: string
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 2
+      Original: 'Elektrischer Drucksteller EDS 1'
+  - index: 3337
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 3
+      Original: 'Batteriespannung'
+  - index: 3340
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_732_832_851 line 3
+      Original: '[Volt]'
+  - index: 3350
+    type: string
+    value: Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ana2_836
+      Original: 'Analogwerte 2'
+  - index: 3368
+    type: string
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_836 line 0
+      Original: 'Elektrischer Drucksteller EDS 1'
+  - index: 3385
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_836 line 1
+      Original: 'Batteriespannung'
+  - index: 3388
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_836 line 1
+      Original: '[Volt]'
+  - index: 3398
+    type: string
+    value: Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ana2_834
+      Original: 'Analogwerte 2'
+  - index: 3416
+    type: string
+    value: Predkosc kola LP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 0
+      Original: 'Raddrehzahl VL'
+  - index: 3436
+    type: string
+    value: Predkosc kola PP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 0
+      Original: 'Raddrehzahl VR'
+  - index: 3458
+    type: string
+    value: Predkosc kola LT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 1
+      Original: 'Raddrehzahl HL'
+  - index: 3478
+    type: string
+    value: Predkosc kola PT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 1
+      Original: 'Raddrehzahl HR'
+  - index: 3500
+    type: string
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 2
+      Original: 'Elektrischer Drucksteller EDS 1'
+  - index: 3515
+    type: string
+    value: Elektryczny regulator cisnienia EDS 5
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 2
+      Original: 'Elektrischer Drucksteller EDS 5'
+  - index: 3532
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 3
+      Original: 'Batteriespannung'
+  - index: 3535
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_834 line 3
+      Original: '[Volt]'
+  - index: 3545
+    type: string
+    value: Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ana2_870
+      Original: 'Analogwerte 2'
+  - index: 3563
+    type: string
+    value: Predkosc kola LP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 0
+      Original: 'Raddrehzahl VL'
+  - index: 3566
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 0
+      Original: '[1/min]'
+  - index: 3578
+    type: string
+    value: Predkosc kola PP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 0
+      Original: 'Raddrehzahl VR'
+  - index: 3581
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 0
+      Original: '[1/min]'
+  - index: 3595
+    type: string
+    value: Predkosc kola LT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 1
+      Original: 'Raddrehzahl HL'
+  - index: 3598
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 1
+      Original: '[1/min]'
+  - index: 3610
+    type: string
+    value: Predkosc kola PT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 1
+      Original: 'Raddrehzahl HR'
+  - index: 3613
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 1
+      Original: '[1/min]'
+  - index: 3627
+    type: string
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 2
+      Original: 'Elektrischer Drucksteller EDS 1'
+  - index: 3642
+    type: string
+    value: Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 2
+      Original: 'Elektrischer Drucksteller EDS 4'
+  - index: 3659
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 3
+      Original: 'Batteriespannung'
+  - index: 3662
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_870 line 3
+      Original: '[Volt]'
+  - index: 3672
+    type: string
+    value: Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ana2_922
+      Original: 'Analogwerte 2'
+  - index: 3690
+    type: string
+    value: Predkosc kola LP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 0
+      Original: 'Raddrehzahl VL'
+  - index: 3693
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 0
+      Original: '[1/min]'
+  - index: 3705
+    type: string
+    value: Predkosc kola PP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 0
+      Original: 'Raddrehzahl VR'
+  - index: 3708
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 0
+      Original: '[1/min]'
+  - index: 3722
+    type: string
+    value: Predkosc kola LT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 1
+      Original: 'Raddrehzahl HL'
+  - index: 3725
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 1
+      Original: '[1/min]'
+  - index: 3737
+    type: string
+    value: Predkosc kola PT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 1
+      Original: 'Raddrehzahl HR'
+  - index: 3740
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 1
+      Original: '[1/min]'
+  - index: 3754
+    type: string
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 2
+      Original: 'Elektrischer Drucksteller EDS 1'
+  - index: 3769
+    type: string
+    value: Elektryczny regulator cisnienia EDS 2
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 2
+      Original: 'Elektrischer Drucksteller EDS 2'
+  - index: 3786
+    type: string
+    value: Elektryczny regulator cisnienia EDS 3
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 3
+      Original: 'Elektrischer Drucksteller EDS 3'
+  - index: 3801
+    type: string
+    value: Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 3
+      Original: 'Elektrischer Drucksteller EDS 4'
+  - index: 3818
+    type: string
+    value: Elektryczny regulator cisnienia EDS 5
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 4
+      Original: 'Elektrischer Drucksteller EDS 5'
+  - index: 3833
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 4
+      Original: 'Batteriespannung'
+  - index: 3836
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_922 line 4
+      Original: '[Volt]'
+  - index: 3846
+    type: string
+    value: Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ana2_860
+      Original: 'Analogwerte 2'
+  - index: 3864
+    type: string
+    value: Predkosc kola LP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 0
+      Original: 'Raddrehzahl VL'
+  - index: 3867
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 0
+      Original: '[1/min]'
+  - index: 3879
+    type: string
+    value: Predkosc kola PP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 0
+      Original: 'Raddrehzahl VR'
+  - index: 3882
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 0
+      Original: '[1/min]'
+  - index: 3896
+    type: string
+    value: Predkosc kola LT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 1
+      Original: 'Raddrehzahl HL'
+  - index: 3899
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 1
+      Original: '[1/min]'
+  - index: 3911
+    type: string
+    value: Predkosc kola PT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 1
+      Original: 'Raddrehzahl HR'
+  - index: 3914
+    type: string
+    value: "[obr/min]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 1
+      Original: '[1/min]'
+  - index: 3928
+    type: string
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 2
+      Original: 'Elektrischer Drucksteller EDS 1'
+  - index: 3943
+    type: string
+    value: Elektryczny regulator cisnienia EDS 2
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 2
+      Original: 'Elektrischer Drucksteller EDS 2'
+  - index: 3960
+    type: string
+    value: Elektryczny regulator cisnienia EDS 3
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 3
+      Original: 'Elektrischer Drucksteller EDS 3'
+  - index: 3975
+    type: string
+    value: Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 3
+      Original: 'Elektrischer Drucksteller EDS 4'
+  - index: 3992
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 4
+      Original: 'Batteriespannung'
+  - index: 3995
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_860 line 4
+      Original: '[Volt]'
+  - index: 4005
+    type: string
+    value: Wartosci analogowe 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ana2_20
+      Original: 'Analogwerte 2'
+  - index: 4023
+    type: string
+    value: Predkosc kola LP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 0
+      Original: 'Raddrehzahl VL'
+  - index: 4038
+    type: string
+    value: Predkosc kola PP
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 0
+      Original: 'Raddrehzahl VR'
+  - index: 4055
+    type: string
+    value: Predkosc kola LT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 1
+      Original: 'Raddrehzahl HL'
+  - index: 4070
+    type: string
+    value: Predkosc kola PT
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 1
+      Original: 'Raddrehzahl HR'
+  - index: 4087
+    type: string
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 2
+      Original: 'Elektrischer Drucksteller EDS 1'
+  - index: 4102
+    type: string
+    value: Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 2
+      Original: 'Elektrischer Drucksteller EDS 4'
+  - index: 4119
+    type: string
+    value: Napiecie akumulatora
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 3
+      Original: 'Batteriespannung'
+  - index: 4122
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_ana2_20 line 3
+      Original: '[Volt]'
+  - index: 4132
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 4144
+    type: string
+    value: < F1 >  Elektrozawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Magnetventile'
+  - index: 4149
+    type: string
+    value: < F2 >  Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Sonstige'
+  - index: 4154
+    type: string
+    value: < F3 >  Reset wartosci adaptacji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Reset Adaptionswerte'
+  - index: 4159
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4164
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 4169
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4174
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732
+      Original: 'Ventile'
+  - index: 4186
+    type: string
+    value: < F1 >  Elektrozawor 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F1 >  Magnetventil 1'
+  - index: 4191
+    type: string
+    value: < F2 >  Elektrozawor 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F2 >  Magnetventil 2'
+  - index: 4196
+    type: string
+    value: < F3 >  Elektrozawor 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F3 >  Magnetventil 3'
+  - index: 4201
+    type: string
+    value: < F4 >  Elektrozawor 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F4 >  Magnetventil 4'
+  - index: 4206
+    type: string
+    value: < F5 >  Elektrozawor 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F5 >  Magnetventil 5'
+  - index: 4211
+    type: string
+    value: < F6 >  Elektrozawor 6
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F6 >  Magnetventil 6'
+  - index: 4216
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4221
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '< F10>  Zurück'
+  - index: 4226
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_732 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4231
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_922
+      Original: 'Ventile'
+  - index: 4243
+    type: string
+    value: < F1 >  Elektrozawor 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_922 line 0
+      Original: '< F1 >  Magnetventil 1'
+  - index: 4248
+    type: string
+    value: < F2 >  Elektrozawor 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_922 line 0
+      Original: '< F2 >  Magnetventil 2'
+  - index: 4253
+    type: string
+    value: < F3 >  Elektrozawor 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_922 line 0
+      Original: '< F3 >  Magnetventil 3'
+  - index: 4258
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_922 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4263
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_922 line 0
+      Original: '< F10>  Zurück'
+  - index: 4268
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_922 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4273
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX
+      Original: 'Ventile'
+  - index: 4285
+    type: string
+    value: < F1 >  Elektrozawor 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F1 >  Magnetventil 1'
+  - index: 4290
+    type: string
+    value: < F2 >  Elektrozawor 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F2 >  Magnetventil 2'
+  - index: 4295
+    type: string
+    value: < F3 >  Elektrozawor 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F3 >  Magnetventil 3'
+  - index: 4300
+    type: string
+    value: < F4 >  Elektrozawor 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F4 >  Magnetventil 4'
+  - index: 4305
+    type: string
+    value: < F5 >  Elektrozawor 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F5 >  Magnetventil 5'
+  - index: 4310
+    type: string
+    value: < F6 >  Elektrozawor shift lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F6 >  Magnetventil Shift Lock'
+  - index: 4315
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4320
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '< F10>  Zurück'
+  - index: 4325
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_8XX line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4330
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M
+      Original: 'Ventile'
+  - index: 4342
+    type: string
+    value: < F1 >  Elektrozawor 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F1 >  Magnetventil 1'
+  - index: 4347
+    type: string
+    value: < F2 >  Elektrozawor 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F2 >  Magnetventil 2'
+  - index: 4352
+    type: string
+    value: < F3 >  Elektrozawor 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F3 >  Magnetventil 3'
+  - index: 4357
+    type: string
+    value: < F4 >  Elektrozawor 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F4 >  Magnetventil 4'
+  - index: 4362
+    type: string
+    value: < F5 >  Elektrozawor 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F5 >  Magnetventil 5'
+  - index: 4367
+    type: string
+    value: < F6 >  Elektrozawor 6 (sprzeglo przemiennika)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F6 >  Magnetventil 6 (Wandlerkupplung)'
+  - index: 4372
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4377
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '< F10>  Zurück'
+  - index: 4382
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_832_M line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4387
+    type: string
+    value: Zawory itp.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20
+      Original: 'Ventile usw.'
+  - index: 4399
+    type: string
+    value: < F1 >  Elektrozawor 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F1 >  Magnetventil 1'
+  - index: 4404
+    type: string
+    value: < F2 >  Elektrozawor 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F2 >  Magnetventil 2'
+  - index: 4409
+    type: string
+    value: < F3 >  Elektrozawor 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F3 >  Magnetventil 3'
+  - index: 4414
+    type: string
+    value: < F4 >  Elektrozawor shift lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F4 >  Magnetventil Shift Lock'
+  - index: 4419
+    type: string
+    value: < F5 >  Ingerencja w silnik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F5 >  Motoreingriff'
+  - index: 4424
+    type: string
+    value: < F6 >  Swiatlo cofania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F6 >  Rückfahrlicht'
+  - index: 4429
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4434
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '< F10>  Zurück'
+  - index: 4439
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_860_20 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4444
+    type: string
+    value: Zawory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834
+      Original: 'Ventile'
+  - index: 4456
+    type: string
+    value: < F1 >  Elektrozawor 1-2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '< F1 >  Magnetventil 1-2'
+  - index: 4461
+    type: string
+    value: < F2 >  Elektrozawor 2-3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '< F2 >  Magnetventil 2-3'
+  - index: 4466
+    type: string
+    value: < F3 >  Elektrozawor sprzegla przemiennika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '< F3 >  Magnetventil Wandlerkupplung'
+  - index: 4471
+    type: string
+    value: < F4 >  Elektrozawor shift lock
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '< F4 >  Magnetventil Shift Lock'
+  - index: 4476
+    type: string
+    value: < F5 >  Elektrozawor 3-2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '< F5 >  Magnetventil 3-2'
+  - index: 4481
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4486
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '< F10>  Zurück'
+  - index: 4491
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ventile_834 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4496
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_732
+      Original: 'Sonstige'
+  - index: 4508
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_732 line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4513
+    type: string
+    value: < F6 >  Zestaw wskaznikow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_732 line 0
+      Original: '< F6 >  Instrumentenkombi'
+  - index: 4528
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_732 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4533
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_732 line 0
+      Original: '< F10>  Zurück'
+  - index: 4538
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_732 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4543
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922
+      Original: 'Sonstige'
+  - index: 4555
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4560
+    type: string
+    value: < F2 >  Elektryczny regulator cisnienia EDS 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F2 >  Elektrischer Drucksteller EDS 2'
+  - index: 4565
+    type: string
+    value: < F3 >  Elektryczny regulator cisnienia EDS 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F3 >  Elektrischer Drucksteller EDS 3'
+  - index: 4570
+    type: string
+    value: < F4 >  Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F4 >  Elektrischer Drucksteller EDS 4'
+  - index: 4575
+    type: string
+    value: < F5 >  Elektryczny regulator cisnienia EDS 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F5 >  Elektrischer Drucksteller EDS 5'
+  - index: 4580
+    type: string
+    value: < F6 >  Zestaw wskaznikow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F6 >  Instrumentenkombi'
+  - index: 4595
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4600
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '< F10>  Zurück'
+  - index: 4605
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_922 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4610
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8XX
+      Original: 'Sonstige'
+  - index: 4622
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8XX line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4627
+    type: string
+    value: < F4 >  Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8XX line 0
+      Original: '< F4 >  Elektrischer Drucksteller EDS 4'
+  - index: 4632
+    type: string
+    value: < F5 >  Zestaw wskaznikow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8XX line 0
+      Original: '< F5 >  Instrumentenkombi'
+  - index: 4652
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8XX line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4657
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8XX line 0
+      Original: '< F10>  Zurück'
+  - index: 4662
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8XX line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4667
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_832_M
+      Original: 'Sonstige'
+  - index: 4679
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_832_M line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4684
+    type: string
+    value: < F5 >  Zestaw wskaznikow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_832_M line 0
+      Original: '< F5 >  Instrumentenkombi'
+  - index: 4699
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_832_M line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4704
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_832_M line 0
+      Original: '< F10>  Zurück'
+  - index: 4709
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_832_M line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4714
+    type: string
+    value: EDS itp.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023
+      Original: 'EDS usw.'
+  - index: 4726
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4731
+    type: string
+    value: < F2 >  Elektryczny regulator cisnienia EDS 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F2 >  Elektrischer Drucksteller EDS 2'
+  - index: 4736
+    type: string
+    value: < F3 >  Elektryczny regulator cisnienia EDS 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F3 >  Elektrischer Drucksteller EDS 3'
+  - index: 4741
+    type: string
+    value: < F4 >  Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F4 >  Elektrischer Drucksteller EDS 4'
+  - index: 4746
+    type: string
+    value: < F5 >  Elektryczny regulator cisnienia EDS 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F5 >  Elektrischer Drucksteller EDS 5'
+  - index: 4751
+    type: string
+    value: < F6 >  Zestaw wskaznikow dzwignia wyboru
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F6 >  Instrumentenkombi-Wählhebel'
+  - index: 4756
+    type: string
+    value: < F7 >  Zestaw wskaznikow program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F7 >  Instrumentenkombi-Programm'
+  - index: 4761
+    type: string
+    value: < F8 >  Wskaznik usterki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F8 >  Störanzeige'
+  - index: 4766
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4771
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '< F10>  Zurück'
+  - index: 4776
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_86023 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4781
+    type: string
+    value: EDS itp.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600
+      Original: 'EDS usw.'
+  - index: 4793
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4798
+    type: string
+    value: < F2 >  Elektryczny regulator cisnienia EDS 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F2 >  Elektrischer Drucksteller EDS 2'
+  - index: 4803
+    type: string
+    value: < F3 >  Elektryczny regulator cisnienia EDS 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F3 >  Elektrischer Drucksteller EDS 3'
+  - index: 4808
+    type: string
+    value: < F4 >  Elektryczny regulator cisnienia EDS 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F4 >  Elektrischer Drucksteller EDS 4'
+  - index: 4813
+    type: string
+    value: < F6 >  Zestaw wskaznikow dzwignia wyboru
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F6 >  Instrumentenkombi-Wählhebel'
+  - index: 4818
+    type: string
+    value: < F7 >  Zestaw wskaznikow program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F7 >  Instrumentenkombi-Programm'
+  - index: 4823
+    type: string
+    value: < F8 >  Wskaznik usterki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F8 >  Störanzeige'
+  - index: 4828
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4833
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '< F10>  Zurück'
+  - index: 4838
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_8600 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4843
+    type: string
+    value: Inne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_834
+      Original: 'Sonstige'
+  - index: 4855
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_834 line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4860
+    type: string
+    value: < F4 >  Ingerencja w silnik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_834 line 0
+      Original: '< F4 >  Motoreingriff'
+  - index: 4865
+    type: string
+    value: < F5 >  Zestaw wskaznikow/swiatlo cofania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_834 line 0
+      Original: '< F5 >  Instrumentenkombi/Rückfahrlicht'
+  - index: 4885
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_834 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4890
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_834 line 0
+      Original: '< F10>  Zurück'
+  - index: 4895
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_834 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4900
+    type: string
+    value: EDS itp.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20
+      Original: 'EDS usw.'
+  - index: 4912
+    type: string
+    value: < F1 >  Elektryczny regulator cisnienia EDS 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '< F1 >  Elektrischer Drucksteller EDS 1'
+  - index: 4917
+    type: string
+    value: < F4 >  Elektryczny regulator cisnienia EDS 4 (WK)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '< F4 >  Elektrischer Drucksteller EDS 4 (WK)'
+  - index: 4922
+    type: string
+    value: < F6 >  Zestaw wskaznikow dzwignia wyboru
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '< F6 >  Instrumentenkombi-Wählhebel'
+  - index: 4927
+    type: string
+    value: < F7 >  Zestaw wskaznikow program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '< F7 >  Instrumentenkombi-Programm'
+  - index: 4932
+    type: string
+    value: < F8 >  Wskaznik usterki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '< F8 >  Störanzeige'
+  - index: 4937
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4942
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '< F10>  Zurück'
+  - index: 4947
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonstige_20 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 4954
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 4962
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 4964
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 4979
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 4980
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 4981
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 4982
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 4984
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 5013
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 5036
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 5037
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 5038
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 5039
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 5040
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 5041
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_nocode
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: " Przelacz. "
+    notes: "Original: ' Schalter '"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: Przewod
+    notes: "Original: 'Leitung'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Zawory
+    notes: "Original: 'Ventile'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Wewn.
+    notes: "Original: 'Intern'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Przelacz.
+    notes: "Original: 'Schalt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 7
+    value: Analog.1
+    notes: "Original: 'Analog1'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 17
+    value: Analog.2
+    notes: "Original: 'Analog2'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Zawory
+    notes: "Original: 'Ventile'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Inne
+    notes: "Original: 'Sonstige'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_ventile_732
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_ventile_732
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ventile_732
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_ventile_922
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_ventile_922
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ventile_922
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_ventile_8XX
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_ventile_8XX
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ventile_8XX
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_ventile_832_M
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_ventile_832_M
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ventile_832_M
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_ventile_860_20
+    slot: 5
+    value: Silnik
+    notes: "Original: 'Motor'"
+  - kind: menu_item
+    parent: m_ventile_860_20
+    slot: 6
+    value: Swiatlo
+    notes: "Original: 'Licht'"
+  - kind: menu_item
+    parent: m_ventile_860_20
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_ventile_860_20
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ventile_860_20
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_ventile_834
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_ventile_834
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ventile_834
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_732
+    slot: 6
+    value: Zestaw
+    notes: "Original: 'Kombi'"
+  - kind: menu_item
+    parent: m_sonstige_732
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_732
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_732
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_922
+    slot: 6
+    value: Zestaw
+    notes: "Original: 'Kombi'"
+  - kind: menu_item
+    parent: m_sonstige_922
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_922
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_922
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_8XX
+    slot: 5
+    value: Zestaw
+    notes: "Original: 'Kombi'"
+  - kind: menu_item
+    parent: m_sonstige_8XX
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_8XX
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_8XX
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_832_M
+    slot: 5
+    value: Zestaw
+    notes: "Original: 'Kombi'"
+  - kind: menu_item
+    parent: m_sonstige_832_M
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_832_M
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_832_M
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_8600
+    slot: 6
+    value: Zest.wyb.
+    notes: "Original: 'Ko-Wähl'"
+  - kind: menu_item
+    parent: m_sonstige_8600
+    slot: 7
+    value: Zest.prog.
+    notes: "Original: 'Ko-Prog'"
+  - kind: menu_item
+    parent: m_sonstige_8600
+    slot: 8
+    value: Usterka
+    notes: "Original: 'Stör'"
+  - kind: menu_item
+    parent: m_sonstige_8600
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_8600
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_8600
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_86023
+    slot: 6
+    value: Zest.wyb.
+    notes: "Original: 'Ko-Wähl'"
+  - kind: menu_item
+    parent: m_sonstige_86023
+    slot: 7
+    value: Zest.prog.
+    notes: "Original: 'Ko-Prog'"
+  - kind: menu_item
+    parent: m_sonstige_86023
+    slot: 8
+    value: Usterka
+    notes: "Original: 'Stör'"
+  - kind: menu_item
+    parent: m_sonstige_86023
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_86023
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_86023
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_834
+    slot: 4
+    value: Silnik
+    notes: "Original: 'Motor'"
+  - kind: menu_item
+    parent: m_sonstige_834
+    slot: 5
+    value: Zest/RFL
+    notes: "Original: 'Kom/RFL'"
+  - kind: menu_item
+    parent: m_sonstige_834
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_834
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_834
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_sonstige_20
+    slot: 6
+    value: Zest.wyb.
+    notes: "Original: 'Ko-Wähl'"
+  - kind: menu_item
+    parent: m_sonstige_20
+    slot: 7
+    value: Zest.prog.
+    notes: "Original: 'Ko-Prog'"
+  - kind: menu_item
+    parent: m_sonstige_20
+    slot: 8
+    value: Usterka
+    notes: "Original: 'Stör'"
+  - kind: menu_item
+    parent: m_sonstige_20
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonstige_20
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonstige_20
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_speicher_860
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher_860
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher_860
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_speicher_20
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher_20
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher_20
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_speicher_834
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher_834
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher_834
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_code
+    slot: 0
+    value: Pole informacji
+    notes: "Original: 'Anwender-Infofeld'"
+  - kind: line
+    parent: s_schalter
+    slot: 0
+    value: "Przelaczniki "
+    notes: "Original: 'Schalter '"
+  - kind: line
+    parent: s_leitungen
+    slot: 0
+    value: Przewody  L1 - L4
+    notes: "Original: 'Leitungen  L1 - L4'"
+  - kind: line
+    parent: s_status_ventile
+    slot: 0
+    value: Elektrozawory
+    notes: "Original: 'Magnetventile'"
+  - kind: line
+    parent: s_interne_stati
+    slot: 0
+    value: statusy wewnetrzne
+    notes: "Original: 'interne Stati'"
+  - kind: line
+    parent: s_schaltungs_zustaende
+    slot: 0
+    value: Stany przelaczenia
+    notes: "Original: 'Schaltungszustände'"
+  - kind: line
+    parent: s_system_stellungen
+    slot: 0
+    value: Polozenia systemu
+    notes: "Original: 'Systemstellungen'"
+  - kind: line
+    parent: s_analog_1
+    slot: 0
+    value: Obroty silnika , obroty wyjsciowe
+    notes: "Original: 'Motordrehzahl , Abtriebsdrehzahl'"
+  - kind: line
+    parent: s_analog_1
+    slot: 1
+    value: Obroty turbiny/jarzma
+    notes: "Original: 'Turbinen-/Stegdrehzahl'"
+  - kind: line
+    parent: s_analog_1
+    slot: 2
+    value: Kat przepustnicy
+    notes: "Original: 'Drosselklappenwinkel'"
+  - kind: line
+    parent: s_analog_1
+    slot: 3
+    value: Sygnal obciazenia/starzenie oleju
+    notes: "Original: 'Lastsignal/Ölalterung'"
+  - kind: line
+    parent: s_analog_1
+    slot: 4
+    value: Temperatura silnika, temperatura skrzyni biegow
+    notes: "Original: 'Motortemperatur, Getriebetemperatur'"
+  - kind: line
+    parent: s_ana2_732_832_851
+    slot: 0
+    value: Predkosc kola LP, predkosc kola PP
+    notes: "Original: 'Raddrehzahl VL, Raddrehzahl VR'"
+  - kind: line
+    parent: s_ana2_732_832_851
+    slot: 1
+    value: Predkosc kola LT, predkosc kola PT
+    notes: "Original: 'Raddrehzahl HL, Raddrehzahl HR'"
+  - kind: line
+    parent: s_ana2_732_832_851
+    slot: 2
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: "Original: 'Elektrischer Drucksteller EDS 1'"
+  - kind: line
+    parent: s_ana2_732_832_851
+    slot: 3
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_ana2_836
+    slot: 0
+    value: Elektryczny regulator cisnienia EDS 1
+    notes: "Original: 'Elektrischer Drucksteller EDS 1'"
+  - kind: line
+    parent: s_ana2_836
+    slot: 1
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_ana2_834
+    slot: 0
+    value: Predkosc kola LP, predkosc kola PP
+    notes: "Original: 'Raddrehzahl VL, Raddrehzahl VR'"
+  - kind: line
+    parent: s_ana2_834
+    slot: 1
+    value: Predkosc kola LT, predkosc kola PT
+    notes: "Original: 'Raddrehzahl HL, Raddrehzahl HR'"
+  - kind: line
+    parent: s_ana2_834
+    slot: 2
+    value: Elektryczny regulator cisnienia EDS 1, elektryczny regulator cisnienia EDS 5
+    notes: "Original: 'Elektrischer Drucksteller EDS 1, Elektrischer Drucksteller EDS 5'"
+  - kind: line
+    parent: s_ana2_834
+    slot: 3
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_ana2_870
+    slot: 0
+    value: Predkosc kola LP, predkosc kola PP
+    notes: "Original: 'Raddrehzahl VL, Raddrehzahl VR'"
+  - kind: line
+    parent: s_ana2_870
+    slot: 1
+    value: Predkosc kola LT, predkosc kola PT
+    notes: "Original: 'Raddrehzahl HL, Raddrehzahl HR'"
+  - kind: line
+    parent: s_ana2_870
+    slot: 2
+    value: Elektryczny regulator cisnienia EDS 1, elektryczny regulator cisnienia EDS 4
+    notes: "Original: 'Elektrischer Drucksteller EDS 1, Elektrischer Drucksteller EDS 4'"
+  - kind: line
+    parent: s_ana2_870
+    slot: 3
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_ana2_922
+    slot: 0
+    value: Predkosc kola LP, predkosc kola PP
+    notes: "Original: 'Raddrehzahl VL, Raddrehzahl VR'"
+  - kind: line
+    parent: s_ana2_922
+    slot: 1
+    value: Predkosc kola LT, predkosc kola PT
+    notes: "Original: 'Raddrehzahl HL, Raddrehzahl HR'"
+  - kind: line
+    parent: s_ana2_922
+    slot: 2
+    value: Elektryczny regulator cisnienia EDS 1, elektryczny regulator cisnienia EDS 2
+    notes: "Original: 'Elektrischer Drucksteller EDS 1, Elektrischer Drucksteller EDS 2'"
+  - kind: line
+    parent: s_ana2_922
+    slot: 3
+    value: Elektryczny regulator cisnienia EDS 3, elektryczny regulator cisnienia EDS 4
+    notes: "Original: 'Elektrischer Drucksteller EDS 3, Elektrischer Drucksteller EDS 4'"
+  - kind: line
+    parent: s_ana2_922
+    slot: 4
+    value: Elektryczny regulator cisnienia EDS 5, napiecie akumulatora
+    notes: "Original: 'Elektrischer Drucksteller EDS 5, Batteriespannung'"
+  - kind: line
+    parent: s_ana2_860
+    slot: 0
+    value: Predkosc kola LP, predkosc kola PP
+    notes: "Original: 'Raddrehzahl VL, Raddrehzahl VR'"
+  - kind: line
+    parent: s_ana2_860
+    slot: 1
+    value: Predkosc kola LT, predkosc kola PT
+    notes: "Original: 'Raddrehzahl HL, Raddrehzahl HR'"
+  - kind: line
+    parent: s_ana2_860
+    slot: 2
+    value: Elektryczny regulator cisnienia EDS 1, elektryczny regulator cisnienia EDS 2
+    notes: "Original: 'Elektrischer Drucksteller EDS 1, Elektrischer Drucksteller EDS 2'"
+  - kind: line
+    parent: s_ana2_860
+    slot: 3
+    value: Elektryczny regulator cisnienia EDS 3, elektryczny regulator cisnienia EDS 4
+    notes: "Original: 'Elektrischer Drucksteller EDS 3, Elektrischer Drucksteller EDS 4'"
+  - kind: line
+    parent: s_ana2_860
+    slot: 4
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"
+  - kind: line
+    parent: s_ana2_20
+    slot: 0
+    value: Predkosc kola LP, predkosc kola PP
+    notes: "Original: 'Raddrehzahl VL, Raddrehzahl VR'"
+  - kind: line
+    parent: s_ana2_20
+    slot: 1
+    value: Predkosc kola LT, predkosc kola PT
+    notes: "Original: 'Raddrehzahl HL, Raddrehzahl HR'"
+  - kind: line
+    parent: s_ana2_20
+    slot: 2
+    value: Elektryczny regulator cisnienia EDS 1, elektryczny regulator cisnienia EDS 4
+    notes: "Original: 'Elektrischer Drucksteller EDS 1, Elektrischer Drucksteller EDS 4'"
+  - kind: line
+    parent: s_ana2_20
+    slot: 3
+    value: Napiecie akumulatora
+    notes: "Original: 'Batteriespannung'"

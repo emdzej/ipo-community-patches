@@ -1,0 +1,654 @@
+inpax_patch_version: 1
+original:
+  name: XENON_R.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: d516f26688478ccf7680d8504c205148c94a64dbabc14e0a02516ff518d2526e
+target_encoding: cp1252
+description: |-
+  English translation of XENON_R.IPO, the INPA script for the E46 xenon headlight control, right: menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:31.677Z
+patches:
+  - index: 154
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 216
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 225
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 228
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 241
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 254
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 257
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 288
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 291
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 304
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 316
+    type: string
+    value: Adaptive values
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_adaptivwerte
+      Original: 'Adaptivwerte'
+  - index: 341
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 357
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 374
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 384
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 413
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 418
+    type: string
+    value: < F3 >  Read test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Pruefstempel lesen'
+  - index: 423
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 428
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 433
+    type: string
+    value: < F6 >  Clear adaptive values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Adaptivwerte löschen'
+  - index: 438
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 443
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 448
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 453
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 458
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 463
+    type: string
+    value: <Shift> + < F9 >  Switch to left side
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F9 >  Wechsel zur linken Seite'
+  - index: 478
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 506
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 520
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 534
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 562
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 576
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 591
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 605
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 621
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 638
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 655
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 672
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 689
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 706
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 723
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 740
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 750
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 774
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 786
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 791
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 796
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 801
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 811
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 827
+    type: string
+    value: Voltages [V]
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Spannungen [Volt]'
+  - index: 832
+    type: string
+    value: Terminal 15
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Klemme 15'
+  - index: 846
+    type: string
+    value: Terminal 56b
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Klemme 56b'
+  - index: 860
+    type: string
+    value: Lamp burning voltage
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Lampenbrennspannung'
+  - index: 874
+    type: string
+    value: Burning voltage stabilised?
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Brennspannung stabilisiert?'
+  - index: 883
+    type: string
+    value: Yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'Ja'
+  - index: 884
+    type: string
+    value: No
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'Nein'
+  - index: 885
+    type: string
+    value: Lamp replaced?
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Lampenwechsel?'
+  - index: 894
+    type: string
+    value: Yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'Ja'
+  - index: 895
+    type: string
+    value: No
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'Nein'
+  - index: 896
+    type: string
+    value: Ignition module replaced?
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Zündmodul gewechselt?'
+  - index: 905
+    type: string
+    value: Yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'Ja'
+  - index: 906
+    type: string
+    value: No
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'Nein'
+  - index: 907
+    type: string
+    value: ECU replaced?
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Steuergerät gewechselt?'
+  - index: 916
+    type: string
+    value: Yes
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'Ja'
+  - index: 917
+    type: string
+    value: No
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'Nein'
+  - index: 920
+    type: string
+    value: Operating values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Betriebswerte'
+  - index: 925
+    type: string
+    value: "Lamp burning time [h]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Lampenbrenndauer [h]:'
+  - index: 938
+    type: string
+    value: "Lamp switch-ons [count]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Lampeneinschaltungen [Anzahl]:'
+  - index: 951
+    type: string
+    value: "System burning time [h]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Systembrenndauer [h]:'
+  - index: 964
+    type: string
+    value: "System switch-ons [count]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Systemeinschaltungen [Anzahl]:'
+  - index: 977
+    type: string
+    value: "Lamp burning voltage new lamp [V]:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Lampenbrennspannung neue Lampe [Volt]:'
+  - index: 990
+    type: string
+    value: Read test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_pruefstempel
+      Original: 'Pruefstempel lesen'
+  - index: 1043
+    type: string
+    value: Clear adaptive values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_adaptivwerte
+      Original: 'Adaptivwerte löschen'
+  - index: 1055
+    type: string
+    value: To clear the adaptive values press the relevant function key
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_adaptivwerte line 0
+      Original: 'Zum Löschen der Adaptivwerte bitte die jeweilige Funktionstaste drücken'
+  - index: 1060
+    type: string
+    value: < F1 >  Lamp has been replaced
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_adaptivwerte line 0
+      Original: '< F1 >  Lampe wurde gewechselt'
+  - index: 1065
+    type: string
+    value: < F2 >  Ignition module has been replaced
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_adaptivwerte line 0
+      Original: '< F2 >  Zündmodul wurde gewechselt'
+  - index: 1070
+    type: string
+    value: < F3 >  ECU has been replaced
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_adaptivwerte line 0
+      Original: '< F3 >  Steuergerät wurde gewechselt'
+  - index: 1075
+    type: string
+    value: < F10>  To main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_adaptivwerte line 0
+      Original: '< F10>  Zum Hauptmenü'
+  - index: 1095
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1097
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1100
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1101
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1102
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1103
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1105
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1129
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1130
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1131
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1132
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1133
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1134
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Test st.
+    notes: "Original: 'Pruefst'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 19
+    value: Toggle
+    notes: "Original: 'Wechsel'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_adaptivwerte
+    slot: 1
+    value: Lamp
+    notes: "Original: 'Lampe'"
+  - kind: menu_item
+    parent: m_adaptivwerte
+    slot: 2
+    value: Ign. mod.
+    notes: "Original: 'Zuendm.'"
+  - kind: menu_item
+    parent: m_adaptivwerte
+    slot: 3
+    value: ECU
+    notes: "Original: 'Steuerg.'"
+  - kind: menu_item
+    parent: m_adaptivwerte
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: Voltages
+    notes: "Original: 'Spannungen'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Operating values
+    notes: "Original: 'Betriebswerte'"
+  - kind: line
+    parent: s_pruefstempel
+    slot: 0
+    value: Test stamp
+    notes: "Original: 'Pruefstempel'"

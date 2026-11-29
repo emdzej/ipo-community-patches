@@ -1,0 +1,2611 @@
+inpax_patch_version: 1
+original:
+  name: RDC.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: bdc1ebb366b75d268c0626f83c82c16e8d7bd77a86bdcdd5858083b829fa187e
+target_encoding: cp1252
+description: |-
+  Polish translation of RDC.IPO, the INPA script for the E46 tyre pressure control (RDC): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:17.029Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 146
+    type: string
+    value: BMW TI-433 GUECKER
+    notes: |-
+      usage: ui — ftextout#0 — in function __inpa_startup__
+      Original: 'BMW TI-433 GÜCKER'
+  - index: 170
+    type: string
+    value: przednie lewe
+    notes: |-
+      usage: ui — text#2 — in function __inpa_startup__
+      Original: 'vorne links'
+  - index: 171
+    type: string
+    value: przednie prawe
+    notes: |-
+      usage: ui — text#2 — in function __inpa_startup__
+      Original: 'vorne rechts'
+  - index: 172
+    type: string
+    value: tylne lewe
+    notes: |-
+      usage: ui — text#2 — in function __inpa_startup__
+      Original: 'hinten links'
+  - index: 173
+    type: string
+    value: tylne prawe
+    notes: |-
+      usage: ui — text#2 — in function __inpa_startup__
+      Original: 'hinten rechts'
+  - index: 175
+    type: string
+    value: nieznany
+    notes: |-
+      usage: ui — text#2 — in function __inpa_startup__
+      Original: 'unbekannt'
+  - index: 200
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 228
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — inputhex#1 — in menu m_main item 7
+      Original: 'Speicher lesen'
+  - index: 273
+    type: string
+    value: Niedostepne w '\inpa\sgdat'
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_main item 15
+      Original: "Nicht verfügbar in '\\inpa\\sgdat'"
+  - index: 286
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 295
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 298
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 311
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 324
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 327
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 358
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 361
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 374
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 386
+    type: string
+    value: Odczyt statusu RDC
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_rdc_status
+      Original: 'RDC-Status lesen'
+  - index: 400
+    type: string
+    value: Stat. kol
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_rdc_status item 2
+      Original: 'Rad-Stat'
+  - index: 401
+    type: string
+    value: Niedostepne przed przypisaniem pozycji wlasnych kol
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_rdc_status item 2
+      Original: 'Nicht verfügbar vor Positionszuordnung der Eigenräder'
+  - index: 405
+    type: string
+    value: Wstepnie wyzerowac obszar telegramow RE (tak/nie) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in menu m_rdc_status item 3
+      Original: 'RE-Telegramm-Bereich mit Null vorlöschen (ja/nein) ?'
+  - index: 407
+    type: string
+    value: tak
+    notes: |-
+      usage: ui — inputdigital#3 — in menu m_rdc_status item 3
+      Original: 'ja'
+  - index: 408
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — inputdigital#4 — in menu m_rdc_status item 3
+      Original: 'nein'
+  - index: 423
+    type: string
+    value: Zapis wartosci kalibracji
+    notes: |-
+      usage: ui — inputint#1 — in menu m_rdc_status item 6
+      Original: 'Abgleichwert schreiben'
+  - index: 424
+    type: string
+    value: "Pozycja kola [LP=1,PP=2,LT=3,PT=4,ZP=5]                "
+    notes: |-
+      usage: ui — inputint#2 — in menu m_rdc_status item 6
+      Original: 'Radposition [VL=1,VR=2,HL=3,HR=4,RR=5]                '
+  - index: 425
+    type: string
+    value: "lub "
+    notes: |-
+      usage: ui — inputint#2 — in menu m_rdc_status item 6
+      Original: 'oder '
+  - index: 426
+    type: string
+    value: "Indeks kola [6=1,..,10=5] "
+    notes: |-
+      usage: ui — inputint#2 — in menu m_rdc_status item 6
+      Original: 'Radindex [6=1,..,10=5] '
+  - index: 436
+    type: string
+    value: Zapis wartosci kalibracji
+    notes: |-
+      usage: ui — inputtext#1 — in menu m_rdc_status item 6
+      Original: 'Abgleichwert schreiben'
+  - index: 437
+    type: string
+    value: "nowy identyfikator kola                                          "
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_rdc_status item 6
+      Original: 'neue Radkennung                                          '
+  - index: 439
+    type: string
+    value: "Wprowadz od '0' do '4294967295' dziesietnie "
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_rdc_status item 6
+      Original: "Eingabe von '0' bis '4294967295' dezimal "
+  - index: 467
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 585
+    type: string
+    value: BLAD
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_steuern item 8
+      Original: 'FEHLER'
+  - index: 586
+    type: string
+    value: "Inkrementacja stempla kontrolnego nieudana -> "
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_steuern item 8
+      Original: 'Prüfstempelinkrementierung fehlgeschlagen -> '
+  - index: 587
+    type: string
+    value: Dane sterujace nie zostana zapisane
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_steuern item 8
+      Original: 'Steuer-Daten werden nicht geschrieben'
+  - index: 621
+    type: string
+    value: Tryb uspienia
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 18
+      Original: 'Sleep-Mode'
+  - index: 624
+    type: string
+    value: Tryb uspienia zostal aktywowany!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 18
+      Original: 'Sleep-Mode wurde aktiviert!'
+  - index: 632
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 648
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 667
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 677
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 701
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 706
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 711
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 716
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 721
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 726
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 731
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 736
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 741
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 746
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 752
+    type: string
+    value: <Shift> + < F5 >  Przejscie do INPA programisty
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F5 >  Wechsel zum Entwickler-Inpa'
+  - index: 757
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 762
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 767
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 781
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 795
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 809
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 823
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 837
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 851
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 865
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 880
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 894
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 910
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 936
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 953
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 970
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 987
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 1004
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 1021
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 1038
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 1048
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 1072
+    type: string
+    value: Telegramy RE
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm
+      Original: 'RE-Telegramme'
+  - index: 1087
+    type: string
+    value: Ident.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm
+      Original: 'Kennung'
+  - index: 1092
+    type: string
+    value: Cisnienie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm
+      Original: 'Druck'
+  - index: 1102
+    type: string
+    value: Bat.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm
+      Original: 'Batt'
+  - index: 1112
+    type: string
+    value: Poz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm
+      Original: 'Pos'
+  - index: 1122
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm
+      Original: 'Anzahl'
+  - index: 1217
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 0
+      Original: 'vl   '
+  - index: 1223
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 0
+      Original: 'vr   '
+  - index: 1229
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 0
+      Original: 'hl   '
+  - index: 1235
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 0
+      Original: 'hr   '
+  - index: 1241
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 0
+      Original: 'rr   '
+  - index: 1329
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 1
+      Original: 'vl   '
+  - index: 1335
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 1
+      Original: 'vr   '
+  - index: 1341
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 1
+      Original: 'hl   '
+  - index: 1347
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 1
+      Original: 'hr   '
+  - index: 1353
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 1
+      Original: 'rr   '
+  - index: 1441
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 2
+      Original: 'vl   '
+  - index: 1447
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 2
+      Original: 'vr   '
+  - index: 1453
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 2
+      Original: 'hl   '
+  - index: 1459
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 2
+      Original: 'hr   '
+  - index: 1465
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 2
+      Original: 'rr   '
+  - index: 1553
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 3
+      Original: 'vl   '
+  - index: 1559
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 3
+      Original: 'vr   '
+  - index: 1565
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 3
+      Original: 'hl   '
+  - index: 1571
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 3
+      Original: 'hr   '
+  - index: 1577
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 3
+      Original: 'rr   '
+  - index: 1665
+    type: string
+    value: "lp "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 4
+      Original: 'vl '
+  - index: 1671
+    type: string
+    value: "pp "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 4
+      Original: 'vr '
+  - index: 1677
+    type: string
+    value: "lt "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 4
+      Original: 'hl '
+  - index: 1683
+    type: string
+    value: "pt "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 4
+      Original: 'hr '
+  - index: 1689
+    type: string
+    value: "zp "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_re_telegramm line 4
+      Original: 'rr '
+  - index: 1722
+    type: string
+    value: Wartosci kalibracji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'Abgleichwerte'
+  - index: 1737
+    type: string
+    value: Ident.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'Kennung'
+  - index: 1742
+    type: string
+    value: Poz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'Pos'
+  - index: 1747
+    type: string
+    value: Cisnienie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'Druck'
+  - index: 1757
+    type: string
+    value: Bat.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'Batt'
+  - index: 1767
+    type: string
+    value: Zadana
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'Soll'
+  - index: 1772
+    type: string
+    value: LiczOdb
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'EmpfAnz'
+  - index: 1777
+    type: string
+    value: Wydajn.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen
+      Original: 'Ausbeute'
+  - index: 1847
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 0
+      Original: 'vl   '
+  - index: 1853
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 0
+      Original: 'vr   '
+  - index: 1859
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 0
+      Original: 'hl   '
+  - index: 1865
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 0
+      Original: 'hr   '
+  - index: 1871
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 0
+      Original: 'rr   '
+  - index: 1973
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 1
+      Original: 'vl   '
+  - index: 1979
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 1
+      Original: 'vr   '
+  - index: 1985
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 1
+      Original: 'hl   '
+  - index: 1991
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 1
+      Original: 'hr   '
+  - index: 1997
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 1
+      Original: 'rr   '
+  - index: 2099
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 2
+      Original: 'vl   '
+  - index: 2105
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 2
+      Original: 'vr   '
+  - index: 2111
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 2
+      Original: 'hl   '
+  - index: 2117
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 2
+      Original: 'hr   '
+  - index: 2123
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 2
+      Original: 'rr   '
+  - index: 2225
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 3
+      Original: 'vl   '
+  - index: 2231
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 3
+      Original: 'vr   '
+  - index: 2237
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 3
+      Original: 'hl   '
+  - index: 2243
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 3
+      Original: 'hr   '
+  - index: 2249
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 3
+      Original: 'rr   '
+  - index: 2351
+    type: string
+    value: "lp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 4
+      Original: 'vl   '
+  - index: 2357
+    type: string
+    value: "pp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 4
+      Original: 'vr   '
+  - index: 2363
+    type: string
+    value: "lt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 4
+      Original: 'hl   '
+  - index: 2369
+    type: string
+    value: "pt   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 4
+      Original: 'hr   '
+  - index: 2375
+    type: string
+    value: "zp   "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleichwert_lesen line 4
+      Original: 'rr   '
+  - index: 2454
+    type: string
+    value: Kodowanie RDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung RDC'
+  - index: 2470
+    type: string
+    value: Liczba anten
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Anzahl Antennen'
+  - index: 2487
+    type: string
+    value: Liczba zamontowanych elektronik kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Anzahl Radelektroniken verbaut'
+  - index: 2504
+    type: string
+    value: Liczba monitorowanych kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Anzahl Räder überwacht'
+  - index: 2521
+    type: string
+    value: Telegramy RE do wlasnego kola
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'RE-Telegramme bis Eigenrad'
+  - index: 2538
+    type: string
+    value: Offset do cisnienia minimalnego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Offset auf Mindestdruck'
+  - index: 2562
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 2574
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 2579
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 2584
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 2589
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 2594
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2599
+    type: string
+    value: Odczyt statusu RDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'RDC-Status lesen'
+  - index: 2611
+    type: string
+    value: < F1 >  Status I/O
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  I/O-Status'
+  - index: 2616
+    type: string
+    value: < F2 >  Status kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Radstatus'
+  - index: 2621
+    type: string
+    value: < F3 >  Tel. RE RESET
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  RE-Tel. RESET'
+  - index: 2626
+    type: string
+    value: < F4 >  Tel. RE
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  RE-Tel.'
+  - index: 2631
+    type: string
+    value: < F5 >  Odczyt wartosci kalibracji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Abgleichwert lesen'
+  - index: 2636
+    type: string
+    value: < F6 >  Zapis wartosci kalibracji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F6 >  Abgleichwert schreiben'
+  - index: 2641
+    type: string
+    value: < F7 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F7 >  Steuern'
+  - index: 2646
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2651
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2656
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Ende'
+  - index: 2661
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2666
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2671
+    type: string
+    value: Odczyt statusu I/O
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_io
+      Original: 'I/O-Status lesen'
+  - index: 2688
+    type: string
+    value: System aktywny
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'System aktiv'
+  - index: 2692
+    type: string
+    value: "tak      "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ja      '
+  - index: 2693
+    type: string
+    value: "nie   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'nein   '
+  - index: 2695
+    type: string
+    value: Kalib.zadanie
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'Kalib.Request'
+  - index: 2699
+    type: string
+    value: "tak      "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ja      '
+  - index: 2700
+    type: string
+    value: "nie   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'nein   '
+  - index: 2702
+    type: string
+    value: Kalib.timeout
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'Kalib.TimOut'
+  - index: 2706
+    type: string
+    value: "tak      "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ja      '
+  - index: 2707
+    type: string
+    value: "nie   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'nein   '
+  - index: 2709
+    type: string
+    value: Kalib.cisn.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'Kalib.Druck'
+  - index: 2713
+    type: string
+    value: nieprawdop.
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'unplaus.'
+  - index: 2716
+    type: string
+    value: Zakl. HF
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'HF-überd.'
+  - index: 2720
+    type: string
+    value: "aktywny   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'aktiv   '
+  - index: 2721
+    type: string
+    value: "wyl.    "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'aus    '
+  - index: 2723
+    type: string
+    value: Zakl. HF 2km
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'HF-überd. 2km'
+  - index: 2727
+    type: string
+    value: "aktywny   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'aktiv   '
+  - index: 2728
+    type: string
+    value: "wyl.    "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'aus    '
+  - index: 2730
+    type: string
+    value: KL15 bezposr.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'KL15 direkt'
+  - index: 2734
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ein   '
+  - index: 2735
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'aus   '
+  - index: 2741
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ein   '
+  - index: 2742
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'aus   '
+  - index: 2744
+    type: string
+    value: "KB: silnik"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'KB: Motor'
+  - index: 2748
+    type: string
+    value: "trwa "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'läuft '
+  - index: 2749
+    type: string
+    value: "stoi "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'steht '
+  - index: 2751
+    type: string
+    value: PRZYCISK KAL.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'KAL-TASTER'
+  - index: 2755
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ein   '
+  - index: 2756
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'aus   '
+  - index: 2758
+    type: string
+    value: DWA feedback
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'DWA-FeedBack'
+  - index: 2762
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ein   '
+  - index: 2763
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'aus   '
+  - index: 2765
+    type: string
+    value: Wyjscie DWA
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'DWA-Ausgang'
+  - index: 2769
+    type: string
+    value: "wl.   "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ein   '
+  - index: 2770
+    type: string
+    value: "wyl.   "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'aus   '
+  - index: 2772
+    type: string
+    value: "KB: pojazd"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'KB: Fahrzeug'
+  - index: 2776
+    type: string
+    value: "jedzie "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'fährt '
+  - index: 2777
+    type: string
+    value: "stoi "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'steht '
+  - index: 2779
+    type: string
+    value: wszystkie wlasne kola
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'alle Eigenräder'
+  - index: 2783
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ja    '
+  - index: 2784
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'nein'
+  - index: 2786
+    type: string
+    value: wszystkie przypisane
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'alle zugeordnet'
+  - index: 2790
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ja    '
+  - index: 2791
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'nein'
+  - index: 2793
+    type: string
+    value: wszystkie potwierdzone
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'alle bestätigt'
+  - index: 2797
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ja    '
+  - index: 2798
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'nein'
+  - index: 2800
+    type: string
+    value: Przypis.timeout
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'Zuordng.TimOut'
+  - index: 2804
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 0
+      Original: 'ja    '
+  - index: 2805
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 0
+      Original: 'nein'
+  - index: 2811
+    type: string
+    value: Pozostaly czas
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 0
+      Original: 'Restzeit'
+  - index: 2821
+    type: string
+    value: Cisnienie w oponie w [bar]
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 1
+      Original: 'Reifendruck in [bar]'
+  - index: 2884
+    type: string
+    value: Tryb prod.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 2
+      Original: 'Bandmode'
+  - index: 2888
+    type: string
+    value: "wl.      "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 2
+      Original: 'ein      '
+  - index: 2889
+    type: string
+    value: "wyl.    "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 2
+      Original: 'aus    '
+  - index: 2891
+    type: string
+    value: AUTO wlasne kolo
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 2
+      Original: 'AUTO Eigenrad'
+  - index: 2895
+    type: string
+    value: "wl.      "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 2
+      Original: 'ein      '
+  - index: 2896
+    type: string
+    value: "wyl.    "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 2
+      Original: 'aus    '
+  - index: 2898
+    type: string
+    value: Run wlasne kolo
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 2
+      Original: 'Run Eigenrad'
+  - index: 2902
+    type: string
+    value: "aktywny    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 2
+      Original: 'aktiv    '
+  - index: 2903
+    type: string
+    value: nieaktywny
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 2
+      Original: 'inaktiv'
+  - index: 2905
+    type: string
+    value: Timeout wl. kola
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 2
+      Original: 'Eig.rad-Timeout'
+  - index: 2909
+    type: string
+    value: "tak       "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 2
+      Original: 'ja       '
+  - index: 2910
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 2
+      Original: 'nein'
+  - index: 2912
+    type: string
+    value: 1 tel. na kolo
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 2
+      Original: '1 Tel. je Rad'
+  - index: 2916
+    type: string
+    value: "tak       "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 2
+      Original: 'ja       '
+  - index: 2917
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 2
+      Original: 'nein'
+  - index: 2919
+    type: string
+    value: za duzo RE.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 2
+      Original: 'zuviele REs.'
+  - index: 2923
+    type: string
+    value: "tak       "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 2
+      Original: 'ja       '
+  - index: 2924
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 2
+      Original: 'nein'
+  - index: 2926
+    type: string
+    value: wszystkie wlasne kola
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 2
+      Original: 'alle Eigenräder'
+  - index: 2930
+    type: string
+    value: "tak       "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 2
+      Original: 'ja       '
+  - index: 2931
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 2
+      Original: 'nein'
+  - index: 2935
+    type: string
+    value: Status KBUS
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'KBUS-Status'
+  - index: 2937
+    type: string
+    value: Zakl. HF.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'HF-überdck.'
+  - index: 2941
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2942
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2944
+    type: string
+    value: sprawdz LP
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'prüfen VL'
+  - index: 2948
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2949
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2951
+    type: string
+    value: sprawdz PP
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'prüfen VR'
+  - index: 2955
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2956
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2958
+    type: string
+    value: sprawdz LT
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'prüfen HL'
+  - index: 2962
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2963
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2965
+    type: string
+    value: sprawdz PT
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'prüfen HR'
+  - index: 2969
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2970
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2972
+    type: string
+    value: RDC nieaktywne
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'RDC inaktiv'
+  - index: 2976
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2977
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2979
+    type: string
+    value: Cisn. ustaw.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'Druck Set'
+  - index: 2983
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2984
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2986
+    type: string
+    value: Przebicie LP
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'Panne VL'
+  - index: 2990
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2991
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 2993
+    type: string
+    value: Przebicie PP
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'Panne VR'
+  - index: 2997
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 2998
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 3000
+    type: string
+    value: Przebicie LT
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'Panne HL'
+  - index: 3004
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 3005
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 3007
+    type: string
+    value: Przebicie PT
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 3
+      Original: 'Panne HR'
+  - index: 3011
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 3
+      Original: 'ja    '
+  - index: 3012
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 3
+      Original: 'nein'
+  - index: 3016
+    type: string
+    value: Sprawdz cisn.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 4
+      Original: 'Druckprüfen'
+  - index: 3018
+    type: string
+    value: Filtr jesienny
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 4
+      Original: 'Herbstfilter'
+  - index: 3022
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3023
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3025
+    type: string
+    value: Kalib.cisn.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 4
+      Original: 'Kalib.Druck'
+  - index: 3029
+    type: string
+    value: nieprawdop.
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'unplaus.'
+  - index: 3035
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3036
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3041
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3042
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3047
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3048
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3053
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3054
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3056
+    type: string
+    value: Sprawdz cisn. latch
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 4
+      Original: 'Druckprüfen Latch'
+  - index: 3058
+    type: string
+    value: Kalib.cisn.
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 4
+      Original: 'Kalib.Druck'
+  - index: 3062
+    type: string
+    value: nieprawdop.
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'unplaus.'
+  - index: 3068
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3069
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3074
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3075
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3080
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3081
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3086
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 4
+      Original: 'ja    '
+  - index: 3087
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 4
+      Original: 'nein'
+  - index: 3091
+    type: string
+    value: Przebicie opony
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 5
+      Original: 'Reifenpanne'
+  - index: 3096
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 5
+      Original: 'ja    '
+  - index: 3097
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 5
+      Original: 'nein'
+  - index: 3102
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 5
+      Original: 'ja    '
+  - index: 3103
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 5
+      Original: 'nein'
+  - index: 3108
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 5
+      Original: 'ja    '
+  - index: 3109
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 5
+      Original: 'nein'
+  - index: 3114
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 5
+      Original: 'ja    '
+  - index: 3115
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 5
+      Original: 'nein'
+  - index: 3120
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 5
+      Original: 'ja    '
+  - index: 3121
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 5
+      Original: 'nein'
+  - index: 3125
+    type: string
+    value: Baterie RE
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 6
+      Original: 'RE-Batterien'
+  - index: 3130
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3131
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3136
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3137
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3142
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3143
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3148
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3149
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3151
+    type: string
+    value: Przegrzanie
+    notes: |-
+      usage: ui — text#2 — in screen s_status_io line 6
+      Original: 'Übertemperatur'
+  - index: 3156
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3157
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3162
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3163
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3168
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3169
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3174
+    type: string
+    value: "tak    "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_io line 6
+      Original: 'ja    '
+  - index: 3175
+    type: string
+    value: nie
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_io line 6
+      Original: 'nein'
+  - index: 3176
+    type: string
+    value: Odczyt statusu kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io
+      Original: 'Rad-Status lesen'
+  - index: 3183
+    type: string
+    value: Komunikaty przebicia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io line 0
+      Original: 'Pannen-Meldungen'
+  - index: 3188
+    type: string
+    value: Komunikaty sprawdzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io line 0
+      Original: 'Prüfen-Meldungen'
+  - index: 3193
+    type: string
+    value: Komunikaty nieaktywnosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io line 0
+      Original: 'Inaktiv-Meldungen'
+  - index: 3205
+    type: string
+    value: Pozycja LP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io line 0
+      Original: 'Position VL'
+  - index: 3212
+    type: string
+    value: Pozycja PP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io line 0
+      Original: 'Position VR'
+  - index: 3219
+    type: string
+    value: Pozycja LT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io line 0
+      Original: 'Position HL'
+  - index: 3226
+    type: string
+    value: Pozycja PT
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rad_io line 0
+      Original: 'Position HR'
+  - index: 3256
+    type: string
+    value: Sterowanie cyfrowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Steuern digital'
+  - index: 3268
+    type: string
+    value: < F1 >  Przycisk kalibracji RDC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  RDC-Kalibriertaster'
+  - index: 3273
+    type: string
+    value: < F2 >  Wyjscie DWA
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  DWA-Ausgang'
+  - index: 3278
+    type: string
+    value: < F3 >  Kalibracja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Kalibrieren'
+  - index: 3283
+    type: string
+    value: < F4 >  Tryb prod.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Bandmode'
+  - index: 3288
+    type: string
+    value: < F5 >  Autom. wlasne kolo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F5 >  Autom. Eigenrad'
+  - index: 3293
+    type: string
+    value: < F6 >  Rozpoznanie wlasnych kol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F6 >  Eigenraderkennung'
+  - index: 3299
+    type: string
+    value: < F7 >  Diagnoza anten
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F7 >  Antennendiagnose'
+  - index: 3306
+    type: string
+    value: "NACISNIJ                          "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'DRÜCKEN                          '
+  - index: 3311
+    type: string
+    value: "ZWOLNIJ                        "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'LOSLASSEN                        '
+  - index: 3316
+    type: string
+    value: "bez zmian                                 "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'unverändert                                 '
+  - index: 3323
+    type: string
+    value: "AKTYWUJ                       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'AKTIVIEREN                       '
+  - index: 3328
+    type: string
+    value: "DEZAKTYWUJ                     "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'DEAKTIVIEREN                     '
+  - index: 3333
+    type: string
+    value: "bez zmian                                 "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'unverändert                                 '
+  - index: 3339
+    type: string
+    value: "START                          "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'STARTEN                          '
+  - index: 3344
+    type: string
+    value: "bez zmian                                 "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'unverändert                                 '
+  - index: 3351
+    type: string
+    value: "WLACZ                      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'EINSCHALTEN                      '
+  - index: 3356
+    type: string
+    value: "WYLACZ                       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'ABSCHALTEN                       '
+  - index: 3361
+    type: string
+    value: "bez zmian                                 "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'unverändert                                 '
+  - index: 3368
+    type: string
+    value: "WLACZ                      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'EINSCHALTEN                      '
+  - index: 3373
+    type: string
+    value: "WYLACZ                       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'ABSCHALTEN                       '
+  - index: 3378
+    type: string
+    value: "bez zmian                                 "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'unverändert                                 '
+  - index: 3385
+    type: string
+    value: "AKTYWUJ                       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'AKTIVIEREN                       '
+  - index: 3390
+    type: string
+    value: "WYLACZ                       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'ABSCHALTEN                       '
+  - index: 3395
+    type: string
+    value: "bez zmian                                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'unverändert                                '
+  - index: 3403
+    type: string
+    value: "AKTYWUJ                       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'AKTIVIEREN                       '
+  - index: 3408
+    type: string
+    value: "WYLACZ                       "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'ABSCHALTEN                       '
+  - index: 3413
+    type: string
+    value: "bez zmian                                "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'unverändert                                '
+  - index: 3418
+    type: string
+    value: < F8 >  Zapis danych do sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F8 >  Daten ins Steuergerät schreiben'
+  - index: 3423
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 3428
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 3433
+    type: string
+    value: <Shift> + <  F8>  Aktywacja trybu uspienia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + <  F8>  Sleepmodus aktivieren'
+  - index: 3438
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 3443
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 3474
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Startadresse'
+  - index: 3488
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Anzahl'
+  - index: 3502
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Daten'
+  - index: 3527
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 3535
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3537
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3538
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3539
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 3540
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 3541
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 3543
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3566
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 3567
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 3568
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 3569
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 3570
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 3571
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 7
+    value: Pamiec
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 15
+    value: Ekstra
+    notes: "Original: 'Extra'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 5
+    value: Zapisz
+    notes: "Original: 'Speichern'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 1
+    value: Stat. IO
+    notes: "Original: 'IO-Stat'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 2
+    value: Stat. kola
+    notes: "Original: 'Rad-Stat'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 3
+    value: Reset RE
+    notes: "Original: 'RE-Reset'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 4
+    value: Tel. RE
+    notes: "Original: 'RE-Tel.'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 5
+    value: Odcz.kal.
+    notes: "Original: 'Abgl.les.'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 6
+    value: Zap.kal.
+    notes: "Original: 'Abgl.schr.'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 7
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_rdc_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: PRZYCISK
+    notes: "Original: 'TASTER'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Tryb prod.
+    notes: "Original: 'BandMode'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: Auto wlas.
+    notes: "Original: 'AutoEigen'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: Run wlas.
+    notes: "Original: 'RunEigen'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 7
+    value: Diag. ant.
+    notes: "Original: 'AntDiag'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: -> Ster.
+    notes: "Original: '-> SG'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 18
+    value: Uspienie
+    notes: "Original: 'Sleep'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_re_telegramm
+    slot: 0
+    value: Indeks 1
+    notes: "Original: 'Index 1'"
+  - kind: line
+    parent: s_re_telegramm
+    slot: 1
+    value: Indeks 2
+    notes: "Original: 'Index 2'"
+  - kind: line
+    parent: s_re_telegramm
+    slot: 2
+    value: Indeks 3
+    notes: "Original: 'Index 3'"
+  - kind: line
+    parent: s_re_telegramm
+    slot: 3
+    value: Indeks 4
+    notes: "Original: 'Index 4'"
+  - kind: line
+    parent: s_re_telegramm
+    slot: 4
+    value: Indeks 5
+    notes: "Original: 'Index 5'"
+  - kind: line
+    parent: s_abgleichwert_lesen
+    slot: 0
+    value: Kolo 1
+    notes: "Original: 'Rad 1'"
+  - kind: line
+    parent: s_abgleichwert_lesen
+    slot: 1
+    value: Kolo 2
+    notes: "Original: 'Rad 2'"
+  - kind: line
+    parent: s_abgleichwert_lesen
+    slot: 2
+    value: Kolo 3
+    notes: "Original: 'Rad 3'"
+  - kind: line
+    parent: s_abgleichwert_lesen
+    slot: 3
+    value: Kolo 4
+    notes: "Original: 'Rad 4'"
+  - kind: line
+    parent: s_abgleichwert_lesen
+    slot: 4
+    value: Kolo 5
+    notes: "Original: 'Rad 5'"
+  - kind: line
+    parent: s_status_io
+    slot: 0
+    value: Status RDC
+    notes: "Original: 'RDC-Status'"
+  - kind: line
+    parent: s_status_io
+    slot: 1
+    value: Cisnienie opon w [bar]
+    notes: "Original: 'Reifendruck in [bar]'"
+  - kind: line
+    parent: s_status_io
+    slot: 2
+    value: Tryb prod.
+    notes: "Original: 'Bandmode'"
+  - kind: line
+    parent: s_status_io
+    slot: 3
+    value: Status KBUS
+    notes: "Original: 'KBUS-Status'"
+  - kind: line
+    parent: s_status_io
+    slot: 4
+    value: Wewn. kontrola cisnienia
+    notes: "Original: 'Druckprüfen intern'"
+  - kind: line
+    parent: s_status_io
+    slot: 5
+    value: Przebicie opony
+    notes: "Original: 'Reifenpanne'"
+  - kind: line
+    parent: s_status_io
+    slot: 6
+    value: Status elektroniki kola
+    notes: "Original: 'RadElekt.Status'"
+  - kind: line
+    parent: s_rad_io
+    slot: 0
+    value: Komunikaty RDC
+    notes: "Original: 'RDC-Meldungen'"

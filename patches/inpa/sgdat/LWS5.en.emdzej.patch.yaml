@@ -1,0 +1,5239 @@
+inpax_patch_version: 1
+original:
+  name: LWS5.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 1db3ae45c658a34c5db8ecd2a741419139f3c2b0a0233f46120a5a011f96c021
+target_encoding: cp1252
+description: |-
+  English translation of LWS5.IPO, the INPA script for the E46 steering angle sensor (LWS5): menus, key labels, screen lines, values and messages.
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:16.390Z
+patches:
+  - index: 233
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_5_0
+      Original: 'Hauptmenü'
+  - index: 243
+    type: string
+    value: Memory
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main_5_0
+      Original: 'Speicher'
+  - index: 246
+    type: string
+    value: Memory
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main_5_0
+      Original: 'Speicher'
+  - index: 327
+    type: string
+    value: Read identification
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_idpshd
+      Original: 'Identifikation lesen'
+  - index: 359
+    type: string
+    value: Read coding data
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_code
+      Original: 'Codierdaten lesen'
+  - index: 390
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 399
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 402
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 427
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 428
+    type: string
+    value: The log file is longer than 1000 lines. Please delete it when convenient !
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_fehler item 1
+      Original: 'Die Protokolldatei ist länger als 1000 Zeilen. Bitte bei Gelegenheit löschen !'
+  - index: 448
+    type: string
+    value: Read fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 461
+    type: string
+    value: Clear fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 464
+    type: string
+    value: The fault memory has been cleared!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 478
+    type: string
+    value: Log file
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Protokolldatei'
+  - index: 489
+    type: string
+    value: Delete log file
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 4
+      Original: 'Protokolldatei löschen'
+  - index: 492
+    type: string
+    value: The log file has been deleted!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 4
+      Original: 'Die Protokolldatei wurde gelöscht!'
+  - index: 517
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 520
+    type: string
+    value: Reading the fault memory ... please wait
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 533
+    type: string
+    value: Print fault memory
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 545
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 548
+    type: string
+    value: Calibr.
+    notes: |-
+      usage: ui — setitem#1 — in menu m_status
+      Original: 'Abgleich'
+  - index: 551
+    type: string
+    value: Calibr.
+    notes: |-
+      usage: ui — setitem#1 — in menu m_status
+      Original: 'Abgleich'
+  - index: 589
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 606
+    type: string
+    value: Activate digital
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_steuern_digital
+      Original: 'Steuern digital'
+  - index: 615
+    type: string
+    value: ACTIVATED DIGITAL VALUE
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_steuern_digital state 0
+      Original: 'ANGESTEUERTER DIGITALWERT'
+  - index: 617
+    type: string
+    value: Activate
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_steuern_digital state 1
+      Original: 'Steuern'
+  - index: 619
+    type: string
+    value: Coding data to file
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_Codier_Datei
+      Original: 'Codierdaten in Datei'
+  - index: 621
+    type: string
+    value: Write coding
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_Codier_Datei
+      Original: 'Codierung schreiben'
+  - index: 622
+    type: string
+    value: Path / file
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_Codier_Datei
+      Original: 'Pfad / Datei'
+  - index: 624
+    type: string
+    value: -> File
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_Codier_Datei
+      Original: '-> Datei'
+  - index: 625
+    type: string
+    value: Transfer of the coding data to a file aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_Codier_Datei
+      Original: 'Übertragung der Codierdaten in eine Datei abgebrochen !'
+  - index: 710
+    type: string
+    value: Coding data to file
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_Codier_Datei state 1
+      Original: 'Codierdaten in Datei'
+  - index: 712
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher_5_0
+      Original: 'Speicher lesen'
+  - index: 814
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher_5_2
+      Original: 'Speicher lesen'
+  - index: 902
+    type: string
+    value: Developers only
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_entwickler_5_0
+      Original: 'Nur für Entwickler'
+  - index: 905
+    type: string
+    value: Memory
+    notes: |-
+      usage: ui — setitem#1 — in menu m_entwickler_5_0
+      Original: 'Speicher'
+  - index: 908
+    type: string
+    value: Calibr.
+    notes: |-
+      usage: ui — setitem#1 — in menu m_entwickler_5_0
+      Original: 'Abgleich'
+  - index: 911
+    type: string
+    value: Memory
+    notes: |-
+      usage: ui — setitem#1 — in menu m_entwickler_5_0
+      Original: 'Speicher'
+  - index: 914
+    type: string
+    value: Calibr.
+    notes: |-
+      usage: ui — setitem#1 — in menu m_entwickler_5_0
+      Original: 'Abgleich'
+  - index: 952
+    type: string
+    value: Developers only
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_entwickler_5_2
+      Original: 'Nur für Entwickler'
+  - index: 955
+    type: string
+    value: Memory
+    notes: |-
+      usage: ui — setitem#1 — in menu m_entwickler_5_2
+      Original: 'Speicher'
+  - index: 958
+    type: string
+    value: Memory
+    notes: |-
+      usage: ui — setitem#1 — in menu m_entwickler_5_2
+      Original: 'Speicher'
+  - index: 1000
+    type: string
+    value: Read identification
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_id_lesen
+      Original: 'Identifikation lesen'
+  - index: 1041
+    type: string
+    value: Developers only / test stamp and manufacturing data
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_ps_hd
+      Original: 'Nur für Entwickler / Prüfstempel und Herstelldaten'
+  - index: 1080
+    type: string
+    value: Developers only / write ident
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_id_schreiben
+      Original: 'Nur für Entwickler / Ident schreiben'
+  - index: 1114
+    type: string
+    value: Developers only / change BMW part number
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_bmw
+      Original: 'Nur für Entwickler / BMW Teilenummer verändern'
+  - index: 1116
+    type: string
+    value: Write ident
+    notes: |-
+      usage: ui — inputhex#1 — in statemachine sm_id_schreiben_bmw state 0
+      Original: 'Ident schreiben'
+  - index: 1117
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — inputhex#2 — in statemachine sm_id_schreiben_bmw state 0
+      Original: 'BMW Teilenummer'
+  - index: 1120
+    type: string
+    value: Developers only / write ident
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_bmw state 1
+      Original: 'Nur für Entwickler / Ident schreiben'
+  - index: 1122
+    type: string
+    value: Developers only / change hardware number
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_hw
+      Original: 'Nur für Entwickler / Hardwarenummer verändern'
+  - index: 1124
+    type: string
+    value: Write ident
+    notes: |-
+      usage: ui — inputhex#1 — in statemachine sm_id_schreiben_hw state 0
+      Original: 'Ident schreiben'
+  - index: 1125
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — inputhex#2 — in statemachine sm_id_schreiben_hw state 0
+      Original: 'Hardwarenummer'
+  - index: 1128
+    type: string
+    value: Developers only / write ident
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_hw state 1
+      Original: 'Nur für Entwickler / Ident schreiben'
+  - index: 1130
+    type: string
+    value: Developers only / change indices
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_index
+      Original: 'Nur für Entwickler / Indices verändern'
+  - index: 1140
+    type: string
+    value: Write ident
+    notes: |-
+      usage: ui — inputhex#1 — in statemachine sm_id_schreiben_index state 0
+      Original: 'Ident schreiben'
+  - index: 1141
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — inputhex#2 — in statemachine sm_id_schreiben_index state 0
+      Original: 'Bus-Index'
+  - index: 1144
+    type: string
+    value: Developers only / write ident
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_index state 1
+      Original: 'Nur für Entwickler / Ident schreiben'
+  - index: 1146
+    type: string
+    value: Developers only / change production date (week / year)
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_datum
+      Original: 'Nur für Entwickler / Herstelldatum (KW / Jahr) verändern'
+  - index: 1156
+    type: string
+    value: Developers only / write ident
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_datum state 1
+      Original: 'Nur für Entwickler / Ident schreiben'
+  - index: 1158
+    type: string
+    value: Developers only / change supplier
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_lief
+      Original: 'Nur für Entwickler / Lieferant verändern'
+  - index: 1160
+    type: string
+    value: Write ident
+    notes: |-
+      usage: ui — inputhex#1 — in statemachine sm_id_schreiben_lief state 0
+      Original: 'Ident schreiben'
+  - index: 1161
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — inputhex#2 — in statemachine sm_id_schreiben_lief state 0
+      Original: 'Lieferant'
+  - index: 1164
+    type: string
+    value: Developers only / write ident
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_lief state 1
+      Original: 'Nur für Entwickler / Ident schreiben'
+  - index: 1166
+    type: string
+    value: Developers only / write ident data to the ECU
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_daten
+      Original: 'Nur für Entwickler / Ident-Daten ins Steuergerät schreiben'
+  - index: 1185
+    type: string
+    value: selected ident data (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_id_schreiben_daten state 0
+      Original: 'gewählte Ident-Daten (ja/nein) ?'
+  - index: 1186
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_id_schreiben_daten state 0
+      Original: 'ja'
+  - index: 1187
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_id_schreiben_daten state 0
+      Original: 'nein'
+  - index: 1195
+    type: string
+    value: "The following ident data have been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_id_schreiben_daten state 0
+      Original: 'Folgende Ident-Daten wurden geschrieben :'
+  - index: 1196
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_id_schreiben_daten state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1197
+    type: string
+    value: Write ident
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_id_schreiben_daten state 0
+      Original: 'Ident schreiben'
+  - index: 1198
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_id_schreiben_daten state 0
+      Original: 'abgebrochen !'
+  - index: 1201
+    type: string
+    value: Developers only / write ident
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_id_schreiben_daten state 1
+      Original: 'Nur für Entwickler / Ident schreiben'
+  - index: 1203
+    type: string
+    value: Developers only / write coding
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_cod_schreiben
+      Original: 'Nur für Entwickler / Codierung schreiben'
+  - index: 1206
+    type: string
+    value: Write coding
+    notes: |-
+      usage: ui — inputtext#1 — in menu m_cod_schreiben item 1
+      Original: 'Codierung schreiben'
+  - index: 1207
+    type: string
+    value: Path / file
+    notes: |-
+      usage: ui — inputtext#2 — in menu m_cod_schreiben item 1
+      Original: 'Pfad / Datei'
+  - index: 1208
+    type: string
+    value: Coding data
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_cod_schreiben item 1
+      Original: 'Codier-Daten'
+  - index: 1245
+    type: string
+    value: Developers only / write coding data to the ECU
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_cod_schreiben_daten
+      Original: 'Nur für Entwickler / Codier-Daten ins Steuergerät schreiben'
+  - index: 1251
+    type: string
+    value: selected coding file (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_cod_schreiben_daten state 0
+      Original: 'gewählte Codier-Datei (ja/nein) ?'
+  - index: 1252
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_cod_schreiben_daten state 0
+      Original: 'ja'
+  - index: 1253
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_cod_schreiben_daten state 0
+      Original: 'nein'
+  - index: 1261
+    type: string
+    value: "The coding data from the following file have been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_cod_schreiben_daten state 0
+      Original: 'Die Codier-Daten aus folgender Datei wurden geschrieben :'
+  - index: 1262
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_cod_schreiben_daten state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1263
+    type: string
+    value: Write coding
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_cod_schreiben_daten state 0
+      Original: 'Codierung schreiben'
+  - index: 1264
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_cod_schreiben_daten state 0
+      Original: 'abgebrochen !'
+  - index: 1267
+    type: string
+    value: Developers only / write coding
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_cod_schreiben_daten state 1
+      Original: 'Nur für Entwickler / Codierung schreiben'
+  - index: 1269
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher_schreiben_5_0
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1299
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_speicher_schreiben_5_2
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1327
+    type: string
+    value: Developers only / write EEPROM
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_eeprom_5_0
+      Original: 'Nur für Entwickler / EEPROM beschreiben'
+  - index: 1342
+    type: string
+    value: Write EEPROM
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'EEPROM beschreiben'
+  - index: 1343
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'Daten'
+  - index: 1348
+    type: string
+    value: Write EEPROM (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'EEPROM beschreiben (ja/nein) ?'
+  - index: 1349
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'ja'
+  - index: 1350
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'nein'
+  - index: 1359
+    type: string
+    value: "The EEPROM has been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'Das EEPROM wurde beschrieben :'
+  - index: 1360
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1361
+    type: string
+    value: Write EEPROM
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'EEPROM beschreiben'
+  - index: 1362
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_schreiben_eeprom_5_0 state 0
+      Original: 'abgebrochen !'
+  - index: 1365
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_eeprom_5_0 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1367
+    type: string
+    value: Developers only / write EEPROM
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_eeprom_5_2
+      Original: 'Nur für Entwickler / EEPROM beschreiben'
+  - index: 1382
+    type: string
+    value: Write EEPROM
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'EEPROM beschreiben'
+  - index: 1383
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'Daten'
+  - index: 1388
+    type: string
+    value: Write EEPROM (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'EEPROM beschreiben (ja/nein) ?'
+  - index: 1389
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'ja'
+  - index: 1390
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'nein'
+  - index: 1399
+    type: string
+    value: "The EEPROM has been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'Das EEPROM wurde beschrieben :'
+  - index: 1400
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1401
+    type: string
+    value: Write EEPROM
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'EEPROM beschreiben'
+  - index: 1402
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_schreiben_eeprom_5_2 state 0
+      Original: 'abgebrochen !'
+  - index: 1405
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_eeprom_5_2 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1407
+    type: string
+    value: Developers only / write RAM near
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_near_5_0
+      Original: 'Nur für Entwickler / RAM near beschreiben'
+  - index: 1422
+    type: string
+    value: Write RAM near
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'RAM near beschreiben'
+  - index: 1423
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'Daten'
+  - index: 1428
+    type: string
+    value: Write RAM near (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'RAM near beschreiben (ja/nein) ?'
+  - index: 1429
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'ja'
+  - index: 1430
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'nein'
+  - index: 1439
+    type: string
+    value: "The RAM near has been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'Das RAM near wurde beschrieben :'
+  - index: 1440
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1441
+    type: string
+    value: Write RAM near
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'RAM near beschreiben'
+  - index: 1442
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_schreiben_ram_near_5_0 state 0
+      Original: 'abgebrochen !'
+  - index: 1445
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_near_5_0 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1447
+    type: string
+    value: Developers only / write RAM far
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_far_5_0
+      Original: 'Nur für Entwickler / RAM far beschreiben'
+  - index: 1462
+    type: string
+    value: Write RAM far
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'RAM far beschreiben'
+  - index: 1463
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'Daten'
+  - index: 1468
+    type: string
+    value: Write RAM far (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'RAM far beschreiben (ja/nein) ?'
+  - index: 1469
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'ja'
+  - index: 1470
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'nein'
+  - index: 1479
+    type: string
+    value: "The RAM far has been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'Das RAM far wurde beschrieben :'
+  - index: 1480
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1481
+    type: string
+    value: Write RAM far
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'RAM far beschreiben'
+  - index: 1482
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_schreiben_ram_far_5_0 state 0
+      Original: 'abgebrochen !'
+  - index: 1485
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_far_5_0 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1487
+    type: string
+    value: Developers only / write RAM register
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_reg_5_0
+      Original: 'Nur für Entwickler / RAM Register beschreiben'
+  - index: 1502
+    type: string
+    value: Write RAM register
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'RAM Register beschreiben'
+  - index: 1503
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'Daten'
+  - index: 1508
+    type: string
+    value: Write RAM register (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'RAM Register beschreiben (ja/nein) ?'
+  - index: 1509
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'ja'
+  - index: 1510
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'nein'
+  - index: 1519
+    type: string
+    value: "The RAM register has been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'Das RAM Register wurde beschrieben :'
+  - index: 1520
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1521
+    type: string
+    value: Write RAM register
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'RAM Register beschreiben'
+  - index: 1522
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 0
+      Original: 'abgebrochen !'
+  - index: 1525
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_reg_5_0 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1527
+    type: string
+    value: Developers only / write RAM register
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_reg_5_2
+      Original: 'Nur für Entwickler / RAM Register beschreiben'
+  - index: 1542
+    type: string
+    value: Write RAM register
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'RAM Register beschreiben'
+  - index: 1543
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'Daten'
+  - index: 1548
+    type: string
+    value: Write RAM register (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'RAM Register beschreiben (ja/nein) ?'
+  - index: 1549
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'ja'
+  - index: 1550
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'nein'
+  - index: 1559
+    type: string
+    value: "The RAM register has been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'Das RAM Register wurde beschrieben :'
+  - index: 1560
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1561
+    type: string
+    value: Write RAM register
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'RAM Register beschreiben'
+  - index: 1562
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 0
+      Original: 'abgebrochen !'
+  - index: 1565
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_reg_5_2 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1567
+    type: string
+    value: Developers only / write RAM register
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_5_2
+      Original: 'Nur für Entwickler / RAM Register beschreiben'
+  - index: 1582
+    type: string
+    value: Write RAM register
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'RAM Register beschreiben'
+  - index: 1583
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'Daten'
+  - index: 1588
+    type: string
+    value: Write RAM register (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'RAM Register beschreiben (ja/nein) ?'
+  - index: 1589
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'ja'
+  - index: 1590
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'nein'
+  - index: 1599
+    type: string
+    value: "The RAM register has been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'Das RAM Register wurde beschrieben :'
+  - index: 1600
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1601
+    type: string
+    value: Write RAM register
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'RAM Register beschreiben'
+  - index: 1602
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_schreiben_ram_5_2 state 0
+      Original: 'abgebrochen !'
+  - index: 1605
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_schreiben_ram_5_2 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1607
+    type: string
+    value: Status terminal 30
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status_kl30
+      Original: 'Status Klemme 30'
+  - index: 1648
+    type: string
+    value: Status terminal 30
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_kl30_loesch_5_0
+      Original: 'Status Klemme 30'
+  - index: 1654
+    type: string
+    value: Status terminal 30
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_kl30_loesch_5_0 state 1
+      Original: 'Status Klemme 30'
+  - index: 1656
+    type: string
+    value: Status terminal 30
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_kl30_loesch_5_2
+      Original: 'Status Klemme 30'
+  - index: 1662
+    type: string
+    value: Status terminal 30
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_kl30_loesch_5_2 state 1
+      Original: 'Status Klemme 30'
+  - index: 1664
+    type: string
+    value: Developers only / clear memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_loeschen_5_0
+      Original: 'Nur für Entwickler / Speicher löschen'
+  - index: 1682
+    type: string
+    value: Clear memory (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'Speicher löschen (ja/nein) ?'
+  - index: 1683
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'ja'
+  - index: 1684
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'nein'
+  - index: 1700
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1707
+    type: string
+    value: Clear memory
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'Speicher löschen'
+  - index: 1708
+    type: string
+    value: Error clearing the memory!
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'Fehler beim Löschen des Speichers!'
+  - index: 1711
+    type: string
+    value: Clear memory
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'Speicher löschen'
+  - index: 1712
+    type: string
+    value: Clear memory
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'Speicher löschen'
+  - index: 1713
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_loeschen_5_0 state 0
+      Original: 'abgebrochen !'
+  - index: 1716
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_loeschen_5_0 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1718
+    type: string
+    value: Developers only / clear memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_loeschen_5_2
+      Original: 'Nur für Entwickler / Speicher löschen'
+  - index: 1736
+    type: string
+    value: Clear memory (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'Speicher löschen (ja/nein) ?'
+  - index: 1737
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'ja'
+  - index: 1738
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'nein'
+  - index: 1754
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1761
+    type: string
+    value: Clear memory
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'Speicher löschen'
+  - index: 1762
+    type: string
+    value: Error clearing the memory!
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'Fehler beim Löschen des Speichers!'
+  - index: 1765
+    type: string
+    value: Clear memory
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'Speicher löschen'
+  - index: 1766
+    type: string
+    value: Clear memory
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'Speicher löschen'
+  - index: 1767
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_sp_loeschen_5_2 state 0
+      Original: 'abgebrochen !'
+  - index: 1770
+    type: string
+    value: Developers only / write memory
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_sp_loeschen_5_2 state 1
+      Original: 'Nur für Entwickler / Speicher schreiben'
+  - index: 1772
+    type: string
+    value: Developers only / write test stamp
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ps_schreiben
+      Original: 'Nur für Entwickler / Prüfstempel schreiben'
+  - index: 1774
+    type: string
+    value: Write test stamp
+    notes: |-
+      usage: ui — inputhex#1 — in statemachine sm_ps_schreiben state 0
+      Original: 'Prüfstempel schreiben'
+  - index: 1778
+    type: string
+    value: Write test stamp
+    notes: |-
+      usage: ui — inputhex#1 — in statemachine sm_ps_schreiben state 0
+      Original: 'Prüfstempel schreiben'
+  - index: 1782
+    type: string
+    value: Write test stamp
+    notes: |-
+      usage: ui — inputhex#1 — in statemachine sm_ps_schreiben state 0
+      Original: 'Prüfstempel schreiben'
+  - index: 1793
+    type: string
+    value: selected test stamp (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_ps_schreiben state 0
+      Original: 'gewählter Prüfstempel (ja/nein) ?'
+  - index: 1794
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_ps_schreiben state 0
+      Original: 'ja'
+  - index: 1795
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_ps_schreiben state 0
+      Original: 'nein'
+  - index: 1803
+    type: string
+    value: "The following test stamp was written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_ps_schreiben state 0
+      Original: 'Folgender Prüfstempel wurde geschrieben :'
+  - index: 1804
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_ps_schreiben state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1805
+    type: string
+    value: Write test stamp
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_ps_schreiben state 0
+      Original: 'Prüfstempel schreiben'
+  - index: 1806
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_ps_schreiben state 0
+      Original: 'abgebrochen !'
+  - index: 1809
+    type: string
+    value: Developers only
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ps_schreiben state 1
+      Original: 'Nur für Entwickler'
+  - index: 1811
+    type: string
+    value: Developers only / write manufacturer data
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_hd_schreiben
+      Original: 'Nur für Entwickler / Herstellerdaten schreiben'
+  - index: 1838
+    type: string
+    value: selected manufacturer data (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_hd_schreiben state 0
+      Original: 'gewählte Herstellerdaten (ja/nein) ?'
+  - index: 1839
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_hd_schreiben state 0
+      Original: 'ja'
+  - index: 1840
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_hd_schreiben state 0
+      Original: 'nein'
+  - index: 1848
+    type: string
+    value: "The following manufacturer data have been written :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_hd_schreiben state 0
+      Original: 'Folgende Herstellerdaten wurden geschrieben :'
+  - index: 1849
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_hd_schreiben state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1850
+    type: string
+    value: Write manufacturer data
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_hd_schreiben state 0
+      Original: 'Herstellerdaten schreiben'
+  - index: 1851
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_hd_schreiben state 0
+      Original: 'abgebrochen !'
+  - index: 1854
+    type: string
+    value: Developers only
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_hd_schreiben state 1
+      Original: 'Nur für Entwickler'
+  - index: 1856
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_abgleich_entwickler_5_0
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 1871
+    type: string
+    value: CAUTION
+    notes: |-
+      usage: ui — messagebox#0 — in menu m_abgleich_entwickler_5_0 item 3
+      Original: 'ACHTUNG'
+  - index: 1872
+    type: string
+    value: Calibration values programmed
+    notes: |-
+      usage: ui — messagebox#1 — in menu m_abgleich_entwickler_5_0 item 3
+      Original: 'Abgleichwerte programmiert'
+  - index: 1900
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_abgleich_entwickler_5_2
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 1933
+    type: string
+    value: Developers only / preset calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_abgleich_vorgeben_5_0
+      Original: 'Nur für Entwickler / Abgleichwerte vorgeben'
+  - index: 1956
+    type: string
+    value: Preset calibration values
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'Abgleichwerte vorgeben'
+  - index: 1957
+    type: string
+    value: Chassis number
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'Fahrgestellnummer'
+  - index: 1962
+    type: string
+    value: Preset calibration values (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'Abgleichwerte vorgeben (ja/nein) ?'
+  - index: 1963
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'ja'
+  - index: 1964
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'nein'
+  - index: 1972
+    type: string
+    value: "The calibration values have been preset :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'Die Abgleichwerte wurden vorgegeben :'
+  - index: 1973
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 1974
+    type: string
+    value: Preset calibration values
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'Abgleichwerte vorgeben'
+  - index: 1975
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_abgleich_vorgeben_5_0 state 0
+      Original: 'abgebrochen !'
+  - index: 1978
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_abgleich_vorgeben_5_0 state 1
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 1980
+    type: string
+    value: Developers only / preset calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_abgleich_vorgeben_5_2
+      Original: 'Nur für Entwickler / Abgleichwerte vorgeben'
+  - index: 2003
+    type: string
+    value: Preset calibration values
+    notes: |-
+      usage: ui — inputtext#1 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Abgleichwerte vorgeben'
+  - index: 2004
+    type: string
+    value: Chassis number
+    notes: |-
+      usage: ui — inputtext#2 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Fahrgestellnummer'
+  - index: 2022
+    type: string
+    value: Preset calibration values
+    notes: |-
+      usage: ui — inputint#1 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Abgleichwerte vorgeben'
+  - index: 2023
+    type: string
+    value: The following default values are currently in the ECU.
+    notes: |-
+      usage: ui — inputint#2 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Nachstehende Defaultwerte stehen momentan im Steuergerät.'
+  - index: 2034
+    type: string
+    value: Preset calibration values (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Abgleichwerte vorgeben (ja/nein) ?'
+  - index: 2035
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'ja'
+  - index: 2036
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'nein'
+  - index: 2044
+    type: string
+    value: "The calibration values have been preset :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Die Abgleichwerte wurden vorgegeben :'
+  - index: 2045
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 2046
+    type: string
+    value: Preset calibration values
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'Abgleichwerte vorgeben'
+  - index: 2047
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_abgleich_vorgeben_5_2 state 0
+      Original: 'abgebrochen !'
+  - index: 2050
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_abgleich_vorgeben_5_2 state 1
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 2052
+    type: string
+    value: Developers only / generate LWS status change
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_status_wechsel
+      Original: 'Nur für Entwickler / LWS-Statuswechsel generieren'
+  - index: 2082
+    type: string
+    value: "Caution:"
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine sm_status_wechsel state 0
+      Original: 'Achtung:'
+  - index: 2088
+    type: string
+    value: "For the LWS status change the steering wheel may deviate by no more than 30° from "
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine sm_status_wechsel state 0
+      Original: 'Für den LWS-Statuswechsel darf das Lenkrad nur um maximal 30° von '
+  - index: 2094
+    type: string
+    value: "the straight-ahead position. If this is not ensured, "
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine sm_status_wechsel state 0
+      Original: 'der Geradeausstellung abweichen. Wenn dies nicht gewährleistet '
+  - index: 2100
+    type: string
+    value: "a fault entry may be stored in the LWS and in the DSC ECU "
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine sm_status_wechsel state 0
+      Original: 'ist, kann es zu einem Fehlereintrag im LWS und im DSC-Steuergerät '
+  - index: 2106
+    type: string
+    value: .
+    notes: |-
+      usage: ui — userboxftextout#1 — in statemachine sm_status_wechsel state 0
+      Original: 'führen.'
+  - index: 2111
+    type: string
+    value: Generate LWS status change (yes/no) ?
+    notes: |-
+      usage: ui — inputdigital#1 — in statemachine sm_status_wechsel state 0
+      Original: 'LWS-Statuswechsel generieren (ja/nein) ?'
+  - index: 2113
+    type: string
+    value: yes
+    notes: |-
+      usage: ui — inputdigital#3 — in statemachine sm_status_wechsel state 0
+      Original: 'ja'
+  - index: 2114
+    type: string
+    value: no
+    notes: |-
+      usage: ui — inputdigital#4 — in statemachine sm_status_wechsel state 0
+      Original: 'nein'
+  - index: 2131
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_status_wechsel state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 2132
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_status_wechsel state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 2133
+    type: string
+    value: Generate LWS status change
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_status_wechsel state 0
+      Original: 'LWS-Statuswechsel generieren'
+  - index: 2134
+    type: string
+    value: aborted !
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_status_wechsel state 0
+      Original: 'abgebrochen !'
+  - index: 2135
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_status_wechsel state 1
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 2141
+    type: string
+    value: Developers only / clear calibration counter diagnosis
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_zaehler_dia_loeschen
+      Original: 'Nur für Entwickler / Abgleichzähler Diagnose löschen'
+  - index: 2174
+    type: string
+    value: Clear calibration counter diagnosis
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_zaehler_dia_loeschen state 0
+      Original: 'Abgleichzähler Diagnose löschen'
+  - index: 2175
+    type: string
+    value: The calibration counter for diagnosis has been cleared.
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_zaehler_dia_loeschen state 0
+      Original: 'Der Abgleizähler für Diagnose wurde glöscht.'
+  - index: 2176
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_zaehler_dia_loeschen state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 2177
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_zaehler_dia_loeschen state 1
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 2179
+    type: string
+    value: Developers only / clear calibration counter CAN bus
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_zaehler_can_loeschen
+      Original: 'Nur für Entwickler / Abgleichzähler CAN-Bus löschen'
+  - index: 2212
+    type: string
+    value: Clear calibration counter CAN bus
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_zaehler_can_loeschen state 0
+      Original: 'Abgleichzähler CAN-Bus löschen'
+  - index: 2213
+    type: string
+    value: The calibration counter for the CAN bus has been cleared.
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_zaehler_can_loeschen state 0
+      Original: 'Der Abgleichzähler für den CAN-Bus wurde gelöscht.'
+  - index: 2214
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_zaehler_can_loeschen state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 2215
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_zaehler_can_loeschen state 1
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 2217
+    type: string
+    value: "Developers only / calibration: clear mileage"
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_km_loeschen
+      Original: 'Nur für Entwickler / Abgleich: KM-Stand löschen'
+  - index: 2250
+    type: string
+    value: "Calibration: clear mileage"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_km_loeschen state 0
+      Original: 'Abgleich: KM-Stand löschen'
+  - index: 2251
+    type: string
+    value: The mileage has been cleared.
+    notes: |-
+      usage: ui — messagebox#1 — in statemachine sm_km_loeschen state 0
+      Original: 'Der KM-Stand wurde gelöscht.'
+  - index: 2252
+    type: string
+    value: "Faulty JOB_STATUS :"
+    notes: |-
+      usage: ui — messagebox#0 — in statemachine sm_km_loeschen state 0
+      Original: 'Fehlerhafter JOB_STATUS :'
+  - index: 2253
+    type: string
+    value: Developers only / configure calibration values
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_km_loeschen state 1
+      Original: 'Nur für Entwickler / Abgleichwerte konfigurieren'
+  - index: 2255
+    type: string
+    value: Developers only / special functions
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_sonderfunktionen
+      Original: 'Nur für Entwickler / Sonderfunktionen'
+  - index: 2292
+    type: string
+    value: Developers only / ROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_rom_test_5_1B
+      Original: 'Nur für Entwickler / ROM-Test'
+  - index: 2306
+    type: string
+    value: Developers only / ROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_rom_test_5_1B state 1
+      Original: 'Nur für Entwickler / ROM-Test'
+  - index: 2308
+    type: string
+    value: Developers only / ROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_rom_test_5_2
+      Original: 'Nur für Entwickler / ROM-Test'
+  - index: 2323
+    type: string
+    value: Developers only / ROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_rom_test_5_2 state 2
+      Original: 'Nur für Entwickler / ROM-Test'
+  - index: 2325
+    type: string
+    value: Developers only / RAM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ram_test_5_1B
+      Original: 'Nur für Entwickler / RAM-Test'
+  - index: 2340
+    type: string
+    value: Developers only / RAM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ram_test_5_1B state 1
+      Original: 'Nur für Entwickler / RAM-Test'
+  - index: 2342
+    type: string
+    value: Developers only / RAM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ram_test_5_2
+      Original: 'Nur für Entwickler / RAM-Test'
+  - index: 2358
+    type: string
+    value: Developers only / RAM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ram_test_5_2 state 2
+      Original: 'Nur für Entwickler / RAM-Test'
+  - index: 2360
+    type: string
+    value: Developers only / EEPROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_eeprom_test_5_1B
+      Original: 'Nur für Entwickler / EEPROM-Test'
+  - index: 2374
+    type: string
+    value: Developers only / EEPROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_eeprom_test_5_1B state 1
+      Original: 'Nur für Entwickler / EEPROM-Test'
+  - index: 2376
+    type: string
+    value: Developers only / EEPROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_eeprom_test_5_2
+      Original: 'Nur für Entwickler / EEPROM-Test'
+  - index: 2391
+    type: string
+    value: Developers only / EEPROM test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_eeprom_test_5_2 state 2
+      Original: 'Nur für Entwickler / EEPROM-Test'
+  - index: 2393
+    type: string
+    value: Developers only / A/D test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ad_test
+      Original: 'Nur für Entwickler / A/D-Test'
+  - index: 2413
+    type: string
+    value: Developers only / A/D test
+    notes: |-
+      usage: ui — setmenutitle#0 — in statemachine sm_ad_test state 1
+      Original: 'Nur für Entwickler / A/D-Test'
+  - index: 2416
+    type: string
+    value: Main menu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 2432
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 2449
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 2459
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 2488
+    type: string
+    value: < F2 >  Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 2493
+    type: string
+    value: < F3 >  Coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 2498
+    type: string
+    value: < F4 >  Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 2503
+    type: string
+    value: < F5 >  Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 2508
+    type: string
+    value: < F7 >  Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 2513
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2518
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2523
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 2528
+    type: string
+    value: <Shift> + < F1 >  KVP editor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 2533
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2544
+    type: string
+    value: <Shift> + < F5 >  Developers only
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F5 >  Nur für Entwickler'
+  - index: 2554
+    type: string
+    value: Diagnostic program
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 2582
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 2596
+    type: string
+    value: ECU description file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 2610
+    type: string
+    value: ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 2638
+    type: string
+    value: Responsible
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 2652
+    type: string
+    value: Language
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 2667
+    type: string
+    value: Comment
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 2681
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_idpshd
+      Original: 'Identifikation'
+  - index: 2693
+    type: string
+    value: < F1 >  Read identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_idpshd line 0
+      Original: '< F1 >  Identifikation lesen'
+  - index: 2698
+    type: string
+    value: < F2 >  Read test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_idpshd line 0
+      Original: '< F2 >  Prüfstempel lesen'
+  - index: 2703
+    type: string
+    value: < F3 >  Read manufacturing data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_idpshd line 0
+      Original: '< F3 >  Herstelldaten lesen'
+  - index: 2708
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_idpshd line 0
+      Original: '< F10>  Zurück'
+  - index: 2718
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 2734
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 2751
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 2768
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 2785
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 2802
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 2819
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 2836
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 2853
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 2863
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 2887
+    type: string
+    value: Coding (hex)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code
+      Original: 'Codierung (hex)'
+  - index: 2905
+    type: string
+    value: Data block 0
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 0
+      Original: 'Daten Block 0'
+  - index: 2929
+    type: string
+    value: Data block 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 1
+      Original: 'Daten Block 1'
+  - index: 2953
+    type: string
+    value: Data block 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 2
+      Original: 'Daten Block 2'
+  - index: 2977
+    type: string
+    value: Data block 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 3
+      Original: 'Daten Block 3'
+  - index: 3001
+    type: string
+    value: Data block 4
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 4
+      Original: 'Daten Block 4'
+  - index: 3025
+    type: string
+    value: Data block 5
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 5
+      Original: 'Daten Block 5'
+  - index: 3049
+    type: string
+    value: Data block 6
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 6
+      Original: 'Daten Block 6'
+  - index: 3071
+    type: string
+    value: Checksum
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code line 7
+      Original: 'Checksumme'
+  - index: 3088
+    type: string
+    value: Fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 3100
+    type: string
+    value: < F1 >  Read fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 3105
+    type: string
+    value: < F2 >  Clear fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 3110
+    type: string
+    value: < F3 >  Read log file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Protokolldatei lesen'
+  - index: 3115
+    type: string
+    value: < F4 >  Delete log file
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F4 >  Protokolldatei löschen'
+  - index: 3120
+    type: string
+    value: < F9 >  Print fault memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 3125
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 3135
+    type: string
+    value: Read status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 3147
+    type: string
+    value: < F1 >  Read digital status (IO)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Status Digital lesen (IO)'
+  - index: 3152
+    type: string
+    value: < F2 >  Read digital status (ECU)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Status Digital lesen (SG)'
+  - index: 3157
+    type: string
+    value: < F3 >  Read analog status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Status Analog lesen'
+  - index: 3162
+    type: string
+    value: < F4 >  Read online status (general)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Status Online lesen (allgemein)'
+  - index: 3167
+    type: string
+    value: < F5 >  Read online status (virtual)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Status Online lesen (virtuell)'
+  - index: 3172
+    type: string
+    value: < F6 >  Read calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F6 >  Abgleichwerte lesen'
+  - index: 3177
+    type: string
+    value: < F8 >  Select
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 3182
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 3187
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Ende'
+  - index: 3192
+    type: string
+    value: <Shift> + < F8 >  Overall
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 3202
+    type: string
+    value: Read digital status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital
+      Original: 'Status Digital lesen'
+  - index: 3220
+    type: string
+    value: "Voltage CAN driver :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 0
+      Original: 'Spannung CAN-Treiber :'
+  - index: 3227
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 0
+      Original: 'JA     '
+  - index: 3228
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 0
+      Original: 'NEIN  '
+  - index: 3233
+    type: string
+    value: "Voltage base sensor :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_digital line 1
+      Original: 'Spannung Basissensor :'
+  - index: 3240
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_digital line 1
+      Original: 'JA     '
+  - index: 3241
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_digital line 1
+      Original: 'NEIN  '
+  - index: 3242
+    type: string
+    value: Read digital status (ECU)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital
+      Original: 'Status Digital lesen (SG)'
+  - index: 3260
+    type: string
+    value: "LWS factory new :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 0
+      Original: 'LWS fabrikneu :'
+  - index: 3267
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 0
+      Original: 'JA     '
+  - index: 3268
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 0
+      Original: 'NEIN  '
+  - index: 3273
+    type: string
+    value: "LWS after power on reset :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 1
+      Original: 'LWS nach Power on Reset :'
+  - index: 3280
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 1
+      Original: 'JA     '
+  - index: 3281
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 1
+      Original: 'NEIN  '
+  - index: 3286
+    type: string
+    value: "LWS after watchdog reset :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 2
+      Original: 'LWS nach Watchdog Reset :'
+  - index: 3293
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 2
+      Original: 'JA     '
+  - index: 3294
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 2
+      Original: 'NEIN  '
+  - index: 3299
+    type: string
+    value: "Steering wheel revolution info missing :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 3
+      Original: 'Lenkradumdrehungsinformation fehlt :'
+  - index: 3306
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 3
+      Original: 'JA     '
+  - index: 3307
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 3
+      Original: 'NEIN  '
+  - index: 3312
+    type: string
+    value: "Filter not yet initialised :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 4
+      Original: 'Filter noch nicht initialisiert :'
+  - index: 3319
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 4
+      Original: 'JA     '
+  - index: 3320
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 4
+      Original: 'NEIN  '
+  - index: 3325
+    type: string
+    value: "LWS in calibration mode :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 5
+      Original: 'LWS im Abgleichmodus :'
+  - index: 3332
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 5
+      Original: 'JA     '
+  - index: 3333
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 5
+      Original: 'NEIN  '
+  - index: 3338
+    type: string
+    value: "CAN initialisation :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 6
+      Original: 'CAN Initialisierung :'
+  - index: 3345
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 6
+      Original: 'JA     '
+  - index: 3346
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 6
+      Original: 'NEIN  '
+  - index: 3351
+    type: string
+    value: "ASC2 message received :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 7
+      Original: 'ASC2-Botschaft empfangen :'
+  - index: 3358
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 7
+      Original: 'JA     '
+  - index: 3359
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 7
+      Original: 'NEIN  '
+  - index: 3364
+    type: string
+    value: "ASC3 message: calibration received :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 8
+      Original: 'ASC3-Botschaft: Abgleich empfangen :'
+  - index: 3371
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 8
+      Original: 'JA     '
+  - index: 3372
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 8
+      Original: 'NEIN  '
+  - index: 3377
+    type: string
+    value: "ASC3 message: yaw rate received :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 9
+      Original: 'ASC3-Botschaft: Giergeschw. empfangen :'
+  - index: 3384
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 9
+      Original: 'JA     '
+  - index: 3385
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 9
+      Original: 'NEIN  '
+  - index: 3390
+    type: string
+    value: "CAN level received :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 10
+      Original: 'CAN-Stand empfangen :'
+  - index: 3397
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 10
+      Original: 'JA     '
+  - index: 3398
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 10
+      Original: 'NEIN  '
+  - index: 3403
+    type: string
+    value: "LWS suitable for CAN level :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 11
+      Original: 'LWS für CAN-Stand geeignet :'
+  - index: 3410
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 11
+      Original: 'JA     '
+  - index: 3411
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 11
+      Original: 'NEIN  '
+  - index: 3416
+    type: string
+    value: "CAN blocked for sending :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 12
+      Original: 'CAN für Senden gesperrt :'
+  - index: 3423
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 12
+      Original: 'JA     '
+  - index: 3424
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 12
+      Original: 'NEIN  '
+  - index: 3429
+    type: string
+    value: "CAN blocked :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 13
+      Original: 'CAN gesperrt :'
+  - index: 3436
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 13
+      Original: 'JA     '
+  - index: 3437
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 13
+      Original: 'NEIN  '
+  - index: 3442
+    type: string
+    value: "Scheduler status: SDL_ZYKL_SYC :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 14
+      Original: 'Schedulerstatus: SDL_ZYKL_SYC :'
+  - index: 3449
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 14
+      Original: 'JA     '
+  - index: 3450
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 14
+      Original: 'NEIN  '
+  - index: 3455
+    type: string
+    value: "Scheduler status: SDL_ZYKL_START :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 15
+      Original: 'Schedulerstatus: SDL_ZYKL_START :'
+  - index: 3462
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 15
+      Original: 'JA     '
+  - index: 3463
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 15
+      Original: 'NEIN  '
+  - index: 3468
+    type: string
+    value: "Scheduler status: SDL_LWR :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 16
+      Original: 'Schedulerstatus: SDL_LWR :'
+  - index: 3475
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 16
+      Original: 'JA     '
+  - index: 3476
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 16
+      Original: 'NEIN  '
+  - index: 3481
+    type: string
+    value: "Scheduler status: SDL_ASC2 :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 17
+      Original: 'Schedulerstatus: SDL_ASC2 :'
+  - index: 3488
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 17
+      Original: 'JA     '
+  - index: 3489
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 17
+      Original: 'NEIN  '
+  - index: 3494
+    type: string
+    value: "Scheduler status: SDL_PSI_PKT :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 18
+      Original: 'Schedulerstatus: SDL_PSI_PKT :'
+  - index: 3501
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 18
+      Original: 'JA     '
+  - index: 3502
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 18
+      Original: 'NEIN  '
+  - index: 3507
+    type: string
+    value: "Scheduler status: SDL_VIR_SENS :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 19
+      Original: 'Schedulerstatus: SDL_VIR_SENS :'
+  - index: 3514
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 19
+      Original: 'JA     '
+  - index: 3515
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 19
+      Original: 'NEIN  '
+  - index: 3520
+    type: string
+    value: "Scheduler status: SDL_KLASS :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 20
+      Original: 'Schedulerstatus: SDL_KLASS :'
+  - index: 3527
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 20
+      Original: 'JA     '
+  - index: 3528
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 20
+      Original: 'NEIN  '
+  - index: 3533
+    type: string
+    value: "Scheduler status: SDL_STAT_ERR :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 21
+      Original: 'Schedulerstatus: SDL_STAT_ERR :'
+  - index: 3540
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 21
+      Original: 'JA     '
+  - index: 3541
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 21
+      Original: 'NEIN  '
+  - index: 3546
+    type: string
+    value: "Scheduler status: SDL_LWS1_TR :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 22
+      Original: 'Schedulerstatus: SDL_LWS1_TR :'
+  - index: 3553
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 22
+      Original: 'JA     '
+  - index: 3554
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 22
+      Original: 'NEIN  '
+  - index: 3559
+    type: string
+    value: "Scheduler status: SDL_INIT_MOD :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 23
+      Original: 'Schedulerstatus: SDL_INIT_MOD :'
+  - index: 3566
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 23
+      Original: 'JA     '
+  - index: 3567
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 23
+      Original: 'NEIN  '
+  - index: 3572
+    type: string
+    value: "Scheduler status: ASC2_SYC1_MOD :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 24
+      Original: 'Schedulerstatus: ASC2_SYC1_MOD :'
+  - index: 3579
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 24
+      Original: 'JA     '
+  - index: 3580
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 24
+      Original: 'NEIN  '
+  - index: 3585
+    type: string
+    value: "Scheduler status: ASC2_SYC2_MOD :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 25
+      Original: 'Schedulerstatus: ASC2_SYC2_MOD :'
+  - index: 3592
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 25
+      Original: 'JA     '
+  - index: 3593
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 25
+      Original: 'NEIN  '
+  - index: 3598
+    type: string
+    value: "Scheduler status: ASC2_ASYC_MOD :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 26
+      Original: 'Schedulerstatus: ASC2_ASYC_MOD :'
+  - index: 3605
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 26
+      Original: 'JA     '
+  - index: 3606
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 26
+      Original: 'NEIN  '
+  - index: 3611
+    type: string
+    value: "Scheduler status: SDL_SLOW_MOD :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 27
+      Original: 'Schedulerstatus: SDL_SLOW_MOD :'
+  - index: 3618
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 27
+      Original: 'JA     '
+  - index: 3619
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 27
+      Original: 'NEIN  '
+  - index: 3624
+    type: string
+    value: "Scheduler status: SDL_NACHLF_MOD :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 28
+      Original: 'Schedulerstatus: SDL_NACHLF_MOD :'
+  - index: 3631
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 28
+      Original: 'JA     '
+  - index: 3632
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 28
+      Original: 'NEIN  '
+  - index: 3637
+    type: string
+    value: "Scheduler status: SDL_CAN_ERR_MOD :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 29
+      Original: 'Schedulerstatus: SDL_CAN_ERR_MOD :'
+  - index: 3644
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 29
+      Original: 'JA     '
+  - index: 3645
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 29
+      Original: 'NEIN  '
+  - index: 3650
+    type: string
+    value: "Fault: undervoltage :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 30
+      Original: 'Fehler: Unterspannung :'
+  - index: 3657
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 30
+      Original: 'JA     '
+  - index: 3658
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 30
+      Original: 'NEIN  '
+  - index: 3663
+    type: string
+    value: "Fault: sensor current :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 31
+      Original: 'Fehler: Sensorstrom :'
+  - index: 3670
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 31
+      Original: 'JA     '
+  - index: 3671
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 31
+      Original: 'NEIN  '
+  - index: 3676
+    type: string
+    value: "Fault: 90 degree fault (calibration) :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 32
+      Original: 'Fehler: 90 Grad Fehler (Abgleich) :'
+  - index: 3683
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 32
+      Original: 'JA     '
+  - index: 3684
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 32
+      Original: 'NEIN  '
+  - index: 3689
+    type: string
+    value: "Fault: 90 degree fault :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 33
+      Original: 'Fehler: 90 Grad Fehler :'
+  - index: 3696
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 33
+      Original: 'JA     '
+  - index: 3697
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 33
+      Original: 'NEIN  '
+  - index: 3702
+    type: string
+    value: "Fault: EEPROM :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 34
+      Original: 'Fehler: EEPROM :'
+  - index: 3709
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 34
+      Original: 'JA     '
+  - index: 3710
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 34
+      Original: 'NEIN  '
+  - index: 3715
+    type: string
+    value: "Fault: A/D converter :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 35
+      Original: 'Fehler: A/D-Wandler :'
+  - index: 3722
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 35
+      Original: 'JA     '
+  - index: 3723
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 35
+      Original: 'NEIN  '
+  - index: 3728
+    type: string
+    value: "Fault: ROM checksum :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 36
+      Original: 'Fehler: ROM Checksumme :'
+  - index: 3735
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 36
+      Original: 'JA     '
+  - index: 3736
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 36
+      Original: 'NEIN  '
+  - index: 3741
+    type: string
+    value: "Fault: RAM :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 37
+      Original: 'Fehler: RAM :'
+  - index: 3748
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 37
+      Original: 'JA     '
+  - index: 3749
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 37
+      Original: 'NEIN  '
+  - index: 3754
+    type: string
+    value: "Fault: ASC2 message missing :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 38
+      Original: 'Fehler: ASC2-Botsch. fehlt :'
+  - index: 3761
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 38
+      Original: 'JA     '
+  - index: 3762
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 38
+      Original: 'NEIN  '
+  - index: 3767
+    type: string
+    value: "Fault: CAN level wrong :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 39
+      Original: 'Fehler: CAN-Stand falsch :'
+  - index: 3774
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 39
+      Original: 'JA     '
+  - index: 3775
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 39
+      Original: 'NEIN  '
+  - index: 3780
+    type: string
+    value: "Fault: vehicle assignment :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 40
+      Original: 'Fehler: Fahrzeugzuordnung :'
+  - index: 3787
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 40
+      Original: 'JA     '
+  - index: 3788
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 40
+      Original: 'NEIN  '
+  - index: 3793
+    type: string
+    value: "Fault: CAN bus off :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 41
+      Original: 'Fehler: CAN-Bus off :'
+  - index: 3800
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 41
+      Original: 'JA     '
+  - index: 3801
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 41
+      Original: 'NEIN  '
+  - index: 3806
+    type: string
+    value: "Fault: steering angle rate too high :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 42
+      Original: 'Fehler: LRW-Geschw. zu groß :'
+  - index: 3813
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 42
+      Original: 'JA     '
+  - index: 3814
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 42
+      Original: 'NEIN  '
+  - index: 3819
+    type: string
+    value: "Fault: lock range exceeded :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 43
+      Original: 'Fehler: Einschlagsbereich überschritten :'
+  - index: 3826
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 43
+      Original: 'JA     '
+  - index: 3827
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 43
+      Original: 'NEIN  '
+  - index: 3832
+    type: string
+    value: "Fault: invalid program sequence :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 44
+      Original: 'Fehler: ungültiger Programmablauf :'
+  - index: 3839
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 44
+      Original: 'JA     '
+  - index: 3840
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 44
+      Original: 'NEIN  '
+  - index: 3845
+    type: string
+    value: "Fault: watchdog :"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sg_digital line 45
+      Original: 'Fehler: Watchdog :'
+  - index: 3852
+    type: string
+    value: "YES     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_sg_digital line 45
+      Original: 'JA     '
+  - index: 3853
+    type: string
+    value: "NO  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_sg_digital line 45
+      Original: 'NEIN  '
+  - index: 3854
+    type: string
+    value: Read analog status
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_analog
+      Original: 'Status Analog lesen'
+  - index: 3872
+    type: string
+    value: Sensor wiper voltage 1
+    notes: |-
+      usage: ui — text#2 — in screen s_status_analog line 0
+      Original: 'Sensor Schleifer-Spannung 1'
+  - index: 3889
+    type: string
+    value: Sensor wiper voltage 2
+    notes: |-
+      usage: ui — text#2 — in screen s_status_analog line 0
+      Original: 'Sensor Schleifer-Spannung 2'
+  - index: 3904
+    type: string
+    value: Sensor current
+    notes: |-
+      usage: ui — text#2 — in screen s_status_analog line 1
+      Original: 'Sensor Strom'
+  - index: 3919
+    type: string
+    value: Voltage terminal 87
+    notes: |-
+      usage: ui — text#2 — in screen s_status_analog line 1
+      Original: 'Spannung Klemme 87'
+  - index: 3922
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_analog line 1
+      Original: '[Volt]'
+  - index: 3932
+    type: string
+    value: Read online status (general)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_online_allgemein
+      Original: 'Status Online lesen (allgemein)'
+  - index: 3950
+    type: string
+    value: Steering angle
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 0
+      Original: 'Lenkwinkel'
+  - index: 3953
+    type: string
+    value: "[deg]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 0
+      Original: '[Grad]'
+  - index: 3966
+    type: string
+    value: Steering angle rate
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 0
+      Original: 'Lenkwinkelgeschwindigkeit'
+  - index: 3969
+    type: string
+    value: "[deg/s]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 0
+      Original: '[Grad/s]'
+  - index: 3984
+    type: string
+    value: Vehicle speed
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 1
+      Original: 'Fahrzeuggeschwindigkeit'
+  - index: 3999
+    type: string
+    value: Program cycle time
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 1
+      Original: 'Programmdurchlaufzeit'
+  - index: 4002
+    type: string
+    value: "[us]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 1
+      Original: '[µs]'
+  - index: 4026
+    type: string
+    value: synthetic steering wheel angle
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 2
+      Original: 'synthetischer Lenkradwinkel'
+  - index: 4029
+    type: string
+    value: "[deg]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 2
+      Original: '[Grad]'
+  - index: 4042
+    type: string
+    value: Steering wheel angle difference
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 2
+      Original: 'Lenkradwinkeldifferenz'
+  - index: 4045
+    type: string
+    value: "[deg]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 2
+      Original: '[Grad]'
+  - index: 4048
+    type: string
+    value: (synth. value - meas. value)
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_allgemein line 2
+      Original: '(synth. Wert - gem. Wert)'
+  - index: 4057
+    type: string
+    value: Read online status (virtual)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_online_virtuell
+      Original: 'Status Online lesen (virtuell)'
+  - index: 4075
+    type: string
+    value: Wheel speed front left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 0
+      Original: 'Radgeschwindigkeit links vorne'
+  - index: 4090
+    type: string
+    value: Wheel speed front right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 0
+      Original: 'Radgeschwindigkeit rechts vorne'
+  - index: 4107
+    type: string
+    value: Wheel speed rear left
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 1
+      Original: 'Radgeschwindigkeit links hinten'
+  - index: 4122
+    type: string
+    value: Wheel speed rear right
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 1
+      Original: 'Radgeschwindigkeit rechts hinten'
+  - index: 4139
+    type: string
+    value: Yaw rate
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 2
+      Original: 'Gierwinkelgeschwindigkeit'
+  - index: 4155
+    type: string
+    value: Lateral acceleration
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 2
+      Original: 'Querbeschleunigung'
+  - index: 4173
+    type: string
+    value: synthetic steering wheel angle
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 3
+      Original: 'synthetischer Lenkradwinkel'
+  - index: 4176
+    type: string
+    value: "[deg]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_online_virtuell line 3
+      Original: '[Grad]'
+  - index: 4187
+    type: string
+    value: Read calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_0
+      Original: 'Abgleichwerte lesen'
+  - index: 4206
+    type: string
+    value: "Lrw offset (hex):"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_0 line 0
+      Original: 'Lrw-Offset (hex):'
+  - index: 4225
+    type: string
+    value: LWS ID (hex)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_0 line 1
+      Original: 'LWS-ID (hex)'
+  - index: 4244
+    type: string
+    value: Chassis number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_0 line 2
+      Original: 'Fahrgestellnummer'
+  - index: 4260
+    type: string
+    value: LWS factory new
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_0 line 3
+      Original: 'LWS fabrikneu'
+  - index: 4278
+    type: string
+    value: "yes     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abgleich_5_0 line 3
+      Original: 'ja     '
+  - index: 4279
+    type: string
+    value: "no  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abgleich_5_0 line 3
+      Original: 'nein  '
+  - index: 4280
+    type: string
+    value: Read calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2
+      Original: 'Abgleichwerte lesen'
+  - index: 4299
+    type: string
+    value: "Lrw offset (hex):"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2 line 0
+      Original: 'Lrw-Offset (hex):'
+  - index: 4318
+    type: string
+    value: LWS ID (hex)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2 line 1
+      Original: 'LWS-ID (hex)'
+  - index: 4337
+    type: string
+    value: Chassis number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2 line 2
+      Original: 'Fahrgestellnummer'
+  - index: 4355
+    type: string
+    value: Calibration counter diagnosis
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2 line 3
+      Original: 'Abgleichzähler Diagnose'
+  - index: 4373
+    type: string
+    value: Calibration counter CAN bus
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2 line 4
+      Original: 'Abgleichzähler CAN-Bus'
+  - index: 4392
+    type: string
+    value: last calibration at (km)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2 line 5
+      Original: 'letzter Abgleich bei (KM)'
+  - index: 4408
+    type: string
+    value: LWS factory new
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_abgleich_5_2 line 6
+      Original: 'LWS fabrikneu'
+  - index: 4426
+    type: string
+    value: "yes     "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_abgleich_5_2 line 6
+      Original: 'ja     '
+  - index: 4427
+    type: string
+    value: "no  "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_abgleich_5_2 line 6
+      Original: 'nein  '
+  - index: 4428
+    type: string
+    value: "Please select the signal group first:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Bitte wählen Sie zunächst die Signal-Gruppe:'
+  - index: 4433
+    type: string
+    value: < F1 >  Digital inputs/outputs
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F1 >  Digitale Ein-, Ausgänge'
+  - index: 4438
+    type: string
+    value: < F6 >  without acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F6 >  ohne Quittierung'
+  - index: 4443
+    type: string
+    value: < F7 >  with acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F7 >  mit Quittierung'
+  - index: 4449
+    type: string
+    value: "Status : without acknowledgement     "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : ohne Quittierung     '
+  - index: 4454
+    type: string
+    value: "Status : with acknowledgement      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Status : mit Quittierung      '
+  - index: 4459
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 4485
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0
+      Original: 'Speicher lesen'
+  - index: 4497
+    type: string
+    value: < F1 >  Read ROM/EPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0 line 0
+      Original: '< F1 >  ROM/EPROM lesen'
+  - index: 4502
+    type: string
+    value: < F2 >  Read EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0 line 0
+      Original: '< F2 >  EEPROM lesen'
+  - index: 4507
+    type: string
+    value: < F3 >  Read RAM near
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0 line 0
+      Original: '< F3 >  RAM near lesen'
+  - index: 4512
+    type: string
+    value: < F4 >  Read RAM far
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0 line 0
+      Original: '< F4 >  RAM far lesen'
+  - index: 4517
+    type: string
+    value: < F5 >  Read RAM register
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0 line 0
+      Original: '< F5 >  RAM Register lesen'
+  - index: 4522
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4527
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_0 line 0
+      Original: '< F10>  Zurück'
+  - index: 4537
+    type: string
+    value: Read memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_2
+      Original: 'Speicher lesen'
+  - index: 4549
+    type: string
+    value: < F1 >  Read ROM/EPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_2 line 0
+      Original: '< F1 >  ROM/EPROM lesen'
+  - index: 4554
+    type: string
+    value: < F2 >  Read EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_2 line 0
+      Original: '< F2 >  EEPROM lesen'
+  - index: 4559
+    type: string
+    value: < F3 >  Read RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_2 line 0
+      Original: '< F3 >  RAM lesen'
+  - index: 4564
+    type: string
+    value: < F4 >  Read RAM register
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_2 line 0
+      Original: '< F4 >  RAM Register lesen'
+  - index: 4569
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_2 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 4574
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_5_2 line 0
+      Original: '< F10>  Zurück'
+  - index: 4584
+    type: string
+    value: Read ROM/EPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom
+      Original: 'ROM/EPROM lesen'
+  - index: 4596
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Startadresse'
+  - index: 4610
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Anzahl'
+  - index: 4624
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_rom line 0
+      Original: 'Daten'
+  - index: 4664
+    type: string
+    value: Read EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom
+      Original: 'EEPROM lesen'
+  - index: 4676
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom line 0
+      Original: 'Startadresse'
+  - index: 4690
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom line 0
+      Original: 'Anzahl'
+  - index: 4704
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_eeprom line 0
+      Original: 'Daten'
+  - index: 4744
+    type: string
+    value: Read RAM near
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_near
+      Original: 'RAM near lesen'
+  - index: 4756
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_near line 0
+      Original: 'Startadresse'
+  - index: 4770
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_near line 0
+      Original: 'Anzahl'
+  - index: 4784
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_near line 0
+      Original: 'Daten'
+  - index: 4824
+    type: string
+    value: Read RAM far
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_far
+      Original: 'RAM far lesen'
+  - index: 4836
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_far line 0
+      Original: 'Startadresse'
+  - index: 4850
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_far line 0
+      Original: 'Anzahl'
+  - index: 4864
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_far line 0
+      Original: 'Daten'
+  - index: 4904
+    type: string
+    value: Read RAM register
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_reg
+      Original: 'RAM Register lesen'
+  - index: 4921
+    type: string
+    value: Start address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_reg line 0
+      Original: 'Startadresse'
+  - index: 4935
+    type: string
+    value: Count
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_reg line 0
+      Original: 'Anzahl'
+  - index: 4949
+    type: string
+    value: Data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_ram_reg line 0
+      Original: 'Daten'
+  - index: 4989
+    type: string
+    value: Developers only
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0
+      Original: 'Nur für Entwickler'
+  - index: 5001
+    type: string
+    value: < F1 >  Write ident
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F1 >  Ident schreiben'
+  - index: 5006
+    type: string
+    value: < F2 >  Read ident
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F2 >  Ident lesen'
+  - index: 5011
+    type: string
+    value: < F3 >  Write coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F3 >  Codierung schreiben'
+  - index: 5016
+    type: string
+    value: < F4 >  Write memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F4 >  Speicher schreiben'
+  - index: 5021
+    type: string
+    value: < F5 >  Test stamp and manufacturing data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F5 >  Prüfstempel und Herstelldaten'
+  - index: 5026
+    type: string
+    value: < F6 >  Configure calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F6 >  Abgleichwerte konfigurieren'
+  - index: 5031
+    type: string
+    value: < F7 >  ECU reset
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F7 >  Steuergeräte-Reset'
+  - index: 5036
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5041
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_0 line 0
+      Original: '< F10>  Ende'
+  - index: 5051
+    type: string
+    value: Developers only
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2
+      Original: 'Nur für Entwickler'
+  - index: 5063
+    type: string
+    value: < F1 >  Write ident
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F1 >  Ident schreiben'
+  - index: 5068
+    type: string
+    value: < F2 >  Read ident
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F2 >  Ident lesen'
+  - index: 5073
+    type: string
+    value: < F3 >  Write coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F3 >  Codierung schreiben'
+  - index: 5078
+    type: string
+    value: < F4 >  Write memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F4 >  Speicher schreiben'
+  - index: 5083
+    type: string
+    value: < F5 >  Test stamp and manufacturing data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F5 >  Prüfstempel und Herstelldaten'
+  - index: 5088
+    type: string
+    value: < F6 >  Configure calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F6 >  Abgleichwerte konfigurieren'
+  - index: 5093
+    type: string
+    value: < F7 >  Special functions
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F7 >  Sonderfunktionen'
+  - index: 5098
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5103
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_entwickler_5_2 line 0
+      Original: '< F10>  Ende'
+  - index: 5113
+    type: string
+    value: Identification
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e
+      Original: 'Identifikation'
+  - index: 5129
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'BMW Teilenummer'
+  - index: 5146
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'Hardwarenummer'
+  - index: 5163
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'Softwarenummer'
+  - index: 5180
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'Lieferant'
+  - index: 5197
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'Codier-Index'
+  - index: 5214
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'Diagnose-Index'
+  - index: 5231
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'Bus-Index'
+  - index: 5248
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'Herstelldatum'
+  - index: 5258
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_e line 0
+      Original: 'KW / Jahr'
+  - index: 5282
+    type: string
+    value: Developers only / test stamp and manufacturing data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_hd
+      Original: 'Nur für Entwickler / Prüfstempel und Herstelldaten'
+  - index: 5294
+    type: string
+    value: < F1 >  Read test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_hd line 0
+      Original: '< F1 >  Prüfstempel lesen'
+  - index: 5299
+    type: string
+    value: < F2 >  Write test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_hd line 0
+      Original: '< F2 >  Prüfstempel schreiben'
+  - index: 5304
+    type: string
+    value: < F3 >  Read manufacturer data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_hd line 0
+      Original: '< F3 >  Herstellerdaten lesen'
+  - index: 5309
+    type: string
+    value: < F4 >  Write manufacturer data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_hd line 0
+      Original: '< F4 >  Herstellerdaten schreiben'
+  - index: 5314
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_hd line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5319
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_hd line 0
+      Original: '< F10>  Ende'
+  - index: 5334
+    type: string
+    value: "Please wait ... "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_warten
+      Original: 'Bitte warten ... '
+  - index: 5339
+    type: string
+    value: Write ident
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben
+      Original: 'Ident schreiben'
+  - index: 5351
+    type: string
+    value: < F1 >  Set default values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F1 >  Default-Werte setzen'
+  - index: 5356
+    type: string
+    value: < F2 >  Show current values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F2 >  aktuelle Werte anzeigen'
+  - index: 5361
+    type: string
+    value: "< F3 >  Change: BMW part number"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F3 >  Ändern: BMW Teilenummer'
+  - index: 5366
+    type: string
+    value: "< F4 >  Change: hardware number"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F4 >  Ändern: Hardwarenummer'
+  - index: 5371
+    type: string
+    value: "< F5 >  Change: indices"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F5 >  Ändern: Indices'
+  - index: 5376
+    type: string
+    value: "< F6 >  Change: production date (week / year)"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F6 >  Ändern: Herstelldatum (KW / Jahr)'
+  - index: 5381
+    type: string
+    value: "< F7 >  Change: supplier"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F7 >  Ändern: Lieferant'
+  - index: 5386
+    type: string
+    value: < F8 >  Write data to the ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F8 >  Daten ins Steuergerät schreiben'
+  - index: 5391
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5396
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_schreiben line 0
+      Original: '< F10>  Ende'
+  - index: 5406
+    type: string
+    value: Current data for write ident
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell
+      Original: 'Aktuelle Daten für Ident schreiben'
+  - index: 5418
+    type: string
+    value: BMW part number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'BMW Teilenummer'
+  - index: 5432
+    type: string
+    value: Hardware number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'Hardwarenummer'
+  - index: 5446
+    type: string
+    value: Software number
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'Softwarenummer'
+  - index: 5461
+    type: string
+    value: Supplier
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'Lieferant'
+  - index: 5475
+    type: string
+    value: Coding index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'Codier-Index'
+  - index: 5489
+    type: string
+    value: Diagnostic index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'Diagnose-Index'
+  - index: 5503
+    type: string
+    value: Bus index
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'Bus-Index'
+  - index: 5517
+    type: string
+    value: Production date
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'Herstelldatum'
+  - index: 5527
+    type: string
+    value: Week / year
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_id_aktuell line 0
+      Original: 'KW / Jahr'
+  - index: 5540
+    type: string
+    value: Write coding
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_cod_schreiben
+      Original: 'Codierung schreiben'
+  - index: 5552
+    type: string
+    value: < F1 >  Select file with coding data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_cod_schreiben line 0
+      Original: '< F1 >  Datei mit Codier-Daten wählen'
+  - index: 5557
+    type: string
+    value: < F2 >  Write data to the ECU
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_cod_schreiben line 0
+      Original: '< F2 >  Daten ins Steuergerät schreiben'
+  - index: 5562
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_cod_schreiben line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5567
+    type: string
+    value: < F10>  End
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_cod_schreiben line 0
+      Original: '< F10>  Ende'
+  - index: 5577
+    type: string
+    value: Write memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0
+      Original: 'Speicher schreiben'
+  - index: 5589
+    type: string
+    value: < F1 >  Write EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F1 >  EEPROM schreiben'
+  - index: 5594
+    type: string
+    value: < F2 >  Write RAM near
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F2 >  RAM near schreiben'
+  - index: 5599
+    type: string
+    value: < F3 >  Write RAM far
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F3 >  RAM far schreiben'
+  - index: 5604
+    type: string
+    value: < F4 >  Write RAM register
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F4 >  RAM Register schreiben'
+  - index: 5609
+    type: string
+    value: < F5 >  Status term.30
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F5 >  Status Kl.30'
+  - index: 5614
+    type: string
+    value: < F7 >  Clear memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F7 >  Speicher löschen'
+  - index: 5619
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5624
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_0 line 0
+      Original: '< F10>  Zurück'
+  - index: 5634
+    type: string
+    value: Write memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2
+      Original: 'Speicher schreiben'
+  - index: 5646
+    type: string
+    value: < F1 >  Write EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2 line 0
+      Original: '< F1 >  EEPROM schreiben'
+  - index: 5651
+    type: string
+    value: < F2 >  Write RAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2 line 0
+      Original: '< F2 >  RAM schreiben'
+  - index: 5656
+    type: string
+    value: < F3 >  Write RAM register
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2 line 0
+      Original: '< F3 >  RAM Register schreiben'
+  - index: 5661
+    type: string
+    value: < F4 >  Status term.30
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2 line 0
+      Original: '< F4 >  Status Kl.30'
+  - index: 5666
+    type: string
+    value: < F7 >  Clear memory
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2 line 0
+      Original: '< F7 >  Speicher löschen'
+  - index: 5671
+    type: string
+    value: < F9 >  Print screen
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 5676
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher_schreiben_5_2 line 0
+      Original: '< F10>  Zurück'
+  - index: 5686
+    type: string
+    value: Status terminal 30
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_kl30_5_0
+      Original: 'Status Klemme 30'
+  - index: 5704
+    type: string
+    value: Term.30 counter
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_kl30_5_0 line 0
+      Original: 'Kl.30-Zähler'
+  - index: 5725
+    type: string
+    value: Status terminal 30
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_kl30_5_2
+      Original: 'Status Klemme 30'
+  - index: 5743
+    type: string
+    value: Term.30 counter
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_kl30_5_2 line 0
+      Original: 'Kl.30-Zähler'
+  - index: 5764
+    type: string
+    value: Read test stamp
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ps_lesen
+      Original: 'Prüfstempel lesen'
+  - index: 5835
+    type: string
+    value: Read manufacturer data
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_hd_lesen
+      Original: 'Herstellerdaten lesen'
+  - index: 5925
+    type: string
+    value: "Configure calibration values:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: 'Abgleichwerte konfigurieren:'
+  - index: 5930
+    type: string
+    value: < F1 >  Read calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: '< F1 >  Abgleichwerte lesen'
+  - index: 5935
+    type: string
+    value: < F2 >  Preset calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: '< F2 >  Abgleichwerte vorgeben'
+  - index: 5940
+    type: string
+    value: < F3 >  Program calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: '< F3 >  Abgleichwerte programmieren'
+  - index: 5945
+    type: string
+    value: < F4 >  Generate LWS status change
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: '< F4 >  LWS-Statuswechsel generieren'
+  - index: 5950
+    type: string
+    value: < F6 >  without acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: '< F6 >  ohne Quittierung'
+  - index: 5955
+    type: string
+    value: < F7 >  with acknowledgement
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: '< F7 >  mit Quittierung'
+  - index: 5961
+    type: string
+    value: "Status : without acknowledgement     "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: 'Status : ohne Quittierung     '
+  - index: 5966
+    type: string
+    value: "Status : with acknowledgement      "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: 'Status : mit Quittierung      '
+  - index: 5971
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_0
+      Original: '< F10>  Zurück'
+  - index: 5981
+    type: string
+    value: "Configure calibration values:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: 'Abgleichwerte konfigurieren:'
+  - index: 5986
+    type: string
+    value: < F1 >  Read calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F1 >  Abgleichwerte lesen'
+  - index: 5991
+    type: string
+    value: < F2 >  Preset calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F2 >  Abgleichwerte vorgeben'
+  - index: 5996
+    type: string
+    value: < F3 >  Program calibration values
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F3 >  Abgleichwerte programmieren'
+  - index: 6001
+    type: string
+    value: < F4 >  Generate LWS status change
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F4 >  LWS-Statuswechsel generieren'
+  - index: 6006
+    type: string
+    value: < F5 >  Clear calibration counter diagnosis
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F5 >  Abgleichzähler Diagnose löschen'
+  - index: 6011
+    type: string
+    value: < F6 >  Clear calibration counter CAN bus
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F6 >  Abgleichzähler CAN-Bus löschen'
+  - index: 6016
+    type: string
+    value: "< F7 >  Calibration: clear mileage"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F7 >  Abgleich: KM-Stand löschen'
+  - index: 6021
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_abgleich_entwickler_5_2
+      Original: '< F10>  Zurück'
+  - index: 6031
+    type: string
+    value: "Special functions:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: 'Sonderfunktionen:'
+  - index: 6036
+    type: string
+    value: < F1 >  ECU reset
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: '< F1 >  Steuergeräte-Reset'
+  - index: 6041
+    type: string
+    value: < F2 >  ROM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: '< F2 >  ROM-Test'
+  - index: 6046
+    type: string
+    value: < F3 >  RAM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: '< F3 >  RAM-Test'
+  - index: 6051
+    type: string
+    value: < F4 >  EEPROM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: '< F4 >  EEPROM-Test'
+  - index: 6056
+    type: string
+    value: < F5 >  A/D test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: '< F5 >  A/D-Test'
+  - index: 6061
+    type: string
+    value: < F10>  Back
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: '< F10>  Zurück'
+  - index: 6071
+    type: string
+    value: "Caution:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: 'Achtung:'
+  - index: 6076
+    type: string
+    value: Calling the special functions may cause a timeout
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: 'Bei Aufruf der Sonderfunktionen kann es zum Timeout'
+  - index: 6081
+    type: string
+    value: of the LWS1 message on the CAN bus.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sonderfunktionen
+      Original: 'der LWS1-Botschaft auf dem CAN-Bus kommen.'
+  - index: 6086
+    type: string
+    value: ROM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rom_test
+      Original: 'ROM-Test'
+  - index: 6091
+    type: string
+    value: ROM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rom_test
+      Original: 'ROM-Test'
+  - index: 6104
+    type: string
+    value: faulty
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_rom_test
+      Original: 'fehlerhaft'
+  - index: 6105
+    type: string
+    value: Checksum
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_rom_test
+      Original: 'Checksumme'
+  - index: 6119
+    type: string
+    value: RAM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ram_test
+      Original: 'RAM-Test'
+  - index: 6124
+    type: string
+    value: RAM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ram_test
+      Original: 'RAM-Test'
+  - index: 6137
+    type: string
+    value: faulty
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_ram_test
+      Original: 'fehlerhaft'
+  - index: 6138
+    type: string
+    value: Faulty address
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ram_test
+      Original: 'Fehlerhafte Adresse'
+  - index: 6152
+    type: string
+    value: EEPROM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_eeprom_test
+      Original: 'EEPROM-Test'
+  - index: 6157
+    type: string
+    value: EEPROM test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_eeprom_test
+      Original: 'EEPROM-Test'
+  - index: 6170
+    type: string
+    value: faulty
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_eeprom_test
+      Original: 'fehlerhaft'
+  - index: 6171
+    type: string
+    value: Checksum
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_eeprom_test
+      Original: 'Checksumme'
+  - index: 6185
+    type: string
+    value: A/D test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ad_test
+      Original: 'A/D-Test'
+  - index: 6190
+    type: string
+    value: A/D test
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ad_test
+      Original: 'A/D-Test'
+  - index: 6203
+    type: string
+    value: faulty
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_ad_test
+      Original: 'fehlerhaft'
+  - index: 6246
+    type: string
+    value: not yet implemented !
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehlt
+      Original: 'noch nicht implementiert !'
+  - index: 6261
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 6263
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 6268
+    type: string
+    value: Variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 6269
+    type: string
+    value: "ECU looked for: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 6270
+    type: string
+    value: "' not found. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 6271
+    type: string
+    value: "ECU found: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 6273
+    type: string
+    value: The program will stop!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 6296
+    type: string
+    value: Version check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 6297
+    type: string
+    value: "Versions don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 6298
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 6299
+    type: string
+    value: Language variant check
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 6300
+    type: string
+    value: "Language variants don't match. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 6301
+    type: string
+    value: Malfunction is possible!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main_5_0
+    slot: 3
+    value: Coding
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main_5_0
+    slot: 4
+    value: Faults
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_5_0
+    slot: 7
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_main_5_0
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_5_0
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_5_0
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_5_0
+    slot: 10
+    value: End
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_idpshd
+    slot: 2
+    value: Read PS
+    notes: "Original: 'PS lesen'"
+  - kind: menu_item
+    parent: m_idpshd
+    slot: 3
+    value: Read HD
+    notes: "Original: 'HD lesen'"
+  - kind: menu_item
+    parent: m_idpshd
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_idpshd
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_code
+    slot: 1
+    value: -> File
+    notes: "Original: '-> Datei'"
+  - kind: menu_item
+    parent: m_code
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_code
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 3
+    value: Read stamp
+    notes: "Original: 'Pr. lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 4
+    value: Clr stamp
+    notes: "Original: 'Pr. löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 2
+    value: ECU digi
+    notes: "Original: 'Digi SG'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Onl. gen.
+    notes: "Original: 'Onl. allg'"
+  - kind: menu_item
+    parent: m_status
+    slot: 6
+    value: Calibr.
+    notes: "Original: 'Abgleich'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Select
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Overall
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: w/o Quit
+    notes: "Original: 'ohne Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 7
+    value: with Quit
+    notes: "Original: 'mit Quit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher_5_0
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher_5_0
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher_5_2
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher_5_2
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 1
+    value: Write ID
+    notes: "Original: 'ID schr.'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 2
+    value: Read ID
+    notes: "Original: 'ID lesen'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 3
+    value: Write COD
+    notes: "Original: 'COD schr.'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 4
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 6
+    value: Calibr.
+    notes: "Original: 'Abgleich'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 7
+    value: ECU reset
+    notes: "Original: 'SG-Reset'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_entwickler_5_0
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 1
+    value: Write ID
+    notes: "Original: 'ID schr.'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 2
+    value: Read ID
+    notes: "Original: 'ID lesen'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 3
+    value: Write COD
+    notes: "Original: 'COD schr.'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 4
+    value: Memory
+    notes: "Original: 'Speicher'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 6
+    value: Calibr.
+    notes: "Original: 'Abgleich'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 7
+    value: Special fn
+    notes: "Original: 'Sonderfkt'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_entwickler_5_2
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_id_lesen
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_id_lesen
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_ps_hd
+    slot: 1
+    value: Read PS
+    notes: "Original: 'PS lesen'"
+  - kind: menu_item
+    parent: m_ps_hd
+    slot: 2
+    value: Write PS
+    notes: "Original: 'PS schr.'"
+  - kind: menu_item
+    parent: m_ps_hd
+    slot: 3
+    value: Read HD
+    notes: "Original: 'HD lesen'"
+  - kind: menu_item
+    parent: m_ps_hd
+    slot: 4
+    value: Write HD
+    notes: "Original: 'HD schr.'"
+  - kind: menu_item
+    parent: m_ps_hd
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_ps_hd
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 2
+    value: current
+    notes: "Original: 'aktuell'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 3
+    value: BMW no.
+    notes: "Original: 'BMW-Nr.'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 4
+    value: HW no.
+    notes: "Original: 'HW-Nr.'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 6
+    value: Date
+    notes: "Original: 'Datum'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 7
+    value: Supplier
+    notes: "Original: 'Lief.'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 8
+    value: -> ECU
+    notes: "Original: '-> SG'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_id_schreiben
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_cod_schreiben
+    slot: 1
+    value: File
+    notes: "Original: 'Datei'"
+  - kind: menu_item
+    parent: m_cod_schreiben
+    slot: 2
+    value: -> ECU
+    notes: "Original: '-> SG'"
+  - kind: menu_item
+    parent: m_cod_schreiben
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_cod_schreiben
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher_schreiben_5_0
+    slot: 7
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_speicher_schreiben_5_0
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher_schreiben_5_0
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_speicher_schreiben_5_2
+    slot: 7
+    value: Clear
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_speicher_schreiben_5_2
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_speicher_schreiben_5_2
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status_kl30
+    slot: 1
+    value: Clear
+    notes: "Original: 'löschen'"
+  - kind: menu_item
+    parent: m_status_kl30
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status_kl30
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_0
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_0
+    slot: 2
+    value: Preset
+    notes: "Original: 'Vorgeben'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_0
+    slot: 4
+    value: LWS status
+    notes: "Original: 'LWS-Status'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_0
+    slot: 6
+    value: w/o Quit
+    notes: "Original: 'ohne Quit'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_0
+    slot: 7
+    value: with Quit
+    notes: "Original: 'mit Quit'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_0
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_0
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 1
+    value: Read
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 2
+    value: Preset
+    notes: "Original: 'Vorgeben'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 4
+    value: LWS status
+    notes: "Original: 'LWS-Status'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 5
+    value: Cal. diag
+    notes: "Original: 'Abgl Dia'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 6
+    value: Cal. CAN
+    notes: "Original: 'Abgl CAN'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 7
+    value: Mileage
+    notes: "Original: 'KM-Stand'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_abgleich_entwickler_5_2
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_sonderfunktionen
+    slot: 1
+    value: ECU reset
+    notes: "Original: 'SG-Reset'"
+  - kind: menu_item
+    parent: m_sonderfunktionen
+    slot: 2
+    value: ROM test
+    notes: "Original: 'ROM-Test'"
+  - kind: menu_item
+    parent: m_sonderfunktionen
+    slot: 3
+    value: RAM test
+    notes: "Original: 'RAM-Test'"
+  - kind: menu_item
+    parent: m_sonderfunktionen
+    slot: 4
+    value: EEPROM test
+    notes: "Original: 'EEPROM-Test'"
+  - kind: menu_item
+    parent: m_sonderfunktionen
+    slot: 5
+    value: A/D test
+    notes: "Original: 'A/D-Test'"
+  - kind: menu_item
+    parent: m_sonderfunktionen
+    slot: 9
+    value: Print
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_sonderfunktionen
+    slot: 10
+    value: Back
+    notes: "Original: 'Zurück'"
+  - kind: line
+    parent: s_code
+    slot: 7
+    value: Checksum
+    notes: "Original: 'Checksumme'"
+  - kind: line
+    parent: s_status_digital
+    slot: 0
+    value: CAN driver voltage
+    notes: "Original: 'Spannung CAN-Treiber'"
+  - kind: line
+    parent: s_status_digital
+    slot: 1
+    value: Base sensor voltage
+    notes: "Original: 'Spannung Basissensor'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 0
+    value: LWS factory new
+    notes: "Original: 'LWS fabrikneu'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 1
+    value: LWS after power-on reset
+    notes: "Original: 'LWS nach Power on Reset'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 2
+    value: LWS after watchdog reset
+    notes: "Original: 'LWS nach Watchdog Reset'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 3
+    value: Steering wheel revolution information missing
+    notes: "Original: 'Lenkradumdrehungsinformation fehlt'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 4
+    value: Filter not yet initialised
+    notes: "Original: 'Filter noch nicht initialisiert'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 5
+    value: LWS in calibration mode
+    notes: "Original: 'LWS im Abgleichmodus'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 6
+    value: CAN initialisation
+    notes: "Original: 'CAN Initialisierung'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 7
+    value: ASC2 message received
+    notes: "Original: 'ASC2-Botschaft empfangen'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 8
+    value: "ASC3 message: calibration received"
+    notes: "Original: 'ASC3-Botschaft: Abgleich empfangen'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 9
+    value: "ASC3 message: yaw rate received"
+    notes: "Original: 'ASC3-Botschaft: Giergeschw. empfangen'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 10
+    value: CAN version received
+    notes: "Original: 'CAN-Stand empfangen'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 11
+    value: LWS suitable for CAN version
+    notes: "Original: 'LWS für CAN-Stand geeignet'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 12
+    value: CAN blocked for sending
+    notes: "Original: 'CAN für Senden gesperrt'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 13
+    value: CAN blocked
+    notes: "Original: 'CAN gesperrt'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 14
+    value: "Scheduler status: SDL_ZYKL_SYC"
+    notes: "Original: 'Schedulerstatus: SDL_ZYKL_SYC'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 15
+    value: "Scheduler status: SDL_ZYKL_START"
+    notes: "Original: 'Schedulerstatus: SDL_ZYKL_START'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 16
+    value: "Scheduler status: SDL_LWR"
+    notes: "Original: 'Schedulerstatus: SDL_LWR'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 17
+    value: "Scheduler status: SDL_ASC2"
+    notes: "Original: 'Schedulerstatus: SDL_ASC2'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 18
+    value: "Scheduler status: SDL_PSI_PKT"
+    notes: "Original: 'Schedulerstatus: SDL_PSI_PKT'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 19
+    value: "Scheduler status: SDL_VIR_SENS"
+    notes: "Original: 'Schedulerstatus: SDL_VIR_SENS'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 20
+    value: "Scheduler status: SDL_KLASS"
+    notes: "Original: 'Schedulerstatus: SDL_KLASS'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 21
+    value: "Scheduler status: SDL_STAT_ERR"
+    notes: "Original: 'Schedulerstatus: SDL_STAT_ERR'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 22
+    value: "Scheduler status: SDL_LWS1_TR"
+    notes: "Original: 'Schedulerstatus: SDL_LWS1_TR'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 23
+    value: "Scheduler status: SDL_INIT_MOD"
+    notes: "Original: 'Schedulerstatus: SDL_INIT_MOD'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 24
+    value: "Scheduler status: ASC2_SYC1_MOD"
+    notes: "Original: 'Schedulerstatus: ASC2_SYC1_MOD'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 25
+    value: "Scheduler status: ASC2_SYC2_MOD"
+    notes: "Original: 'Schedulerstatus: ASC2_SYC2_MOD'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 26
+    value: "Scheduler status: ASC2_ASYC_MOD"
+    notes: "Original: 'Schedulerstatus: ASC2_ASYC_MOD'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 27
+    value: "Scheduler status: SDL_SLOW_MOD"
+    notes: "Original: 'Schedulerstatus: SDL_SLOW_MOD'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 28
+    value: "Scheduler status: SDL_NACHLF_MOD"
+    notes: "Original: 'Schedulerstatus: SDL_NACHLF_MOD'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 29
+    value: "Scheduler status: SDL_CAN_ERR_MOD"
+    notes: "Original: 'Schedulerstatus: SDL_CAN_ERR_MOD'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 30
+    value: "Fault: undervoltage"
+    notes: "Original: 'Fehler: Unterspannung'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 31
+    value: "Fault: sensor current"
+    notes: "Original: 'Fehler: Sensorstrom'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 32
+    value: "Fault: 90 degree fault (calibration)"
+    notes: "Original: 'Fehler: 90 Grad Fehler (Abgleich)'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 33
+    value: "Fault: 90 degree fault"
+    notes: "Original: 'Fehler: 90 Grad Fehler'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 34
+    value: "Fault: EEPROM"
+    notes: "Original: 'Fehler: EEPROM'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 35
+    value: "Fault: A/D converter"
+    notes: "Original: 'Fehler: A/D-Wandler'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 36
+    value: "Fault: ROM checksum"
+    notes: "Original: 'Fehler: ROM Checksumme'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 37
+    value: "Fault: RAM"
+    notes: "Original: 'Fehler: RAM'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 38
+    value: "Fault: ASC2 message missing"
+    notes: "Original: 'Fehler: ASC2-Botsch. fehlt'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 39
+    value: "Fault: CAN version wrong"
+    notes: "Original: 'Fehler: CAN-Stand falsch'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 40
+    value: "Fault: vehicle assignment"
+    notes: "Original: 'Fehler: Fahrzeugzuordnung'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 41
+    value: "Fault: CAN bus off"
+    notes: "Original: 'Fehler: CAN-Bus off'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 42
+    value: "Fault: steering wheel angle rate too high"
+    notes: "Original: 'Fehler: LRW-Geschw. zu groß'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 43
+    value: "Fault: steering range exceeded"
+    notes: "Original: 'Fehler: Einschlagsbereich überschritten'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 44
+    value: "Fault: invalid program sequence"
+    notes: "Original: 'Fehler: ungültiger Programmablauf'"
+  - kind: line
+    parent: s_status_sg_digital
+    slot: 45
+    value: "Fault: watchdog"
+    notes: "Original: 'Fehler: Watchdog'"
+  - kind: line
+    parent: s_status_analog
+    slot: 0
+    value: Sensor wiper voltage 1,sensor wiper voltage 2
+    notes: "Original: 'Sensor Schleifer-Spannung 1,Sensor Schleifer-Spannung 2'"
+  - kind: line
+    parent: s_status_analog
+    slot: 1
+    value: Sensor current,voltage terminal 87
+    notes: "Original: 'Sensor Strom,Spannung Klemme 87'"
+  - kind: line
+    parent: s_status_online_allgemein
+    slot: 0
+    value: Steering angle,steering angle rate
+    notes: "Original: 'Lenkwinkel,Lenkwinkelgeschwindigkeit'"
+  - kind: line
+    parent: s_status_online_allgemein
+    slot: 1
+    value: Vehicle speed,program cycle time
+    notes: "Original: 'Fahrzeuggeschwindigkeit,Programmdurchlaufzeit'"
+  - kind: line
+    parent: s_status_online_allgemein
+    slot: 2
+    value: synthetic steering wheel angle,steering wheel angle difference
+    notes: "Original: 'synthetischer Lenkradwinkel,Lenkradwinkeldifferenz'"
+  - kind: line
+    parent: s_status_online_virtuell
+    slot: 0
+    value: Wheel speed front left,wheel speed front right
+    notes: "Original: 'Radgeschwindigkeit links vorne,Radgeschwindigkeit rechts vorne'"
+  - kind: line
+    parent: s_status_online_virtuell
+    slot: 1
+    value: Wheel speed rear left,wheel speed rear right
+    notes: "Original: 'Radgeschwindigkeit links hinten,Radgeschwindigkeit rechts hinten'"
+  - kind: line
+    parent: s_status_online_virtuell
+    slot: 2
+    value: Yaw rate,lateral acceleration
+    notes: "Original: 'Gierwinkelgeschwindigkeit,Querbeschleunigung'"
+  - kind: line
+    parent: s_status_online_virtuell
+    slot: 3
+    value: synthetic steering wheel angle
+    notes: "Original: 'synthetischer Lenkradwinkel'"
+  - kind: line
+    parent: s_status_abgleich_5_0
+    slot: 0
+    value: Steering wheel angle offset
+    notes: "Original: 'Lrw-Offset'"
+  - kind: line
+    parent: s_status_abgleich_5_0
+    slot: 2
+    value: Chassis number
+    notes: "Original: 'Fahrgestellnummer'"
+  - kind: line
+    parent: s_status_abgleich_5_0
+    slot: 3
+    value: LWS factory new
+    notes: "Original: 'LWS fabrikneu'"
+  - kind: line
+    parent: s_status_abgleich_5_2
+    slot: 0
+    value: Steering wheel angle offset
+    notes: "Original: 'Lrw-Offset'"
+  - kind: line
+    parent: s_status_abgleich_5_2
+    slot: 2
+    value: Chassis number
+    notes: "Original: 'Fahrgestellnummer'"
+  - kind: line
+    parent: s_status_abgleich_5_2
+    slot: 3
+    value: Calibration counter diagnosis
+    notes: "Original: 'Abgleichzähler Diagnose'"
+  - kind: line
+    parent: s_status_abgleich_5_2
+    slot: 4
+    value: Calibration counter CAN bus
+    notes: "Original: 'Abgleichzähler CAN-Bus'"
+  - kind: line
+    parent: s_status_abgleich_5_2
+    slot: 5
+    value: Mileage
+    notes: "Original: 'KM-Stand'"
+  - kind: line
+    parent: s_status_abgleich_5_2
+    slot: 6
+    value: LWS factory new
+    notes: "Original: 'LWS fabrikneu'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 1
+    value: Terminal 87
+    notes: "Original: 'Klemme 87'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 2
+    value: CAN driver voltage
+    notes: "Original: 'Spannung CAN-Treiber'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 3
+    value: Base sensor voltage
+    notes: "Original: 'Spannung Basissensor'"
+  - kind: line
+    parent: s_steuern_digital
+    slot: 7
+    value: Calibration button
+    notes: "Original: 'Abgleichtaster'"

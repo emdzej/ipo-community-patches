@@ -1,0 +1,2306 @@
+inpax_patch_version: 1
+original:
+  name: TELEFON.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 11ae0f36f705da70da56be3146eaaddcf29be811f67341ca9546bd374b6814e9
+target_encoding: cp1252
+description: |-
+  Polish translation of TELEFON.IPO, the INPA script for the E46 telephone module: menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:38.990Z
+patches:
+  - index: 39
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function chr
+      Original: 'Error: Handle'
+  - index: 51
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function asc
+      Original: 'Error: Handle'
+  - index: 62
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function filedelete
+      Original: 'Error: Handle'
+  - index: 70
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function fileexist
+      Original: 'Error: Handle'
+  - index: 86
+    type: string
+    value: "Blad: Handle"
+    notes: |-
+      usage: ui — messagebox#1 — in function longtohexstring
+      Original: 'Error: Handle'
+  - index: 153
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 179
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_bit
+      Original: 'Hauptmenü'
+  - index: 217
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_jbit
+      Original: 'Hauptmenü'
+  - index: 267
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_bit2
+      Original: 'Hauptmenü'
+  - index: 308
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_ulf
+      Original: 'Hauptmenü'
+  - index: 352
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_stest_ulf
+      Original: 'Steuern'
+  - index: 365
+    type: string
+    value: Wyciszenie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_stest_ulf item 1
+      Original: 'Mute'
+  - index: 366
+    type: string
+    value: Wlaczanie wyciszenia ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_stest_ulf item 1
+      Original: 'Mute wird eingeschaltet ! ...bitte warten...'
+  - index: 381
+    type: string
+    value: Wyciszenie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_stest_ulf item 2
+      Original: 'Mute'
+  - index: 382
+    type: string
+    value: Wylaczanie wyciszenia ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_stest_ulf item 2
+      Original: 'Mute wird ausgeschaltet ! ...bitte warten...'
+  - index: 397
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_stest_ulf item 3
+      Original: 'Fehlerspeicher löschen'
+  - index: 400
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_stest_ulf item 3
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 414
+    type: string
+    value: Autotest
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_stest_ulf item 3
+      Original: 'Selbsttest'
+  - index: 415
+    type: string
+    value: Autotest zostal uruchomiony
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_stest_ulf item 3
+      Original: 'Der Selbsttest wurde ausgelöst'
+  - index: 420
+    type: string
+    value: Autotest zostal uruchomiony
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_stest_ulf item 3
+      Original: 'Der Selbsttest wurde ausgelöst'
+  - index: 426
+    type: string
+    value: " sekund pozostalo"
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_stest_ulf item 3
+      Original: ' Sekunden verbleiben'
+  - index: 439
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_stest_ulf item 3
+      Original: 'Fehlerspeicher lesen'
+  - index: 442
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_stest_ulf item 3
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 455
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_stest_ulf item 3
+      Original: 'Fehlerspeicher lesen'
+  - index: 470
+    type: string
+    value: Bluetooth - wlaczanie trybu wykrywania ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_stest_ulf item 5
+      Original: 'Bluetooth - Erkennunksmodus wird eingeschaltet ! ...bitte warten...'
+  - index: 486
+    type: string
+    value: Usuwanie polaczenia Bluetooth ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_stest_ulf item 6
+      Original: 'Bluetoothverbindung wird geloescht ! ...bitte warten...'
+  - index: 501
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main_telibus
+      Original: 'Hauptmenü'
+  - index: 525
+    type: string
+    value: Zapisz plik DOM
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_main_telibus item 7
+      Original: 'DOM File schreiben'
+  - index: 528
+    type: string
+    value: Odczyt danych
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_main_telibus item 7
+      Original: 'Die Daten werden ausgelesen'
+  - index: 662
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 671
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 674
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 688
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 697
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 700
+    type: string
+    value: Kasowanie pamieci bledow!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wird gelöscht!'
+  - index: 719
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 722
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 735
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 749
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler_ulf
+      Original: 'Fehlerspeicher'
+  - index: 758
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_ulf item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 761
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_ulf item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 775
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_ulf item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 784
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_ulf item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 787
+    type: string
+    value: Kasowanie pamieci bledow!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_ulf item 2
+      Original: 'Der Fehlerspeicher wird gelöscht!'
+  - index: 806
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler_ulf item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 809
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler_ulf item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 822
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler_ulf item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 834
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_telibus
+      Original: 'Steuern'
+  - index: 869
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_telibus item 3
+      Original: 'Steuern'
+  - index: 870
+    type: string
+    value: Test przyciskow E-Call B-Call ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_telibus item 3
+      Original: 'E-Call B-Call Button Test wird ausgefuehrt ! ...bitte warten...'
+  - index: 891
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_telibus item 3
+      Original: 'Fehlerspeicher lesen'
+  - index: 894
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_telibus item 3
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 907
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_steuern_telibus item 3
+      Original: 'Fehlerspeicher lesen'
+  - index: 920
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_telibus item 4
+      Original: 'Steuern'
+  - index: 921
+    type: string
+    value: Wlaczanie Bluetooth ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_telibus item 4
+      Original: 'Bluetooth wird eingeschaltet ! ...bitte warten...'
+  - index: 936
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_telibus item 5
+      Original: 'Steuern'
+  - index: 937
+    type: string
+    value: Wylaczanie Bluetooth ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_telibus item 5
+      Original: 'Bluetooth wird ausgeschaltet ! ...bitte warten...'
+  - index: 952
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_telibus item 7
+      Original: 'Steuern'
+  - index: 953
+    type: string
+    value: Wylaczanie E-Call ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxopen#6 — in menu m_steuern_telibus item 7
+      Original: 'E-Call wird ausgeschaltet ! ...bitte warten...'
+  - index: 972
+    type: string
+    value: Wlacz tryb transportowy
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_telibus item 8
+      Original: 'Transportmodus einschalten'
+  - index: 975
+    type: string
+    value: Wlaczanie trybu transportowego ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_telibus item 8
+      Original: 'Der Transportmodus wird eingeschaltet! ... bitte warten'
+  - index: 994
+    type: string
+    value: Wylacz tryb transportowy
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_telibus item 18
+      Original: 'Transportmodus ausschalten'
+  - index: 997
+    type: string
+    value: Wylaczanie trybu transportowego ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_telibus item 18
+      Original: 'Der Transportmodus wird ausgeschaltet! ... bitte warten'
+  - index: 1026
+    type: string
+    value: Sterowanie E-Call
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_ecall
+      Original: 'Steuern E-Call'
+  - index: 1039
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_ecall item 3
+      Original: 'Steuern'
+  - index: 1042
+    type: string
+    value: Wlaczanie E-Call ! ...prosze czekac...
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_ecall item 3
+      Original: 'E-Call wird eingeschaltet ! ...bitte warten...'
+  - index: 1058
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_ecall item 3
+      Original: 'Steuern'
+  - index: 1061
+    type: string
+    value: Wlaczanie trybu transportowego ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_ecall item 3
+      Original: 'Der Transportmodus wird eingeschaltet! ... bitte warten'
+  - index: 1078
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 1094
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 1111
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 1121
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 1145
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 1150
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1155
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1160
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1165
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1170
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1175
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 1180
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1185
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1190
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1196
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit
+      Original: 'Hauptmenü'
+  - index: 1212
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: 'BMW Teilenummer'
+  - index: 1229
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: 'Herstelldatum'
+  - index: 1239
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: 'KW / Jahr'
+  - index: 1263
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '< F1 >  Information'
+  - index: 1268
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1273
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1278
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1283
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1288
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1293
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '< F10>  Ende'
+  - index: 1298
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1303
+    type: string
+    value: <Shift> + < F3 >  Stempel kontrolny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '<Shift> + < F3 >  Prüfstempel'
+  - index: 1308
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1313
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1319
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit
+      Original: 'Hauptmenü'
+  - index: 1335
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: 'BMW Teilenummer'
+  - index: 1352
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: 'Herstelldatum'
+  - index: 1362
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: 'KW / Jahr'
+  - index: 1386
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F1 >  Information'
+  - index: 1391
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1396
+    type: string
+    value: < F3 >  Autotest
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F3 >  Selbsttest'
+  - index: 1401
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1406
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1411
+    type: string
+    value: < F6 >  Diagnoza START/dalej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F6 >  Diagnose START/weiter'
+  - index: 1416
+    type: string
+    value: < F7 >  Diagnoza KONIEC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F7 >  Diagnose ENDE'
+  - index: 1421
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1426
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1431
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '< F10>  Ende'
+  - index: 1436
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1441
+    type: string
+    value: <Shift> + < F3 >  Stempel kontrolny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '<Shift> + < F3 >  Prüfstempel'
+  - index: 1451
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1456
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_jbit line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1462
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2
+      Original: 'Hauptmenü'
+  - index: 1478
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: 'BMW Teilenummer'
+  - index: 1495
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: 'Herstelldatum'
+  - index: 1505
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: 'KW / Jahr'
+  - index: 1529
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F1 >  Information'
+  - index: 1534
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1539
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1544
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1549
+    type: string
+    value: < F6 >  Zaloguj sluchawke
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F6 >  Hörer anmelden'
+  - index: 1554
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1559
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1564
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '< F10>  Ende'
+  - index: 1569
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1574
+    type: string
+    value: <Shift> + < F3 >  Stempel kontrolny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '<Shift> + < F3 >  Prüfstempel'
+  - index: 1579
+    type: string
+    value: <Shift> + < F6 >  Wyloguj wszystkie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '<Shift> + < F6 >  alle abmelden'
+  - index: 1584
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1589
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_bit2 line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1595
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf
+      Original: 'Hauptmenü'
+  - index: 1611
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: 'BMW Teilenummer'
+  - index: 1628
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: 'Herstelldatum'
+  - index: 1638
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: 'KW / Jahr'
+  - index: 1662
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F1 >  Information'
+  - index: 1667
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1672
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1677
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1682
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F6 >  Steuern'
+  - index: 1687
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1692
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1697
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '< F10>  Ende'
+  - index: 1702
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1707
+    type: string
+    value: <Shift> + < F3 >  Stempel kontrolny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '<Shift> + < F3 >  Prüfstempel'
+  - index: 1712
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1717
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_ulf line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1723
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus
+      Original: 'Hauptmenü'
+  - index: 1739
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: 'BMW Teilenummer'
+  - index: 1756
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: 'Herstelldatum'
+  - index: 1766
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: 'KW / Jahr'
+  - index: 1790
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F1 >  Information'
+  - index: 1795
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F2 >  Identifikation'
+  - index: 1800
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 1805
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F5 >  Status lesen'
+  - index: 1810
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F6 >  Steuern'
+  - index: 1815
+    type: string
+    value: < F7 >  Dokumentuj plik DOM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F7 >  Doku DOM File'
+  - index: 1820
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1825
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1830
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '< F10>  Ende'
+  - index: 1835
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 1840
+    type: string
+    value: <Shift> + < F3 >  Stempel kontrolny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '<Shift> + < F3 >  Prüfstempel'
+  - index: 1845
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1850
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main_telibus line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1855
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 1860
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 1874
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 1888
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 1902
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 1916
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 1930
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 1944
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 1958
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 1973
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 1987
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 2003
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 2020
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 2037
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 2054
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 2071
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 2088
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 2105
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 2122
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 2132
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 2156
+    type: string
+    value: Typ telefonu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Telefontyp'
+  - index: 2173
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit
+      Original: 'Identifikation'
+  - index: 2189
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'BMW Teilenummer'
+  - index: 2206
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'Hardwarenummer'
+  - index: 2223
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'Softwarenummer'
+  - index: 2240
+    type: string
+    value: Nr dostawcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'Lieferanten-Nr.'
+  - index: 2257
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'Codier-Index'
+  - index: 2274
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'Diagnose-Index'
+  - index: 2291
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'Bus-Index'
+  - index: 2308
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'Herstelldatum'
+  - index: 2318
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_bit line 0
+      Original: 'KW / Jahr'
+  - index: 2342
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit
+      Original: 'Identifikation'
+  - index: 2358
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'BMW Teilenummer'
+  - index: 2375
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'Hardwarenummer'
+  - index: 2392
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'Softwarenummer'
+  - index: 2409
+    type: string
+    value: Nr dostawcy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'Lieferanten-Nr.'
+  - index: 2426
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'Codier-Index'
+  - index: 2443
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'Diagnose-Index'
+  - index: 2460
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'Bus-Index'
+  - index: 2477
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'Herstelldatum'
+  - index: 2487
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident_jbit line 0
+      Original: 'KW / Jahr'
+  - index: 2511
+    type: string
+    value: START DIAG
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_start_jbit
+      Original: 'DIAG START'
+  - index: 2525
+    type: string
+    value: KONIEC DIAG
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ende_jbit
+      Original: 'DIAG ENDE'
+  - index: 2561
+    type: string
+    value: Autotest
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_jbit
+      Original: 'Selbsttest'
+  - index: 2585
+    type: string
+    value: Test SRAM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_jbit line 0
+      Original: 'SRAM check'
+  - index: 2602
+    type: string
+    value: Test FLASH ROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_jbit line 0
+      Original: 'FLASH ROM check'
+  - index: 2619
+    type: string
+    value: Test EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_jbit line 0
+      Original: 'EEPROM check'
+  - index: 2636
+    type: string
+    value: Test komunikacji z telefonem
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_jbit line 0
+      Original: 'Comm with phone check'
+  - index: 2653
+    type: string
+    value: Zaloguj sluchawke
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sbdhan_bit2
+      Original: 'Hörer anmelden'
+  - index: 2667
+    type: string
+    value: Wyloguj wszystkie sluchawki
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_sbdhab_bit2
+      Original: 'alle Hörer abmelden'
+  - index: 2681
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf
+      Original: 'Steuern'
+  - index: 2693
+    type: string
+    value: < F1 >  WYCISZENIE WL.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F1 >  MUTE EIN'
+  - index: 2698
+    type: string
+    value: < F2 >  WYCISZENIE WYL.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F2 >  MUTE AUS'
+  - index: 2703
+    type: string
+    value: < F3 >  Autotest audio
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F3 >  Selbsttest Audio'
+  - index: 2708
+    type: string
+    value: < F5 >  Bluetooth - tryb wykrywania wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F5 >  Bluetooth - Erkennunksmodus ein'
+  - index: 2713
+    type: string
+    value: < F6 >  Usun polaczenie Bluetooth
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F6 >  Bluetoothverbindung loeschen'
+  - index: 2718
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F8 >  Auswahl'
+  - index: 2723
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2728
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '< F10>  Zurück'
+  - index: 2733
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 2738
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_stest_ulf line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2743
+    type: string
+    value: Stempel kontrolny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_pruefstempel
+      Original: 'Prüfstempel'
+  - index: 2759
+    type: string
+    value: Bajt 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_pruefstempel line 0
+      Original: 'Byte 1'
+  - index: 2776
+    type: string
+    value: Bajt 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_pruefstempel line 0
+      Original: 'Byte 2'
+  - index: 2793
+    type: string
+    value: Bajt 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_pruefstempel line 0
+      Original: 'Byte 3'
+  - index: 2810
+    type: string
+    value: Czesc nr nadwozia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_pruefstempel line 0
+      Original: 'Teil-FG.-Nr.'
+  - index: 2827
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 2839
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 2844
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 2849
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 2854
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 2859
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2864
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 2882
+    type: string
+    value: Suma kontrolna EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Checksumme EEPROM'
+  - index: 2893
+    type: string
+    value: Test zapisu/odczytu EEPROM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Schreib-Lesetest EEPROM'
+  - index: 2904
+    type: string
+    value: Przewod do nadajnika/odbiornika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Leitung zum S/E-Geraet'
+  - index: 2915
+    type: string
+    value: Czytnik kart
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Kartenleser'
+  - index: 2924
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit
+      Original: 'Status lesen'
+  - index: 2940
+    type: string
+    value: "Cieply restart z powodu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit line 0
+      Original: 'Warmstart wegen:'
+  - index: 2947
+    type: string
+    value: Zacisk R
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit line 0
+      Original: 'Klemme R'
+  - index: 2969
+    type: string
+    value: Magistrala telefonu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit line 0
+      Original: 'Telefonbus'
+  - index: 2980
+    type: string
+    value: Magistrala akcesoriow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit line 0
+      Original: 'Zubehörbus'
+  - index: 2991
+    type: string
+    value: timer resetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit line 0
+      Original: 'reset-timer'
+  - index: 3002
+    type: string
+    value: Typ telefonu kom.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit line 1
+      Original: 'Handytyp'
+  - index: 3019
+    type: string
+    value: wewn. sw
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_bit line 1
+      Original: 'interne sw'
+  - index: 3036
+    type: string
+    value: Odczyt statusu IO
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_jbit
+      Original: 'IO Status lesen'
+  - index: 3052
+    type: string
+    value: "Cieply restart z powodu:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_jbit line 0
+      Original: 'Warmstart wegen:'
+  - index: 3070
+    type: string
+    value: Glosnosc rozmowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_jbit line 0
+      Original: 'Sprechlautstaerke'
+  - index: 3084
+    type: string
+    value: Glosnosc dzwonka
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_jbit line 0
+      Original: 'Klingellautstaerke'
+  - index: 3098
+    type: string
+    value: Wyciszenie radia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_jbit line 0
+      Original: 'Radio Mute'
+  - index: 3109
+    type: string
+    value: Status DSP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_jbit line 0
+      Original: 'DSP-Status'
+  - index: 3118
+    type: string
+    value: Odczyt statusu IO
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ulf
+      Original: 'IO Status lesen'
+  - index: 3144
+    type: string
+    value: Przycisk funkcyjny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ulf line 0
+      Original: 'Funktionstaste'
+  - index: 3151
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ulf line 0
+      Original: 'ein '
+  - index: 3152
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ulf line 0
+      Original: 'aus'
+  - index: 3155
+    type: string
+    value: Zacisk R
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ulf line 0
+      Original: 'Klemme R'
+  - index: 3162
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_ulf line 0
+      Original: 'ein '
+  - index: 3163
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_ulf line 0
+      Original: 'aus'
+  - index: 3181
+    type: string
+    value: Numer alarmowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_ulf line 1
+      Original: 'Notruf-Nummer'
+  - index: 3216
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus
+      Original: 'Status lesen'
+  - index: 3228
+    type: string
+    value: "Typ TCU:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus line 0
+      Original: 'TCU-Type:'
+  - index: 3262
+    type: string
+    value: Status przycisku E-Call
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus line 0
+      Original: 'E-Call Taster Status'
+  - index: 3272
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_telibus line 0
+      Original: 'ein '
+  - index: 3273
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_telibus line 0
+      Original: 'aus'
+  - index: 3276
+    type: string
+    value: Status przycisku B-Call
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus line 0
+      Original: 'B-Call Taster Status'
+  - index: 3286
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_telibus line 0
+      Original: 'ein '
+  - index: 3287
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_telibus line 0
+      Original: 'aus'
+  - index: 3294
+    type: string
+    value: Status przycisku E-Call
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus line 0
+      Original: 'E-Call Taster Status'
+  - index: 3304
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_telibus line 0
+      Original: 'ein '
+  - index: 3305
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_telibus line 0
+      Original: 'aus'
+  - index: 3308
+    type: string
+    value: Status przycisku B-Call
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus line 0
+      Original: 'B-Call Taster Status'
+  - index: 3318
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_telibus line 0
+      Original: 'ein '
+  - index: 3319
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_telibus line 0
+      Original: 'aus'
+  - index: 3341
+    type: string
+    value: Status Bluetooth
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus line 0
+      Original: 'Bluetooth Status'
+  - index: 3348
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_telibus line 0
+      Original: 'ein '
+  - index: 3349
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_telibus line 0
+      Original: 'aus'
+  - index: 3356
+    type: string
+    value: Status przelacznika Bluetooth
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_telibus line 0
+      Original: 'Bluetooth Schalter Status'
+  - index: 3363
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status_telibus line 0
+      Original: 'ein '
+  - index: 3364
+    type: string
+    value: wyl.
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status_telibus line 0
+      Original: 'aus'
+  - index: 3365
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus
+      Original: 'Ansteuern'
+  - index: 3378
+    type: string
+    value: < F3 >  Test przyciskow E-Call B-Call
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '< F3 >  E-Call B-Call Button Test'
+  - index: 3383
+    type: string
+    value: < F4 >  Bluetooth WLACZ
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '< F4 >  Bluetooth EIN-schalten'
+  - index: 3388
+    type: string
+    value: < F5 >  Bluetooth WYLACZ
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '< F5 >  Bluetooth AUS-schalten'
+  - index: 3393
+    type: string
+    value: < F8 >  Tryb transportowy WL.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '< F8 >  Transportmode EIN'
+  - index: 3398
+    type: string
+    value: <Shift> + < F8 >  Tryb transportowy WYL.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '<Shift> + < F8 >  Transportmode AUS'
+  - index: 3403
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 3408
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '< F10>  Zurück'
+  - index: 3413
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_telibus line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 3429
+    type: string
+    value: E-Call zostal dezaktywowany. Po aktywacji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ecall
+      Original: 'E-Call wurde deaktiviert. Nach Aktivierung wird'
+  - index: 3434
+    type: string
+    value: automatycznie ustawiany jest tryb transportowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ecall
+      Original: 'automatisch der Transportmodus gesetzt'
+  - index: 3439
+    type: string
+    value: Czy chcesz ...
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ecall
+      Original: 'Wollen sie ...'
+  - index: 3446
+    type: string
+    value: < F3 >  Aktywuj E-Call i ustaw tryb transportowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ecall line 0
+      Original: '< F3 >  E-Call aktivieren und Transportmodus setzen'
+  - index: 3451
+    type: string
+    value: < F6 >  Pozostaw E-Call wylaczony i kontynuuj
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ecall line 0
+      Original: '< F6 >  E-Call deaktiviert lassen und fortfahren'
+  - index: 3456
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ecall line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 3461
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_ecall line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 3469
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 3484
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3486
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3495
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 3496
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 3497
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 3498
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 3500
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 3515
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 3538
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 3539
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 3540
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_bit
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_bit
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_bit
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_bit
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_bit
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_bit
+    slot: 13
+    value: Nr nadw.
+    notes: "Original: 'FG-Nr.'"
+  - kind: menu_item
+    parent: m_main_bit
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 3
+    value: Autotest
+    notes: "Original: 'Selbsttest'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 6
+    value: START DIAG
+    notes: "Original: 'DIAG START'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 7
+    value: KONIEC DIAG
+    notes: "Original: 'DIAG ENDE'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 13
+    value: Nr nadw.
+    notes: "Original: 'FG-Nr.'"
+  - kind: menu_item
+    parent: m_main_jbit
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 6
+    value: Zaloguj sl.
+    notes: "Original: 'Hörer anmelden'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 13
+    value: Nr nadw.
+    notes: "Original: 'FG-Nr.'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 16
+    value: Wyloguj wsz.
+    notes: "Original: 'alle Hörer abmelden'"
+  - kind: menu_item
+    parent: m_main_bit2
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 13
+    value: Nr nadw.
+    notes: "Original: 'FG-Nr.'"
+  - kind: menu_item
+    parent: m_main_ulf
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 1
+    value: WYCISZ WL
+    notes: "Original: 'MUTE EIN'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 2
+    value: WYCISZ WYL
+    notes: "Original: 'MUTE AUS'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 5
+    value: BT WYKR
+    notes: "Original: 'BT ERK'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 6
+    value: BT WYL
+    notes: "Original: 'BT AUS'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_stest_ulf
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 7
+    value: Dok. DOM
+    notes: "Original: 'Doku DOM File'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 13
+    value: Nr nadw.
+    notes: "Original: 'FG-Nr.'"
+  - kind: menu_item
+    parent: m_main_telibus
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler_ulf
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler_ulf
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler_ulf
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler_ulf
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler_ulf
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 3
+    value: Test przyc.
+    notes: "Original: 'Button Test'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 4
+    value: BT - WL
+    notes: "Original: 'BT - EIN'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 5
+    value: BT - WYL
+    notes: "Original: 'BT - AUS'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 7
+    value: E-Call DEZAKT
+    notes: "Original: 'E-Call DEAKT'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 8
+    value: Tr.trans.WL
+    notes: "Original: 'Trpmode EIN'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 18
+    value: Tr.trans.WYL
+    notes: "Original: 'Trpmode AUS'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_telibus
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_ecall
+    slot: 3
+    value: E-Call wl.
+    notes: "Original: 'E-Call ein'"
+  - kind: menu_item
+    parent: m_steuern_ecall
+    slot: 6
+    value: Dalej
+    notes: "Original: 'Forts.'"
+  - kind: menu_item
+    parent: m_steuern_ecall
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_ecall
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_status_bit
+    slot: 0
+    value: Cieply restart
+    notes: "Original: 'Warmstart'"
+  - kind: line
+    parent: s_status_jbit
+    slot: 0
+    value: Cieply restart
+    notes: "Original: 'Warmstart'"
+  - kind: line
+    parent: s_status_ulf
+    slot: 0
+    value: Odczyt statusu I/O
+    notes: "Original: 'Status I/O lesen'"
+  - kind: line
+    parent: s_status_ulf
+    slot: 1
+    value: Numer alarmowy
+    notes: "Original: 'Notruf-Nummer'"

@@ -1,0 +1,1809 @@
+inpax_patch_version: 1
+original:
+  name: SZM.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 984e1b16baabd6433276d7e7ff8b935bf64ad38b77eca1fccb16f814531c7da3
+target_encoding: cp1252
+description: |-
+  Polish translation of SZM.IPO, the INPA script for the E46 centre console switch centre (SZM): menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:26.075Z
+patches:
+  - index: 20
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 23
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Steuern'
+  - index: 26
+    type: string
+    value: Pamiec
+    notes: |-
+      usage: ui — setitem#1 — in menu m_main
+      Original: 'Speicher'
+  - index: 108
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 117
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 120
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 133
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 146
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 149
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 162
+    type: string
+    value: Odczyt pamieci shadow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 165
+    type: string
+    value: Odczyt pamieci shadow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 3
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 178
+    type: string
+    value: Odczyt pamieci shadow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 3
+      Original: 'Shadowspeicher lesen'
+  - index: 199
+    type: string
+    value: Drukuj pamiec shadow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 8
+      Original: 'Shadowspeicher drucken'
+  - index: 202
+    type: string
+    value: Odczyt pamieci shadow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 8
+      Original: 'Der Shadowspeicher wird gelesen! ... bitte warten'
+  - index: 215
+    type: string
+    value: Drukuj pamiec shadow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 8
+      Original: 'Shadowspeicher drucken'
+  - index: 228
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 231
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 244
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 256
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_status
+      Original: 'Status lesen'
+  - index: 259
+    type: string
+    value: Fotel aktywny
+    notes: |-
+      usage: ui — setitem#1 — in menu m_status
+      Original: 'Aktivsitz'
+  - index: 262
+    type: string
+    value: Wewn.
+    notes: |-
+      usage: ui — setitem#1 — in menu m_status
+      Original: 'Intern'
+  - index: 319
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 414
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 430
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 447
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 457
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 481
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 486
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 491
+    type: string
+    value: < F3 >  Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F3 >  Codierung'
+  - index: 496
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 501
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 507
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 512
+    type: string
+    value: < F7 >  Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F7 >  Speicher lesen'
+  - index: 517
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 522
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 527
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 532
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 537
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 542
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 547
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 552
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 566
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 580
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 594
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 608
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 622
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 636
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 650
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 665
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 679
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 695
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 712
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 729
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 746
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 763
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 780
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 797
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 814
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 824
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 848
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e46
+      Original: 'Codierung'
+  - index: 864
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e46 line 0
+      Original: 'Code'
+  - index: 881
+    type: string
+    value: Kodowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39
+      Original: 'Codierung'
+  - index: 897
+    type: string
+    value: Kod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 0
+      Original: 'Code'
+  - index: 916
+    type: string
+    value: Funkcja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 1
+      Original: 'Funktion'
+  - index: 921
+    type: string
+    value: Podgrzewanie foteli
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 1
+      Original: 'Sitzheizung'
+  - index: 937
+    type: string
+    value: Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 1
+      Original: 'Sonnenrollo'
+  - index: 953
+    type: string
+    value: Fotel aktywny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 1
+      Original: 'Aktivsitz'
+  - index: 971
+    type: string
+    value: Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 2
+      Original: 'Sonnenrollo'
+  - index: 976
+    type: string
+    value: Czas zmiany kierunku
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 2
+      Original: 'Umkehrzeit'
+  - index: 994
+    type: string
+    value: Czas reakcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 2
+      Original: 'Ansprechzeit'
+  - index: 1014
+    type: string
+    value: Podgrzewanie foteli
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Sitzheizung'
+  - index: 1019
+    type: string
+    value: Temperatura zadana
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Solltemperatur'
+  - index: 1024
+    type: string
+    value: lewo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'links'
+  - index: 1029
+    type: string
+    value: prawo
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'rechts'
+  - index: 1034
+    type: string
+    value: Stopien 1
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Stufe 1'
+  - index: 1039
+    type: string
+    value: Stopien 2
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Stufe 2'
+  - index: 1044
+    type: string
+    value: Stopien 3
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Stufe 3'
+  - index: 1097
+    type: string
+    value: Parametry regulacji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Regelparameter'
+  - index: 1110
+    type: string
+    value: Wylaczenie kontroli wiarygodnosci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Abschalten Plausibilitätsabfrage'
+  - index: 1123
+    type: string
+    value: Prog wylaczenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Abschaltschwelle'
+  - index: 1131
+    type: string
+    value: " [V] "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: ' [Volt] '
+  - index: 1136
+    type: string
+    value: Prog wlaczenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: 'Einschaltschwelle'
+  - index: 1144
+    type: string
+    value: " [V] "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_code_e38_e39 line 3
+      Original: ' [Volt] '
+  - index: 1149
+    type: string
+    value: Odczyt pamieci
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher
+      Original: 'Speicher lesen'
+  - index: 1166
+    type: string
+    value: Adres poczatkowy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Startadresse'
+  - index: 1180
+    type: string
+    value: Liczba
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Anzahl'
+  - index: 1194
+    type: string
+    value: Dane
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_speicher line 0
+      Original: 'Daten'
+  - index: 1213
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 1225
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 1230
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 1235
+    type: string
+    value: < F3 >  Odczyt pamieci shadow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F3 >  Shadowspeicher lesen'
+  - index: 1240
+    type: string
+    value: < F8 >  Drukuj pamiec shadow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F8 >  Shadowspeicher drucken'
+  - index: 1245
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 1250
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 1255
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1260
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 1272
+    type: string
+    value: < F1 >  Podgrzewanie foteli
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F1 >  Sitzheizung'
+  - index: 1278
+    type: string
+    value: < F2 >  Fotel aktywny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F2 >  Aktivsitz'
+  - index: 1283
+    type: string
+    value: < F3 >  Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F3 >  Sonnenrollo'
+  - index: 1288
+    type: string
+    value: < F4 >  Przyciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F4 >  Tasten'
+  - index: 1293
+    type: string
+    value: < F5 >  Zaciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F5 >  Klemmen'
+  - index: 1299
+    type: string
+    value: < F6 >  Stany wewnetrzne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F6 >  Interne Stati'
+  - index: 1310
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F8 >  Auswahl'
+  - index: 1315
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1320
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '< F10>  Ende'
+  - index: 1325
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 1330
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1335
+    type: string
+    value: Podgrzewanie foteli
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sitzheizung_e38
+      Original: 'Sitzheizung'
+  - index: 1353
+    type: string
+    value: Przycisk lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 0
+      Original: 'Taste links'
+  - index: 1362
+    type: string
+    value: Przycisk prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 0
+      Original: 'Taste rechts'
+  - index: 1373
+    type: string
+    value: Stopien lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 1
+      Original: 'Stufe links'
+  - index: 1384
+    type: string
+    value: Stopien prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 1
+      Original: 'Stufe rechts'
+  - index: 1397
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 2
+      Original: '[Grad C]'
+  - index: 1400
+    type: string
+    value: Temperatura zadana lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 2
+      Original: 'Solltemperatur links'
+  - index: 1412
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 2
+      Original: '[Grad C]'
+  - index: 1415
+    type: string
+    value: Temperatura zadana prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 2
+      Original: 'Solltemperatur rechts'
+  - index: 1429
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 3
+      Original: '[Grad C]'
+  - index: 1432
+    type: string
+    value: Temperatura rzeczywista lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 3
+      Original: 'Isttemperatur links'
+  - index: 1444
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 3
+      Original: '[Grad C]'
+  - index: 1447
+    type: string
+    value: Temperatura rzeczywista prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 3
+      Original: 'Isttemperatur rechts'
+  - index: 1461
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 4
+      Original: '[Grad C]'
+  - index: 1464
+    type: string
+    value: Temperatura plytki lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 4
+      Original: 'Platinentemperatur links'
+  - index: 1476
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 4
+      Original: '[Grad C]'
+  - index: 1479
+    type: string
+    value: Temperatura plytki prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 4
+      Original: 'Platinentemperatur rechts'
+  - index: 1496
+    type: string
+    value: Moc lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 5
+      Original: 'Leistung links'
+  - index: 1511
+    type: string
+    value: Moc prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 5
+      Original: 'Leistung rechts'
+  - index: 1525
+    type: string
+    value: Grzanie lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 6
+      Original: 'Heizung links'
+  - index: 1534
+    type: string
+    value: Grzanie prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e38 line 6
+      Original: 'Heizung rechts'
+  - index: 1541
+    type: string
+    value: Podgrzewanie foteli
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sitzheizung_e46
+      Original: 'Sitzheizung'
+  - index: 1559
+    type: string
+    value: Przycisk lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 0
+      Original: 'Taste links'
+  - index: 1568
+    type: string
+    value: Przycisk prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 0
+      Original: 'Taste rechts'
+  - index: 1579
+    type: string
+    value: Stopien lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 1
+      Original: 'Stufe links'
+  - index: 1590
+    type: string
+    value: Stopien prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 1
+      Original: 'Stufe rechts'
+  - index: 1603
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 2
+      Original: '[Grad C]'
+  - index: 1606
+    type: string
+    value: Temperatura rzeczywista lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 2
+      Original: 'Isttemperatur links'
+  - index: 1618
+    type: string
+    value: "[st. C]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 2
+      Original: '[Grad C]'
+  - index: 1621
+    type: string
+    value: Temperatura rzeczywista prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 2
+      Original: 'Isttemperatur rechts'
+  - index: 1638
+    type: string
+    value: Moc lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 3
+      Original: 'Leistung links'
+  - index: 1653
+    type: string
+    value: Moc prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sitzheizung_e46 line 3
+      Original: 'Leistung rechts'
+  - index: 1663
+    type: string
+    value: Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sonnenrollo_e38
+      Original: 'Sonnenrollo'
+  - index: 1681
+    type: string
+    value: Przycisk
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e38 line 0
+      Original: 'Taste'
+  - index: 1692
+    type: string
+    value: Przycisk pilota
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e38 line 1
+      Original: 'Taste Fernbedienung'
+  - index: 1703
+    type: string
+    value: Roleta w gore
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e38 line 2
+      Original: 'Sonnenrollo auf'
+  - index: 1714
+    type: string
+    value: Roleta w dol
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e38 line 3
+      Original: 'Sonnenrollo ab'
+  - index: 1725
+    type: string
+    value: Prad silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e38 line 4
+      Original: 'Motorstrom'
+  - index: 1728
+    type: string
+    value: "[A]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e38 line 4
+      Original: '[Ampere]'
+  - index: 1738
+    type: string
+    value: Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_sonnenrollo_e46
+      Original: 'Sonnenrollo'
+  - index: 1756
+    type: string
+    value: Przycisk
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e46 line 0
+      Original: 'Taste'
+  - index: 1767
+    type: string
+    value: Roleta w gore
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e46 line 1
+      Original: 'Sonnenrollo auf'
+  - index: 1778
+    type: string
+    value: Roleta w dol
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e46 line 2
+      Original: 'Sonnenrollo ab'
+  - index: 1789
+    type: string
+    value: Prad silnika
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e46 line 3
+      Original: 'Motorstrom'
+  - index: 1792
+    type: string
+    value: "[A]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_sonnenrollo_e46 line 3
+      Original: '[Ampere]'
+  - index: 1802
+    type: string
+    value: Fotel aktywny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_aktivsitz_e38
+      Original: 'Aktivsitz'
+  - index: 1820
+    type: string
+    value: Przycisk lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_aktivsitz_e38 line 0
+      Original: 'Taste links'
+  - index: 1829
+    type: string
+    value: Przycisk prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_aktivsitz_e38 line 0
+      Original: 'Taste rechts'
+  - index: 1840
+    type: string
+    value: Fotel aktywny lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_aktivsitz_e38 line 1
+      Original: 'Aktivsitz links'
+  - index: 1849
+    type: string
+    value: Fotel aktywny prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_aktivsitz_e38 line 1
+      Original: 'Aktivsitz rechts'
+  - index: 1856
+    type: string
+    value: Przyciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_tasten_e38
+      Original: 'Tasten'
+  - index: 1874
+    type: string
+    value: Podgrzewanie fotela lewego
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e38 line 0
+      Original: 'Sitzheizung links'
+  - index: 1883
+    type: string
+    value: Fotel aktywny lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e38 line 0
+      Original: 'Aktivsitz links'
+  - index: 1892
+    type: string
+    value: Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e38 line 0
+      Original: 'Sonnenrollo'
+  - index: 1901
+    type: string
+    value: Fotel aktywny prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e38 line 0
+      Original: 'Aktivsitz rechts'
+  - index: 1910
+    type: string
+    value: Podgrzewanie fotela prawego
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e38 line 0
+      Original: 'Sitzheizung rechts'
+  - index: 1917
+    type: string
+    value: Przyciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_tasten_e46
+      Original: 'Tasten'
+  - index: 1935
+    type: string
+    value: Podgrzewanie fotela lewego
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e46 line 0
+      Original: 'Sitzheizung links'
+  - index: 1953
+    type: string
+    value: Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e46 line 0
+      Original: 'Sonnenrollo'
+  - index: 1962
+    type: string
+    value: Podgrzewanie fotela prawego
+    notes: |-
+      usage: ui — text#2 — in screen s_status_tasten_e46 line 0
+      Original: 'Sitzheizung rechts'
+  - index: 1969
+    type: string
+    value: Zaciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_klemmen_e38
+      Original: 'Klemmen'
+  - index: 1987
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e38 line 0
+      Original: 'Klemme 30'
+  - index: 1996
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e38 line 0
+      Original: 'Klemme 30'
+  - index: 1999
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e38 line 0
+      Original: '[Volt]'
+  - index: 2013
+    type: string
+    value: Zacisk R
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e38 line 1
+      Original: 'Klemme R'
+  - index: 2024
+    type: string
+    value: Zacisk 15
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e38 line 2
+      Original: 'Klemme 15'
+  - index: 2035
+    type: string
+    value: Zacisk 50
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e38 line 3
+      Original: 'Klemme 50'
+  - index: 2046
+    type: string
+    value: Zacisk 58g
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e38 line 4
+      Original: 'Klemme 58g'
+  - index: 2053
+    type: string
+    value: Zaciski
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_klemmen_e46
+      Original: 'Klemmen'
+  - index: 2071
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e46 line 0
+      Original: 'Klemme 30'
+  - index: 2074
+    type: string
+    value: "[V]"
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e46 line 0
+      Original: '[Volt]'
+  - index: 2088
+    type: string
+    value: Zacisk R
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e46 line 1
+      Original: 'Klemme R'
+  - index: 2099
+    type: string
+    value: Zacisk 15
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e46 line 2
+      Original: 'Klemme 15'
+  - index: 2110
+    type: string
+    value: Zacisk 50
+    notes: |-
+      usage: ui — text#2 — in screen s_status_klemmen_e46 line 3
+      Original: 'Klemme 50'
+  - index: 2117
+    type: string
+    value: Stany wewnetrzne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_intern_e38
+      Original: 'Interne Stati'
+  - index: 2130
+    type: string
+    value: Zacisk 30
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 0
+      Original: 'Klemme 30'
+  - index: 2139
+    type: string
+    value: Zacisk 58g
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 0
+      Original: 'Klemme 58g'
+  - index: 2148
+    type: string
+    value: Zbyt niskie napiecie
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 0
+      Original: 'Unterspannung'
+  - index: 2157
+    type: string
+    value: Zbyt wysokie napiecie
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 0
+      Original: 'Überspannung'
+  - index: 2166
+    type: string
+    value: Podgrzewanie foteli
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status_intern_e38 line 1
+      Original: 'Sitzheizung'
+  - index: 2173
+    type: string
+    value: Grzanie wl. lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Heizung ein links'
+  - index: 2182
+    type: string
+    value: Grzanie ok lewe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Heizung ok links'
+  - index: 2191
+    type: string
+    value: NTC ok lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'NTC ok links'
+  - index: 2200
+    type: string
+    value: Wiarygodnosc ok lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Plausibilität ok links'
+  - index: 2209
+    type: string
+    value: Temperatura plytki ok lewa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Platinentemperatur ok links'
+  - index: 2218
+    type: string
+    value: Grzanie wl. prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Heizung ein rechts'
+  - index: 2227
+    type: string
+    value: Grzanie ok prawe
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Heizung ok rechts'
+  - index: 2236
+    type: string
+    value: NTC ok prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'NTC ok rechts'
+  - index: 2245
+    type: string
+    value: Wiarygodnosc ok prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Plausibilität ok rechts'
+  - index: 2254
+    type: string
+    value: Temperatura plytki ok prawa
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 1
+      Original: 'Platinentemperatur ok rechts'
+  - index: 2265
+    type: string
+    value: Fotel aktywny lewy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 2
+      Original: 'Aktivsitz links'
+  - index: 2274
+    type: string
+    value: Fotel aktywny prawy
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 2
+      Original: 'Aktivsitz rechts'
+  - index: 2285
+    type: string
+    value: Roleta w gore
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 3
+      Original: 'Sonnenrollo auf'
+  - index: 2294
+    type: string
+    value: Roleta w dol
+    notes: |-
+      usage: ui — text#2 — in screen s_status_intern_e38 line 3
+      Original: 'Sonnenrollo ab'
+  - index: 2319
+    type: string
+    value: Przycisk
+    notes: |-
+      usage: ui — text#2 — in screen s_status_surround_e46 line 0
+      Original: 'Taste'
+  - index: 2341
+    type: string
+    value: Funkcja
+    notes: |-
+      usage: ui — text#2 — in screen s_status_surround_e46 line 2
+      Original: 'Funktion'
+  - index: 2348
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: 'Ansteuern'
+  - index: 2368
+    type: string
+    value: < F1 >  Podgrzewanie fotela lewego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F1 >  Sitzheizung links'
+  - index: 2373
+    type: string
+    value: < F2 >  Podgrzewanie fotela prawego
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F2 >  Sitzheizung rechts'
+  - index: 2378
+    type: string
+    value: < F3 >  Fotel aktywny lewy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F3 >  Aktivsitz links'
+  - index: 2383
+    type: string
+    value: < F4 >  Fotel aktywny prawy
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F4 >  Aktivsitz rechts'
+  - index: 2388
+    type: string
+    value: < F5 >  Roleta przeciwsloneczna
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F5 >  Sonnenrollo'
+  - index: 2393
+    type: string
+    value: < F6 >  Oswietlenie funkcyjne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F6 >  Funktionsbeleuchtung'
+  - index: 2398
+    type: string
+    value: < F7 >  Oswietlenie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F7 >  Beleuchtung'
+  - index: 2403
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 2408
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '< F10>  Zurück'
+  - index: 2413
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 2435
+    type: string
+    value: WL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'EIN'
+  - index: 2436
+    type: string
+    value: WYL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'AUS'
+  - index: 2445
+    type: string
+    value: WL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'EIN'
+  - index: 2446
+    type: string
+    value: WYL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'AUS'
+  - index: 2455
+    type: string
+    value: WL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'EIN'
+  - index: 2456
+    type: string
+    value: WYL
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern line 0
+      Original: 'AUS'
+  - index: 2474
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2482
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2484
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2487
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 2488
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 2489
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 2490
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 2492
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 2497
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 2525
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 2526
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 2527
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 2528
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 2529
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 2530
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 3
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 8
+    value: Druk SS
+    notes: "Original: 'SS-Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk PB
+    notes: "Original: 'FS-Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_status
+    slot: 1
+    value: Grz.fot.
+    notes: "Original: 'Sitzhzg.'"
+  - kind: menu_item
+    parent: m_status
+    slot: 3
+    value: Roleta
+    notes: "Original: 'Rollo'"
+  - kind: menu_item
+    parent: m_status
+    slot: 4
+    value: Przyciski
+    notes: "Original: 'Tasten'"
+  - kind: menu_item
+    parent: m_status
+    slot: 5
+    value: Zaciski
+    notes: "Original: 'Klemmen'"
+  - kind: menu_item
+    parent: m_status
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_status
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_status
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_status
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_status
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Grz.fot.L
+    notes: "Original: 'Sitzhzg.l'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Grz.fot.P
+    notes: "Original: 'Sitzhzg.r'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Akt.fot.L
+    notes: "Original: 'Aktivsitz l'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 4
+    value: Akt.fot.P
+    notes: "Original: 'Aktivsitz r'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: Roleta
+    notes: "Original: 'Rollo'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: LED funk.
+    notes: "Original: 'Funkt.LED'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 7
+    value: Oswietl.
+    notes: "Original: 'Beleucht.'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_code_e46
+    slot: 0
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: line
+    parent: s_code_e38_e39
+    slot: 0
+    value: Kodow.
+    notes: "Original: 'Code'"
+  - kind: line
+    parent: s_code_e38_e39
+    slot: 1
+    value: Funkcja
+    notes: "Original: 'Funktion'"
+  - kind: line
+    parent: s_code_e38_e39
+    slot: 2
+    value: Roleta przeciwsloneczna
+    notes: "Original: 'Sonnenrollo'"
+  - kind: line
+    parent: s_code_e38_e39
+    slot: 3
+    value: Podgrzewanie fotela
+    notes: "Original: 'Sitzheizung'"
+  - kind: line
+    parent: s_status_sitzheizung_e38
+    slot: 0
+    value: Przycisk
+    notes: "Original: 'Taste'"
+  - kind: line
+    parent: s_status_sitzheizung_e38
+    slot: 1
+    value: Stopien
+    notes: "Original: 'Stufe'"
+  - kind: line
+    parent: s_status_sitzheizung_e38
+    slot: 2
+    value: Temperatura zadana
+    notes: "Original: 'Solltemperatur'"
+  - kind: line
+    parent: s_status_sitzheizung_e38
+    slot: 3
+    value: Temperatura rzeczywista
+    notes: "Original: 'Isttemperatur'"
+  - kind: line
+    parent: s_status_sitzheizung_e38
+    slot: 4
+    value: Temperatura plytki
+    notes: "Original: 'Platinentemperatur'"
+  - kind: line
+    parent: s_status_sitzheizung_e38
+    slot: 5
+    value: Moc
+    notes: "Original: 'Leistung'"
+  - kind: line
+    parent: s_status_sitzheizung_e38
+    slot: 6
+    value: Grzanie
+    notes: "Original: 'Heizung'"
+  - kind: line
+    parent: s_status_sitzheizung_e46
+    slot: 0
+    value: Przycisk
+    notes: "Original: 'Taste'"
+  - kind: line
+    parent: s_status_sitzheizung_e46
+    slot: 1
+    value: Stopien
+    notes: "Original: 'Stufe'"
+  - kind: line
+    parent: s_status_sitzheizung_e46
+    slot: 2
+    value: Temperatura rzeczywista
+    notes: "Original: 'Isttemperatur'"
+  - kind: line
+    parent: s_status_sitzheizung_e46
+    slot: 3
+    value: Moc
+    notes: "Original: 'Leistung'"
+  - kind: line
+    parent: s_status_sonnenrollo_e38
+    slot: 0
+    value: Przycisk
+    notes: "Original: 'Taste'"
+  - kind: line
+    parent: s_status_sonnenrollo_e38
+    slot: 1
+    value: Przycisk pilota
+    notes: "Original: 'Taste Fernbedienung'"
+  - kind: line
+    parent: s_status_sonnenrollo_e38
+    slot: 2
+    value: Roleta w gore
+    notes: "Original: 'Sonnenrollo auf'"
+  - kind: line
+    parent: s_status_sonnenrollo_e38
+    slot: 3
+    value: Roleta w dol
+    notes: "Original: 'Sonnenrollo ab'"
+  - kind: line
+    parent: s_status_sonnenrollo_e38
+    slot: 4
+    value: Prad silnika
+    notes: "Original: 'Motorstrom'"
+  - kind: line
+    parent: s_status_sonnenrollo_e46
+    slot: 0
+    value: Przycisk
+    notes: "Original: 'Taste'"
+  - kind: line
+    parent: s_status_sonnenrollo_e46
+    slot: 1
+    value: Roleta w gore
+    notes: "Original: 'Sonnenrollo auf'"
+  - kind: line
+    parent: s_status_sonnenrollo_e46
+    slot: 2
+    value: Roleta w dol
+    notes: "Original: 'Sonnenrollo ab'"
+  - kind: line
+    parent: s_status_sonnenrollo_e46
+    slot: 3
+    value: Prad silnika
+    notes: "Original: 'Motorstrom'"
+  - kind: line
+    parent: s_status_aktivsitz_e38
+    slot: 0
+    value: Przycisk
+    notes: "Original: 'Taste'"
+  - kind: line
+    parent: s_status_aktivsitz_e38
+    slot: 1
+    value: Fotel aktywny
+    notes: "Original: 'Aktivsitz'"
+  - kind: line
+    parent: s_status_tasten_e38
+    slot: 0
+    value: Przyciski
+    notes: "Original: 'Tasten'"
+  - kind: line
+    parent: s_status_tasten_e46
+    slot: 0
+    value: Przyciski
+    notes: "Original: 'Tasten'"
+  - kind: line
+    parent: s_status_klemmen_e38
+    slot: 0
+    value: Zacisk 30
+    notes: "Original: 'Klemme 30'"
+  - kind: line
+    parent: s_status_klemmen_e38
+    slot: 1
+    value: Zacisk R
+    notes: "Original: 'Klemme R'"
+  - kind: line
+    parent: s_status_klemmen_e38
+    slot: 2
+    value: Zacisk 15
+    notes: "Original: 'Klemme 15'"
+  - kind: line
+    parent: s_status_klemmen_e38
+    slot: 3
+    value: Zacisk 50
+    notes: "Original: 'Klemme 50'"
+  - kind: line
+    parent: s_status_klemmen_e38
+    slot: 4
+    value: Zacisk 58g
+    notes: "Original: 'Klemme 58g'"
+  - kind: line
+    parent: s_status_klemmen_e46
+    slot: 0
+    value: Zacisk 30
+    notes: "Original: 'Klemme 30'"
+  - kind: line
+    parent: s_status_klemmen_e46
+    slot: 1
+    value: Zacisk R
+    notes: "Original: 'Klemme R'"
+  - kind: line
+    parent: s_status_klemmen_e46
+    slot: 2
+    value: Zacisk 15
+    notes: "Original: 'Klemme 15'"
+  - kind: line
+    parent: s_status_klemmen_e46
+    slot: 3
+    value: Zacisk 50
+    notes: "Original: 'Klemme 50'"
+  - kind: line
+    parent: s_status_intern_e38
+    slot: 0
+    value: Zaciski
+    notes: "Original: 'Klemmen'"
+  - kind: line
+    parent: s_status_intern_e38
+    slot: 1
+    value: Podgrzewanie fotela
+    notes: "Original: 'Sitzheizung'"
+  - kind: line
+    parent: s_status_intern_e38
+    slot: 2
+    value: Fotel aktywny
+    notes: "Original: 'Aktivsitz'"
+  - kind: line
+    parent: s_status_intern_e38
+    slot: 3
+    value: Roleta przeciwsloneczna
+    notes: "Original: 'Sonnenrollo'"
+  - kind: line
+    parent: s_status_surround_e46
+    slot: 0
+    value: Przycisk
+    notes: "Original: 'Taste'"
+  - kind: line
+    parent: s_status_surround_e46
+    slot: 2
+    value: Funkcja
+    notes: "Original: 'Funktion'"

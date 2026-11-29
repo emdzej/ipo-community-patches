@@ -1,0 +1,1559 @@
+inpax_patch_version: 1
+original:
+  name: RADIO.IPO
+  location: inpa
+  checksum:
+    algorithm: sha256
+    value: 8b3edfee580000ac8b71b79660daf2cdb922e4ab511ab82bd77def28b89e3341
+target_encoding: cp1252
+description: |-
+  Polish translation of RADIO.IPO, the INPA script for the E46 radio: menus, key labels, screen lines, values and messages.
+  Written without Polish diacritics (cp1252 has none of them; stock INPA reads IPOs as cp1252).
+
+  Only strings that reach nothing but on-screen text are changed (inpax patch init --ui-only: EDIABAS job, result and SGBD names, compared values and paths keep their bytes); the key labels and LINE names are in headers. Labels are kept short for the function keys.
+
+  Needs inpax with header patches (CHANGELOG: Unreleased, 2026-11-29).
+  Checked: applies to the checksum below; the patched IPO's code is identical and every non-UI constant unchanged.
+created_at: 2026-11-29T21:00:37.780Z
+patches:
+  - index: 13
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_main
+      Original: 'Hauptmenü'
+  - index: 75
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_fehler
+      Original: 'Fehlerspeicher'
+  - index: 84
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 87
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 1
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 100
+    type: string
+    value: Odczyt pamieci bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 1
+      Original: 'Fehlerspeicher lesen'
+  - index: 113
+    type: string
+    value: Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 2
+      Original: 'Fehlerspeicher löschen'
+  - index: 116
+    type: string
+    value: Pamiec bledow zostala skasowana!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 2
+      Original: 'Der Fehlerspeicher wurde gelöscht!'
+  - index: 147
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 150
+    type: string
+    value: Odczyt pamieci bledow ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_fehler item 9
+      Original: 'Der Fehlerspeicher wird gelesen! ... bitte warten'
+  - index: 163
+    type: string
+    value: Drukuj pamiec bledow
+    notes: |-
+      usage: ui — viewopen#1 — in menu m_fehler item 9
+      Original: 'Fehlerspeicher drucken'
+  - index: 175
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern
+      Original: 'Steuern'
+  - index: 286
+    type: string
+    value: Wlacz tryb transportowy
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 8
+      Original: 'Transportmodus einschalten'
+  - index: 289
+    type: string
+    value: Wlaczanie trybu transportowego ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 8
+      Original: 'Der Transportmodus wird eingeschaltet! ... bitte warten'
+  - index: 306
+    type: string
+    value: Wylacz tryb transportowy
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern item 18
+      Original: 'Transportmodus ausschalten'
+  - index: 309
+    type: string
+    value: Wylaczanie trybu transportowego ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern item 18
+      Original: 'Der Transportmodus wird ausgeschaltet! ... bitte warten'
+  - index: 324
+    type: string
+    value: Menu glowne
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main
+      Original: 'Hauptmenü'
+  - index: 340
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'BMW Teilenummer'
+  - index: 357
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'Herstelldatum'
+  - index: 367
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: 'KW / Jahr'
+  - index: 391
+    type: string
+    value: < F1 >  Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F1 >  Information'
+  - index: 396
+    type: string
+    value: < F2 >  Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F2 >  Identifikation'
+  - index: 401
+    type: string
+    value: < F4 >  Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F4 >  Fehlerspeicher'
+  - index: 406
+    type: string
+    value: < F5 >  Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F5 >  Status lesen'
+  - index: 411
+    type: string
+    value: < F6 >  Sterowanie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F6 >  Ansteuern'
+  - index: 416
+    type: string
+    value: < F8 >  Wybor
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F8 >  Auswahl'
+  - index: 421
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 426
+    type: string
+    value: < F10>  Koniec
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '< F10>  Ende'
+  - index: 431
+    type: string
+    value: <Shift> + < F1 >  Edytor KVP
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F1 >  KVP-Editor'
+  - index: 436
+    type: string
+    value: <Shift> + < F8 >  Calosc
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F8 >  Gesamt'
+  - index: 441
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_main line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 446
+    type: string
+    value: Informacje
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Information'
+  - index: 451
+    type: string
+    value: Program diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Nacharbeitsprogramm'
+  - index: 465
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 479
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 493
+    type: string
+    value: Plik opisu sterownika
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerätebeschreibungsdatei'
+  - index: 507
+    type: string
+    value: Sterownik
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Steuergerät'
+  - index: 521
+    type: string
+    value: Wersja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Version'
+  - index: 535
+    type: string
+    value: Odpowiedzialny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Verantwortung'
+  - index: 549
+    type: string
+    value: Jezyk
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Sprache'
+  - index: 564
+    type: string
+    value: Komentarz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_info
+      Original: 'Kommentar'
+  - index: 578
+    type: string
+    value: Identyfikacja
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident
+      Original: 'Identifikation'
+  - index: 594
+    type: string
+    value: Numer czesci BMW
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'BMW Teilenummer'
+  - index: 611
+    type: string
+    value: Numer sprzetu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Hardwarenummer'
+  - index: 628
+    type: string
+    value: Numer oprogramowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Softwarenummer'
+  - index: 645
+    type: string
+    value: Dostawca
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Lieferant'
+  - index: 662
+    type: string
+    value: Indeks kodowania
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Codier-Index'
+  - index: 679
+    type: string
+    value: Indeks diagnostyczny
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Diagnose-Index'
+  - index: 705
+    type: string
+    value: Indeks magistrali
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Bus-Index'
+  - index: 722
+    type: string
+    value: Data produkcji
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Herstelldatum'
+  - index: 732
+    type: string
+    value: Tydzien / rok
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'KW / Jahr'
+  - index: 760
+    type: string
+    value: Numer seryjny urzadzenia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: 'Geräte-Seriennummer'
+  - index: 781
+    type: string
+    value: 14-cyfrowy numer radia
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_ident line 0
+      Original: '14stellige Radionummer'
+  - index: 798
+    type: string
+    value: Pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler
+      Original: 'Fehlerspeicher'
+  - index: 810
+    type: string
+    value: < F1 >  Odczyt pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F1 >  Fehlerspeicher lesen'
+  - index: 815
+    type: string
+    value: < F2 >  Kasowanie pamieci bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F2 >  Fehlerspeicher löschen'
+  - index: 820
+    type: string
+    value: < F9 >  Drukuj pamiec bledow
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F9 >  Fehlerspeicher drucken'
+  - index: 825
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '< F10>  Zurück'
+  - index: 830
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_fehler line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 835
+    type: string
+    value: Odczyt statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status
+      Original: 'Status lesen'
+  - index: 849
+    type: string
+    value: "Radio wl.: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Radio ein: '
+  - index: 856
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 0
+      Original: 'ein '
+  - index: 857
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 0
+      Original: 'aus '
+  - index: 858
+    type: string
+    value: "Radio wl.: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'Radio ein: '
+  - index: 863
+    type: string
+    value: brak statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 0
+      Original: 'kein Status'
+  - index: 873
+    type: string
+    value: "Przycisk radia: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Radio-Taste: '
+  - index: 880
+    type: string
+    value: "wl. "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 1
+      Original: 'ein '
+  - index: 881
+    type: string
+    value: "wyl. "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 1
+      Original: 'aus '
+  - index: 882
+    type: string
+    value: "Przycisk radia: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'Radio-Taste: '
+  - index: 887
+    type: string
+    value: brak statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 1
+      Original: 'kein Status'
+  - index: 896
+    type: string
+    value: "Wyciszenie telefonu: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 2
+      Original: 'Telefon-Mute: '
+  - index: 903
+    type: string
+    value: "aktywny       "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 2
+      Original: 'aktiv       '
+  - index: 904
+    type: string
+    value: nieaktywny
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 2
+      Original: 'nicht aktiv'
+  - index: 909
+    type: string
+    value: "Radio z DSP: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 3
+      Original: 'Radio mit DSP: '
+  - index: 916
+    type: string
+    value: "tak "
+    notes: |-
+      usage: ui — digitalout#3 — in screen s_status line 3
+      Original: 'ja '
+  - index: 917
+    type: string
+    value: "nie "
+    notes: |-
+      usage: ui — digitalout#4 — in screen s_status line 3
+      Original: 'nein '
+  - index: 922
+    type: string
+    value: "Predkosc [km/h]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 4
+      Original: 'Geschwindigkeit [km/h]: '
+  - index: 938
+    type: string
+    value: "Natezenie pola [wzgl.]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 5
+      Original: 'Feldstärke [relativ]: '
+  - index: 955
+    type: string
+    value: "Status diversity anteny : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 6
+      Original: 'Status Antennen-Diversity : '
+  - index: 969
+    type: string
+    value: "Status adaptera Aux : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 7
+      Original: 'Status Aux-Adapter : '
+  - index: 983
+    type: string
+    value: "Krzywa GAL: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 8
+      Original: 'GAL-Kurve: '
+  - index: 998
+    type: string
+    value: "Prog wyszukiwania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 9
+      Original: 'Seek-Schwelle: '
+  - index: 1007
+    type: string
+    value: "Prog wyszukiwania: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 9
+      Original: 'Seek-Schwelle: '
+  - index: 1012
+    type: string
+    value: brak statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 9
+      Original: 'kein Status'
+  - index: 1023
+    type: string
+    value: "Glosnosc komunikatow drogowych : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 10
+      Original: 'Verkehrsfunk-Lautstärkewert : '
+  - index: 1032
+    type: string
+    value: "Glosnosc komunikatow drogowych : "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 10
+      Original: 'Verkehrsfunk-Lautstärkewert : '
+  - index: 1037
+    type: string
+    value: brak statusu
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_status line 10
+      Original: 'kein Status'
+  - index: 1042
+    type: string
+    value: < F1 >  Ustawienie podstawowe
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F1 >  Grundeinstellung'
+  - index: 1047
+    type: string
+    value: < F2 >  Fader podbicie lewy tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F2 >  Fader Anhebung links hinten'
+  - index: 1052
+    type: string
+    value: < F3 >  Fader podbicie prawy tyl
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F3 >  Fader Anhebung rechts hinten'
+  - index: 1062
+    type: string
+    value: < F5 >  Wyszukiwanie w gore
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F5 >  Suchlauf aufwärts'
+  - index: 1067
+    type: string
+    value: < F6 >  Antena
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F6 >  Antenne'
+  - index: 1072
+    type: string
+    value: < F7 >  Glosniej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F7 >  Lautstärke anheben'
+  - index: 1077
+    type: string
+    value: < F8 >  Tryb transportowy WL.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F8 >  Transportmode EIN'
+  - index: 1082
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1087
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '< F10>  Zurück'
+  - index: 1092
+    type: string
+    value: <Shift> + < F1 >  Nacisnij przycisk audio
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F1 >  Audio-Taste auslösen'
+  - index: 1097
+    type: string
+    value: <Shift> + < F2 >  Fader podbicie lewy przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F2 >  Fader Anhebung links vorn'
+  - index: 1102
+    type: string
+    value: <Shift> + < F3 >  Fader podbicie prawy przod
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F3 >  Fader Anhebung rechts vorn'
+  - index: 1108
+    type: string
+    value: <Shift> + < F4 >  Wybor zrodla audio
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F4 >  Auswahl Entertainmentquelle'
+  - index: 1113
+    type: string
+    value: <Shift> + < F5 >  Wyszukiwanie w dol
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F5 >  Suchlauf abwärts'
+  - index: 1118
+    type: string
+    value: <Shift> + < F7 >  Ciszej
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F7 >  Lautstärke absenken'
+  - index: 1123
+    type: string
+    value: <Shift> + < F8 >  Tryb transportowy WYL.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F8 >  Transportmode AUS'
+  - index: 1128
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1135
+    type: string
+    value: " Wersja "
+    notes: |-
+      usage: ui — settitle#0 — in function inpainit
+      Original: ' Version '
+  - index: 1143
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1145
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1148
+    type: string
+    value: Kontrola wariantu
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Variantenkontrolle'
+  - index: 1149
+    type: string
+    value: "Szukany sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gesuchtes Steuergerät: '"
+  - index: 1151
+    type: string
+    value: "' nie znaleziony. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "' nicht gefunden. "
+  - index: 1152
+    type: string
+    value: "Znaleziony sterownik: '"
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: "Gefundenes Steuergerät: '"
+  - index: 1154
+    type: string
+    value: Program zostanie przerwany!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Das Programm wird abgebrochen!'
+  - index: 1177
+    type: string
+    value: Kontrola wersji
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Versionskontrolle'
+  - index: 1178
+    type: string
+    value: "Wersje nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Versionen. '
+  - index: 1179
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1180
+    type: string
+    value: Kontrola wersji jezykowej
+    notes: |-
+      usage: ui — messagebox#0 — in function inpainit
+      Original: 'Sprachvariantenkontrolle'
+  - index: 1181
+    type: string
+    value: "Wersje jezykowe nie pasuja. "
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Nicht zusammenpassende Sprachvariante. '
+  - index: 1182
+    type: string
+    value: Mozliwe bledne dzialanie!
+    notes: |-
+      usage: ui — messagebox#1 — in function inpainit
+      Original: 'Fehlfunktion ist möglich!'
+  - index: 1208
+    type: string
+    value: < F1 >  Radio wl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_radio line 0
+      Original: '< F1 >  Radio ein'
+  - index: 1213
+    type: string
+    value: < F2 >  Radio wyl.
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_radio line 0
+      Original: '< F2 >  Radio aus'
+  - index: 1218
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_radio line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1223
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_radio line 0
+      Original: '< F10>  Zurück'
+  - index: 1228
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_radio line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1234
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_radio
+      Original: 'Steuern'
+  - index: 1249
+    type: string
+    value: Wlaczanie radia! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_radio item 1
+      Original: 'Radio wird eingeschaltet! ... bitte warten'
+  - index: 1270
+    type: string
+    value: Wylaczanie radia! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_radio item 2
+      Original: 'Radio wird ausgeschaltet! ... bitte warten'
+  - index: 1284
+    type: string
+    value: Sterowanie test anteny 0.08
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: 'Ansteuern Antennentest 0.08'
+  - index: 1294
+    type: string
+    value: < F2 >  Ustaw czestotliwosc AM 630kHz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: '< F2 >  Auf AM Frequenz 630kHz stellen'
+  - index: 1299
+    type: string
+    value: < F3 >  Ustaw czestotliwosc FM 89.3MHz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: '< F3 >  Auf FM Frequenz 89.3MHz stellen'
+  - index: 1304
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1309
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: '< F10>  Zurück'
+  - index: 1314
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1330
+    type: string
+    value: "Polaczenie radio-wzmacniacz antenowy:"
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: 'Verbindung Radio-Antennverstärker:'
+  - index: 1345
+    type: string
+    value: "Natezenie pola [wzgl.]: "
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_antenne
+      Original: 'Feldstaerke [relativ]: '
+  - index: 1357
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_antenne
+      Original: 'Steuern'
+  - index: 1366
+    type: string
+    value: Czestotliwosc AM
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_antenne item 2
+      Original: 'AM Frequenz'
+  - index: 1369
+    type: string
+    value: Ustawianie czestotliwosci AM! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_antenne item 2
+      Original: 'AM Frequenz wird eingestellt! ... bitte warten'
+  - index: 1388
+    type: string
+    value: Czestotliwosc FM
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_antenne item 3
+      Original: 'FM Frequenz'
+  - index: 1391
+    type: string
+    value: Ustawianie czestotliwosci FM! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_antenne item 3
+      Original: 'FM Frequenz wird eingestellt! ... bitte warten'
+  - index: 1409
+    type: string
+    value: Wybor zrodla audio
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq
+      Original: 'Auswahl Entertainmentquelle'
+  - index: 1421
+    type: string
+    value: < F1 >  Nastepne zrodlo audio
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F1 >  Nächste Entertainmentquelle'
+  - index: 1426
+    type: string
+    value: < F2 >  Zrodlo audio FM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F2 >  Entertainmentquelle FM'
+  - index: 1431
+    type: string
+    value: <Shift> + < F2 >  Zrodlo audio AM
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '<Shift> + < F2 >  Entertainmentquelle AM'
+  - index: 1436
+    type: string
+    value: < F3 >  Zrodlo audio naped CD
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F3 >  Entertainmentquelle CD-Laufwerk'
+  - index: 1441
+    type: string
+    value: <Shift> + < F3 >  Zrodlo audio zmieniarka CD
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '<Shift> + < F3 >  Entertainmentquelle CD-Wechsler'
+  - index: 1446
+    type: string
+    value: < F4 >  Zrodlo audio naped MD
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F4 >  Entertainmentquelle MD-Laufwerk'
+  - index: 1451
+    type: string
+    value: <Shift> + < F5 >  Zrodlo audio Weatherband(IBOC)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '<Shift> + < F5 >  Entertainmentquelle Weatherband(IBOC)'
+  - index: 1456
+    type: string
+    value: < F6 >  Zrodlo audio AUX-IN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F6 >  Entertainmentquelle AUX-IN'
+  - index: 1461
+    type: string
+    value: <Shift> + < F6 >  Zrodlo audio AV-AUX-IN
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '<Shift> + < F6 >  Entertainmentquelle AV-AUX-IN'
+  - index: 1466
+    type: string
+    value: < F7 >  Zrodlo audio TV
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F7 >  Entertainmentquelle TV'
+  - index: 1471
+    type: string
+    value: <Shift> + < F7 >  Zrodlo audio Telegazeta(TV)
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '<Shift> + < F7 >  Entertainmentquelle Videotext(TV)'
+  - index: 1476
+    type: string
+    value: < F8 >  Zrodlo audio IBOC
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F8 >  Entertainmentquelle IBOC'
+  - index: 1481
+    type: string
+    value: < F9 >  Drukuj ekran
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F9 >  Bildschirmdruck'
+  - index: 1486
+    type: string
+    value: < F10>  Wstecz
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '< F10>  Zurück'
+  - index: 1491
+    type: string
+    value: <Shift> + < F10>  Wyjscie
+    notes: |-
+      usage: ui — ftextout#0 — in screen s_steuern_eq line 0
+      Original: '<Shift> + < F10>  Exit'
+  - index: 1497
+    type: string
+    value: Sterowanie
+    notes: |-
+      usage: ui — setmenutitle#0 — in menu m_steuern_eq
+      Original: 'Steuern'
+  - index: 1505
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 1
+      Original: 'Entertainmentquelle'
+  - index: 1508
+    type: string
+    value: Ustawianie nastepnego zrodla audio! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 1
+      Original: 'Nächste Entertainmentquelle wird eingestellt! ... bitte warten'
+  - index: 1523
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 1
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1533
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 1
+      Original: 'Entertainmentquelle '
+  - index: 1544
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 1
+      Original: 'wurde eingestellt!'
+  - index: 1558
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 2
+      Original: 'Entertainmentquelle'
+  - index: 1561
+    type: string
+    value: Ustawianie zrodla audio FM! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 2
+      Original: 'Entertainmentquelle FM wird eingestellt! ... bitte warten'
+  - index: 1576
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 2
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1586
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 2
+      Original: 'Entertainmentquelle '
+  - index: 1597
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 2
+      Original: 'wurde eingestellt!'
+  - index: 1611
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 12
+      Original: 'Entertainmentquelle'
+  - index: 1614
+    type: string
+    value: Ustawianie zrodla audio AM! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 12
+      Original: 'Entertainmentquelle AM wird eingestellt! ... bitte warten'
+  - index: 1629
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 12
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1639
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 12
+      Original: 'Entertainmentquelle '
+  - index: 1650
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 12
+      Original: 'wurde eingestellt!'
+  - index: 1664
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 3
+      Original: 'Entertainmentquelle'
+  - index: 1667
+    type: string
+    value: Ustawianie zrodla audio naped CD! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 3
+      Original: 'Entertainmentquelle CD-Laufwerk wird eingestellt! ... bitte warten'
+  - index: 1682
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 3
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1692
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 3
+      Original: 'Entertainmentquelle '
+  - index: 1703
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 3
+      Original: 'wurde eingestellt!'
+  - index: 1717
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 13
+      Original: 'Entertainmentquelle'
+  - index: 1720
+    type: string
+    value: Ustawianie zrodla audio zmieniarka CD! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 13
+      Original: 'Entertainmentquelle CD-Wechsler wird eingestellt! ... bitte warten'
+  - index: 1735
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 13
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1745
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 13
+      Original: 'Entertainmentquelle '
+  - index: 1756
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 13
+      Original: 'wurde eingestellt!'
+  - index: 1770
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 4
+      Original: 'Entertainmentquelle'
+  - index: 1773
+    type: string
+    value: Ustawianie zrodla audio naped MD! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 4
+      Original: 'Entertainmentquelle MD-Laufwerk wird eingestellt! ... bitte warten'
+  - index: 1788
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 4
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1798
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 4
+      Original: 'Entertainmentquelle '
+  - index: 1809
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 4
+      Original: 'wurde eingestellt!'
+  - index: 1823
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 15
+      Original: 'Entertainmentquelle'
+  - index: 1826
+    type: string
+    value: Ustawianie zrodla audio Weatherband(IBOC)! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 15
+      Original: 'Entertainmentquelle Weatherband(IBOC) wird eingestellt! ... bitte warten'
+  - index: 1841
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 15
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1851
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 15
+      Original: 'Entertainmentquelle '
+  - index: 1862
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 15
+      Original: 'wurde eingestellt!'
+  - index: 1876
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 6
+      Original: 'Entertainmentquelle'
+  - index: 1879
+    type: string
+    value: Ustawianie zrodla audio AUX-IN! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 6
+      Original: 'Entertainmentquelle AUX-IN wird eingestellt! ... bitte warten'
+  - index: 1894
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 6
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1904
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 6
+      Original: 'Entertainmentquelle '
+  - index: 1915
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 6
+      Original: 'wurde eingestellt!'
+  - index: 1929
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 16
+      Original: 'Entertainmentquelle'
+  - index: 1932
+    type: string
+    value: Ustawianie zrodla audio AV-AUX-IN! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 16
+      Original: 'Entertainmentquelle AV-AUX-IN wird eingestellt! ... bitte warten'
+  - index: 1947
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 16
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 1957
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 16
+      Original: 'Entertainmentquelle '
+  - index: 1968
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 16
+      Original: 'wurde eingestellt!'
+  - index: 1982
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 7
+      Original: 'Entertainmentquelle'
+  - index: 1985
+    type: string
+    value: Ustawianie zrodla audio TV! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 7
+      Original: 'Entertainmentquelle TV wird eingestellt! ... bitte warten'
+  - index: 2000
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 7
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 2010
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 7
+      Original: 'Entertainmentquelle '
+  - index: 2021
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 7
+      Original: 'wurde eingestellt!'
+  - index: 2035
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 17
+      Original: 'Entertainmentquelle'
+  - index: 2038
+    type: string
+    value: Ustawianie zrodla audio Telegazeta(TV)! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 17
+      Original: 'Entertainmentquelle Videotext(TV) wird eingestellt! ... bitte warten'
+  - index: 2053
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 17
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 2063
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 17
+      Original: 'Entertainmentquelle '
+  - index: 2074
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 17
+      Original: 'wurde eingestellt!'
+  - index: 2088
+    type: string
+    value: Zrodlo audio
+    notes: |-
+      usage: ui — userboxopen#5 — in menu m_steuern_eq item 8
+      Original: 'Entertainmentquelle'
+  - index: 2091
+    type: string
+    value: Ustawianie zrodla audio IBOC! ... prosze czekac
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 8
+      Original: 'Entertainmentquelle IBOC wird eingestellt! ... bitte warten'
+  - index: 2106
+    type: string
+    value: Blad lub brak zrodla audio!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 8
+      Original: 'Fehler oder Entertainmentquelle nicht vorhanden!'
+  - index: 2116
+    type: string
+    value: "Zrodlo audio "
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 8
+      Original: 'Entertainmentquelle '
+  - index: 2127
+    type: string
+    value: zostalo ustawione!
+    notes: |-
+      usage: ui — userboxftextout#1 — in menu m_steuern_eq item 8
+      Original: 'wurde eingestellt!'
+headers:
+  - kind: menu_item
+    parent: m_main
+    slot: 4
+    value: Bledy
+    notes: "Original: 'Fehler'"
+  - kind: menu_item
+    parent: m_main
+    slot: 6
+    value: Steruj
+    notes: "Original: 'Steuern'"
+  - kind: menu_item
+    parent: m_main
+    slot: 8
+    value: Wybor
+    notes: "Original: 'Auswahl'"
+  - kind: menu_item
+    parent: m_main
+    slot: 18
+    value: Calosc
+    notes: "Original: 'Gesamt'"
+  - kind: menu_item
+    parent: m_main
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_main
+    slot: 10
+    value: Koniec
+    notes: "Original: 'Ende'"
+  - kind: menu_item
+    parent: m_main
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 1
+    value: Odczyt
+    notes: "Original: 'Lesen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 2
+    value: Kasuj
+    notes: "Original: 'Löschen'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_fehler
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 1
+    value: Domyslne
+    notes: "Original: 'Default'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 2
+    value: Fader LT
+    notes: "Original: 'Fader LH'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 12
+    value: Fader LP
+    notes: "Original: 'Fader LV'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 3
+    value: Fader PT
+    notes: "Original: 'Fader RH'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 13
+    value: Fader PP
+    notes: "Original: 'Fader RV'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 5
+    value: Szuk. gora
+    notes: "Original: 'Seek auf'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 15
+    value: Szuk. dol
+    notes: "Original: 'Seek ab'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 6
+    value: Antena
+    notes: "Original: 'Antenne'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 7
+    value: Glosniej
+    notes: "Original: 'Vol auf'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 17
+    value: Ciszej
+    notes: "Original: 'Vol ab'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 8
+    value: Tr.trans.WL
+    notes: "Original: 'Trp.-Mode EIN'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 18
+    value: Tr.trans.WYL
+    notes: "Original: 'Trp-Mode AUS'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: line
+    parent: s_status
+    slot: 0
+    value: Radio wl.
+    notes: "Original: 'Radio ein'"
+  - kind: line
+    parent: s_status
+    slot: 1
+    value: Przycisk radia
+    notes: "Original: 'Radio-Taste'"
+  - kind: line
+    parent: s_status
+    slot: 2
+    value: Wyciszenie telefonu
+    notes: "Original: 'Telefon-Mute'"
+  - kind: line
+    parent: s_status
+    slot: 3
+    value: z DSP
+    notes: "Original: 'mit DSP'"
+  - kind: line
+    parent: s_status
+    slot: 4
+    value: Predkosc GAL
+    notes: "Original: 'GAL-Geschwindigkeit'"
+  - kind: line
+    parent: s_status
+    slot: 5
+    value: Natezenie pola
+    notes: "Original: 'Feldstärke'"
+  - kind: line
+    parent: s_status
+    slot: 6
+    value: Diversity anteny
+    notes: "Original: 'Antennen-Diversity'"
+  - kind: line
+    parent: s_status
+    slot: 7
+    value: Adapter Aux
+    notes: "Original: 'Aux-Adapter'"
+  - kind: line
+    parent: s_status
+    slot: 8
+    value: Krzywa GAL
+    notes: "Original: 'GAL-Kurve'"
+  - kind: line
+    parent: s_status
+    slot: 9
+    value: Prog wyszukiwania
+    notes: "Original: 'Seek-Schwelle'"
+  - kind: line
+    parent: s_status
+    slot: 10
+    value: Glosnosc komunikatow drogowych
+    notes: "Original: 'Verkehrsfunk-Lautstärkewert'"
+  - kind: menu_item
+    parent: m_steuern_radio
+    slot: 1
+    value: Radio wl.
+    notes: "Original: 'Radio ein'"
+  - kind: menu_item
+    parent: m_steuern_radio
+    slot: 2
+    value: Radio wyl.
+    notes: "Original: 'Radio aus'"
+  - kind: menu_item
+    parent: m_steuern_radio
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_radio
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_radio
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_antenne
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_antenne
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_antenne
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"
+  - kind: menu_item
+    parent: m_steuern_eq
+    slot: 1
+    value: Nastepne
+    notes: "Original: 'Nächste'"
+  - kind: menu_item
+    parent: m_steuern_eq
+    slot: 9
+    value: Druk
+    notes: "Original: 'Druck'"
+  - kind: menu_item
+    parent: m_steuern_eq
+    slot: 10
+    value: Wstecz
+    notes: "Original: 'Zurück'"
+  - kind: menu_item
+    parent: m_steuern_eq
+    slot: 20
+    value: Wyjscie
+    notes: "Original: 'Exit'"

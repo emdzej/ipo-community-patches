@@ -3634,7 +3634,7 @@ headers:
   - kind: menu_item
     parent: m_steuern
     slot: 2
-    value: B.jal. | pompa
+    value: BJ | pompa
     notes: "Original: 'LL-S | EKP'"
   - kind: menu_item
     parent: m_steuern
